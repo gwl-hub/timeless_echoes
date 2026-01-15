@@ -1,7 +1,21 @@
 STATES = {
-	s:STATE_LOMBARDY = {}
+	s:STATE_LOMBARDY = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x3F1E38 x4713EE x50C060 x70B8A9 x867A90 xA40CE9 xD04060
+			}
+		}
+	}
 
-	s:STATE_PIEDMONT = {}
+	s:STATE_PIEDMONT = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x1140E0 x11C061 x54728A x5F6BAA x904061 x90C060 xA9397D xAA6958 xACB500 xD080E0 xDA86EA xF00544
+			}
+		}
+	}
 
 	s:STATE_SARDINIA = {
 		create_state = {
@@ -22,9 +36,23 @@ STATES = {
 		add_homeland = cu:maltese
 	}
 
-	s:STATE_UMBRIA = {}
+	s:STATE_UMBRIA = {
+		create_state = {
+			country = c:PAP
+			owned_provinces = {
+				x30C021 x6E8D07 xD3A384 xD8F07B
+			}
+		}
+	}
 
-	s:STATE_CORSICA = {}
+	s:STATE_CORSICA = {
+		create_state = {
+			country = c:PAP
+			owned_provinces = {
+				x706E78 xEF4020 x396B5C
+			}
+		}
+	}
 
 	s:STATE_CAMPANIA = {
 		create_state = {
@@ -56,23 +84,65 @@ STATES = {
 	s:STATE_ABRUZZO = {
 		create_state = {
 			country = c:SIC
-			owned_provinces = { xA6F611 x31C0A0 x0AE57A x0D3025 xF34DC0 }
+			owned_provinces = { xE782CC x72531E xA6F611 x31C0A0 x0AE57A x0D3025 xF34DC0 }
 		}
 
 		add_homeland = cu:south_italian
 	}
 
-	s:STATE_SAVOY = {}
+	s:STATE_SAVOY = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x56B04B x6B4BA4 xD000E0 xDDDD3B
+			}
+		}
+	}
 
-	s:STATE_EMILIA = {}
+	s:STATE_EMILIA = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x0B3B43 x700120 xEF0021 xF08021 xF080A0
+			}
+		}
+	}
 
-	s:STATE_TUSCANY = {}
+	s:STATE_TUSCANY = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x32BA1A x6A7662 x7080A0 xB04020 xF000A0 xF12431 xFAFCD4
+			}
+		}
+	}
 
-	s:STATE_ROMAGNA = {}
+	s:STATE_ROMAGNA = {
+		create_state = {
+			country = c:PAP
+			owned_provinces = {
+				x7000A0 x708020 xFE3729
+			}
+		}
+	}
 
-	s:STATE_LAZIO = {}
+	s:STATE_LAZIO = {
+		create_state = {
+			country = c:PAP
+			owned_provinces = {
+				x3040A0 xB040A0 xB0C0A0 xB5726E
+			}
+		}
+	}
 
-	s:STATE_VENETIA = {}
+	s:STATE_VENETIA = {
+		create_state = {
+			country = c:VEN
+			owned_provinces = {
+				x108021 x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB001A0 xB080A0 xC02A3F
+			}
+		}
+	}
 
 	s:STATE_SICILY = {
 		create_state = {
@@ -342,7 +412,14 @@ STATES = {
 		add_homeland = cu:bulgarian
 	}
 
-	s:STATE_SLOVENIA = {}
+	s:STATE_CARNIOLA = {
+		create_state = {
+			country = c:HRE
+			owned_provinces = {
+				x31E041 x44F127 x792B8A xB0E040
+			}
+		}
+	}
 
 	s:STATE_DALMATIA = {
 		create_state = {
@@ -374,7 +451,14 @@ STATES = {
 		add_homeland = cu:serb
 	}
 
-	s:STATE_ISTRIA = {}
+	s:STATE_ISTRIA = {
+		create_state = {
+			country = c:VEN
+			owned_provinces = {
+				x3060BF x36B2E3 x56C78A xB061C0 xF0A040
+			}
+		}
+	}
 
 	s:STATE_MONTENEGRO = {
 		create_state = {

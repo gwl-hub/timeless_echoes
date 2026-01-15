@@ -75,7 +75,9 @@ STATE_COURLAND = {
 STATE_KAUNAS = {
     id = 153
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x0980C8 x0B6577 x21F318 x232B98 x406DC9 x4177AF x6175AD x629C46 x7A5D64 x8060A0 x80D858 x95171C xA8FF51 xAF73F2 xBFE867 xC0A0A0 xCC4C28 xCD7291 xE0B943
+    }
     city = ""
     port = ""
     farm = ""
@@ -94,7 +96,9 @@ STATE_KAUNAS = {
 STATE_VILNIUS = {
     id = 800
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x0161A0 x41E061 xF2CB3D
+    }
     city = ""
     farm = ""
     wood = ""
@@ -307,7 +311,9 @@ STATE_MOSCOW = {
 STATE_BREST = {
     id = 133
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x157352 x18020B x1917E9 x241A22 x406020 x66FB56 x6D7F7E x75F1B4 x7E7F58 x806161 x84294C x84FE3D x862F77 x8ABE62 x936BF9 xA201E3 xA6BED3 xA93262 xAB3AC5 xAC6FAE xB338E8 xBCB94C xBFDF20 xC15AD8 xC1D9C0 xC3FA73 xCB21FD xCCD197 xDE471E xE06176 xE87D11 xF02643
+    }
     traits = {}
     city = ""
     farm = ""
@@ -324,7 +330,9 @@ STATE_BREST = {
 STATE_VOLHYNIA = {
     id = 134
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x0EB3C7 x364496 x37A636 x5A26AE x80FB0F x8201CF xAC3079 xE001E0
+    }
     traits = {}
     city = ""
     farm = ""
@@ -342,7 +350,9 @@ STATE_VOLHYNIA = {
 STATE_KIEV = {
     id = 135
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x01E0E0 x1121A0 x18E9E1 x1C7F2D x2472F3 x2C6218 x2D80BA x2E05DE x31F90F x46B48F x4700D0 x4C92CC x4D686A x53D7E0 x54B5C4 x6168EB x6AC779 x7DA787 x7DF67D x82AE2F x8CE323 x905D21 x98E808 xA8600B xA9FA61 xBD8617 xCD2CE5 xD5E7D2 xD6537D xD8EA8C xDCE378 xDD790F xE2B51B xE6AF95 xE996D1 xEA1E16 xF061A0 xF0E021 xF9066A xFF7D57
+    }
     traits = { "state_trait_black_soil" "state_trait_dnieper_river" }
     city = ""
     farm = ""

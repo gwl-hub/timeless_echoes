@@ -2,7 +2,9 @@
 STATE_LOMBARDY = {
     id = 76
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x3F1E38 x4713EE x50C060 x70B8A9 x867A90 xA40CE9 xD04060
+    }
     traits = { "state_trait_po_river" }
     city = ""
     farm = ""
@@ -25,7 +27,9 @@ STATE_LOMBARDY = {
 STATE_PIEDMONT = {
     id = 77
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = {  }
+    provinces = {
+        x1140E0 x11C061 x54728A x5F6BAA x904061 x90C060 xA9397D xAA6958 xACB500 xD080E0 xDA86EA xF00544
+    }
     traits = { "state_trait_po_river" }
     city = ""
     port = ""
@@ -88,7 +92,9 @@ STATE_MALTA = {
 STATE_UMBRIA = {
     id = 80
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x30C021 x6E8D07 xD3A384 xD8F07B
+    }
     city = ""
     port = ""
     farm = ""
@@ -108,7 +114,9 @@ STATE_UMBRIA = {
 STATE_CORSICA = {
     id = 81
     subsistence_building = "building_subsistence_pasture"
-    provinces = {  }
+    provinces = {
+        x706E78 xEF4020 x396B5C
+    }
     city = ""
     port = ""
     farm = ""
@@ -183,7 +191,7 @@ STATE_APULIA = {
 STATE_ABRUZZO = {
     id = 85
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x0AE57A" "x0D3025" "x31C0A0" "xA6F611" "xF34DC0" }
+    provinces = { "x0AE57A" "x0D3025" "x31C0A0" "xA6F611" "xF34DC0" "xE782CC" "x72531E" }
     city = "x31C0A0"
     port = "x0AE57A"
     farm = "xA6F611"
@@ -202,7 +210,9 @@ STATE_ABRUZZO = {
 STATE_SAVOY = {
     id = 86
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x56B04B x6B4BA4 xD000E0 xDDDD3B
+    }
     traits = { "state_trait_alps_mountains" }
     city = ""
     farm = ""
@@ -221,7 +231,9 @@ STATE_SAVOY = {
 STATE_EMILIA = {
     id = 87
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x0B3B43 x700120 xEF0021 xF08021 xF080A0
+    }
     prime_land = {  }
     city = ""
     port = ""
@@ -243,7 +255,9 @@ STATE_TUSCANY = {
     id = 88
     subsistence_building = "building_subsistence_farm"
     traits = { "state_trait_great_terroir" }
-    provinces = {  }
+    provinces = {
+        x32BA1A x6A7662 x7080A0 xB04020 xF000A0 xF12431 xFAFCD4
+    }
     city = ""
     port = ""
     farm = ""
@@ -264,7 +278,9 @@ STATE_TUSCANY = {
 STATE_ROMAGNA = {
     id = 89
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x7000A0 x708020 xFE3729
+    }
     city = ""
     port = ""
     farm = ""
@@ -284,7 +300,9 @@ STATE_ROMAGNA = {
 STATE_LAZIO = {
     id = 90
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x3040A0 xB040A0 xB0C0A0 xB5726E
+    }
     city = ""
     port = ""
     farm = ""
@@ -303,7 +321,9 @@ STATE_LAZIO = {
 STATE_VENETIA = {
     id = 91
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x108021 x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB001A0 xB080A0 xC02A3F
+    }
     traits = { "state_trait_po_river" "state_trait_venetian_lagoon" }
     city = ""
     port = ""
@@ -846,11 +866,13 @@ STATE_BULGARIA = {
     naval_exit_id = 3036
 }
 
-##---修改---##
-STATE_SLOVENIA = {
+##---修改---## STATE_SLOVENIA
+STATE_CARNIOLA = {
     id = 114
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x31E041 x44F127 x792B8A xB0E040
+    }
     traits = { "state_trait_drava_river" }
     city = ""
     farm = ""
@@ -923,7 +945,9 @@ STATE_SLAVONIA = {
 STATE_ISTRIA = {
     id = 118
     subsistence_building = "building_subsistence_farm"
-    provinces = {  }
+    provinces = {
+        x3060BF x36B2E3 x56C78A xB061C0 xF0A040
+    }
     traits = { "state_trait_terra_rossa" "state_trait_gulf_of_trieste" }
     city = "x3060BF"
     port = "x36B2E3"
