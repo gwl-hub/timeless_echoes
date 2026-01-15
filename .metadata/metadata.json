@@ -1,0 +1,16 @@
+{
+    "name": "MT_test",
+    "id": "",
+    "version": "",
+    "supported_game_version": "",
+    "short_description": "",
+    "tags": [],
+    "relationships": [],
+    "game_custom_data": {
+        "multiplayer_synchronized": true,
+        "replace_paths": [
+            "common/history/states",
+            "common/history/military_formations"
+        ]
+    }
+}
