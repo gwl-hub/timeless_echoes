@@ -10,7 +10,8 @@
         "multiplayer_synchronized": true,
         "replace_paths": [
             "common/history/states",
-            "common/history/military_formations"
+            "common/history/military_formations",
+            "common/map_data/state_regions"
         ]
     }
 }

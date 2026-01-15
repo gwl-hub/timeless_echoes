@@ -1,12 +1,13 @@
-﻿STATE_LOMBARDY = {
+﻿##---修改---##
+STATE_LOMBARDY = {
     id = 76
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x3F1E38" "x4713EE" "x50C060" "x70B8A9" "x867A90" "x9AC196" "xA40CE9" "xD04060" }
+    provinces = {  }
     traits = { "state_trait_po_river" }
-    city = "xD04060"
-    farm = "x867A90"
-    mine = "x3F1E38"
-    wood = "x4713EE"
+    city = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 110
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -20,16 +21,17 @@
     }
 }
 
+##---修改---##
 STATE_PIEDMONT = {
     id = 77
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = { "x1140E0" "x11C061" "x54728A" "x5F6BAA" "x904061" "x90C060" "xA9397D" "xAA6958" "xACB500" "xD080E0" "xDA86EA" "xF00544" }
+    provinces = {  }
     traits = { "state_trait_po_river" }
-    city = "xA9397D"
-    port = "x904061"
-    farm = "x11C061"
-    mine = "x1140E0"
-    wood = "xD080E0"
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 90
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
     capped_resources = {
@@ -82,15 +84,16 @@ STATE_MALTA = {
     naval_exit_id = 3033
 }
 
+##---修改---##
 STATE_UMBRIA = {
     id = 80
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x30C021" "x6E8D07" "x72531E" "xD3A384" "xD8F07B" "xE782CC" }
-    city = "x30C021"
-    port = "xD3A384"
-    farm = "xD8F07B"
-    mine = "x6E8D07"
-    wood = "x30C021"
+    provinces = {  }
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 20
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
     capped_resources = {
@@ -101,15 +104,16 @@ STATE_UMBRIA = {
     naval_exit_id = 3033
 }
 
+##---修改---##
 STATE_CORSICA = {
     id = 81
     subsistence_building = "building_subsistence_pasture"
-    provinces = { "x396B5C" "x706E78" "xEF4020" }
-    city = "xEF4020"
-    port = "x706E78"
-    farm = "x396B5C"
-    wood = "xEF4020"
-    mine = "xEF4020"
+    provinces = {  }
+    city = ""
+    port = ""
+    farm = ""
+    wood = ""
+    mine = ""
     arable_land = 10
     arable_resources = { "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -194,15 +198,16 @@ STATE_ABRUZZO = {
     naval_exit_id = 3033
 }
 
+##---修改---##
 STATE_SAVOY = {
     id = 86
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x56B04B" "x6B4BA4" "xD000E0" "xDDDD3B" }
+    provinces = {  }
     traits = { "state_trait_alps_mountains" }
-    city = "x56B04B"
-    farm = "xD000E0"
-    mine = "x56B04B"
-    wood = "xD000E0"
+    city = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 20
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
     capped_resources = {
@@ -212,16 +217,17 @@ STATE_SAVOY = {
     }
 }
 
+##---修改---##
 STATE_EMILIA = {
     id = 87
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x0B3B43" "x700120" "xEF0021" "xF08021" "xF080A0" }
-    prime_land = { "xF08021" "x0B3B43" }
-    city = "x0B3B43"
-    port = "xF080A0"
-    farm = "x0B3B43"
-    mine = "xEF0021"
-    wood = "x700120"
+    provinces = {  }
+    prime_land = {  }
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 60
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -232,16 +238,17 @@ STATE_EMILIA = {
     naval_exit_id = 3032
 }
 
+##---修改---##
 STATE_TUSCANY = {
     id = 88
     subsistence_building = "building_subsistence_farm"
     traits = { "state_trait_great_terroir" }
-    provinces = { "x32BA1A" "x6A7662" "x7080A0" "xB04020" "xF12431" "xFAFCD4" }
-    city = "xFAFCD4"
-    port = "x6A7662"
-    farm = "xF12431"
-    mine = "xB04020"
-    wood = "xB04020"
+    provinces = {  }
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 60
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -253,15 +260,16 @@ STATE_TUSCANY = {
     naval_exit_id = 3032
 }
 
+##---修改---##
 STATE_ROMAGNA = {
     id = 89
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x7000A0" "x708020" "xF000A0" "xFE3729" }
-    city = "x7000A0"
-    port = "x708020"
-    farm = "xFE3729"
-    mine = "xF000A0"
-    wood = "x708020"
+    provinces = {  }
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 40
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
     capped_resources = {
@@ -272,15 +280,16 @@ STATE_ROMAGNA = {
     naval_exit_id = 3033
 }
 
+##---修改---##
 STATE_LAZIO = {
     id = 90
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x3040A0" "xB040A0" "xB0C0A0" "xB5726E" }
-    city = "xB5726E"
-    port = "xB5726E"
-    farm = "xB0C0A0"
-    mine = "x3040A0"
-    wood = "xB040A0"
+    provinces = {  }
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 60
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -290,16 +299,17 @@ STATE_LAZIO = {
     naval_exit_id = 3032
 }
 
+##---修改---##
 STATE_VENETIA = {
     id = 91
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x3080A0" "x3083C8" "x5141E0" "x554866" "x605424" "x6984B4" "x8EEB7A" "xB001A0" "xB080A0" "xC02A3F" }
+    provinces = {  }
     traits = { "state_trait_po_river" "state_trait_venetian_lagoon" }
-    city = "x3083C8"
-    port = "xB001A0"
-    farm = "x5141E0"
-    mine = "x8EEB7A"
-    wood = "x6984B4"
+    city = ""
+    port = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 70
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -836,15 +846,16 @@ STATE_BULGARIA = {
     naval_exit_id = 3036
 }
 
+##---修改---##
 STATE_SLOVENIA = {
     id = 114
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x31E041" "x44F127" "x792B8A" "xB0E040" }
+    provinces = {  }
     traits = { "state_trait_drava_river" }
-    city = "x44F127"
-    farm = "x31E041"
-    mine = "x31E041"
-    wood = "x792B8A"
+    city = ""
+    farm = ""
+    mine = ""
+    wood = ""
     arable_land = 25
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -908,10 +919,11 @@ STATE_SLAVONIA = {
     }
 }
 
+##---修改---##
 STATE_ISTRIA = {
     id = 118
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x108021" "x3060BF" "x36B2E3" "x56C78A" "xB061C0" "xF0A040" }
+    provinces = {  }
     traits = { "state_trait_terra_rossa" "state_trait_gulf_of_trieste" }
     city = "x3060BF"
     port = "x36B2E3"
@@ -927,7 +939,7 @@ STATE_ISTRIA = {
     }
     naval_exit_id = 3033
 }
-# adjusted based on https://ipe.ro/Country%20Report%20Montenegro.pdf
+
 STATE_MONTENEGRO = {
     id = 119
     subsistence_building = "building_subsistence_farm"
