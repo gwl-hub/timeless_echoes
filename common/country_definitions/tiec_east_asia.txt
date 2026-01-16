@@ -1,0 +1,39 @@
+﻿JIN = {
+    color = rgb{ 70 178 158 }
+    country_type = unrecognized
+
+    tier = kingdom
+    cultures = { manchu han }
+    capital = STATE_SHENGJING
+}
+
+MIN = {
+    color = rgb{ 54 78 109 }
+
+    country_type = unrecognized
+
+    tier = kingdom
+
+    cultures = { han }
+    capital = STATE_ZHEJIANG
+}
+
+PXK = {
+    color = rgb{ 177 147 75 }
+
+    country_type = unrecognized
+
+    tier = kingdom
+    religion = catholic
+    cultures = { han }
+    capital = STATE_CHONGQING
+}
+
+UOS = {
+    color = rgb{ 191 195 131 }
+    country_type = unrecognized
+    tier = kingdom
+    cultures = { han }
+    religion = confucian
+    capital = STATE_GANSU
+}

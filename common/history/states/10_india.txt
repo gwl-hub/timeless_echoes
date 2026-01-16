@@ -1,5 +1,5 @@
 STATES = {
-s:STATE_BIHAR = {
+	s:STATE_BIHAR = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x01F1CD x04D4E4 x11F020 x172E64 x1C310A x1DE14C x21B060 x2DDA9A x303EFE x3521C5 x3DDDBF x48B87D x4B33C1 x50B0A0 x534D04 x590FA7 x5F1E9B x5FCB1C x66A6A3 x70BE78 x79438B x7FC191 x8079C0 x8B9115 x93C09D x951929 x9B7C7A xA462B0 xABBB11 xAC9392 xAEDA4D xBA3A4F xCEC816 xD3AFD6 xD5188D xE0B0A0 xE3326D xF4E206 xF767B3 }
@@ -8,7 +8,7 @@ s:STATE_BIHAR = {
 		add_homeland = cu:bihari
 	}
 
-s:STATE_WEST_BENGAL = {
+	s:STATE_WEST_BENGAL = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x0A2277 x1DBB94 x272AEE x2FF791 x397092 x802A5E x82150A x844FCF x89538D x89D769 x8F846C xBF385A xD0B0DF xE2E92B xEF5060 xD2FEA1 }
@@ -21,7 +21,7 @@ s:STATE_WEST_BENGAL = {
 		add_homeland = cu:bengali
 	}
 
-s:STATE_EAST_BENGAL = {
+	s:STATE_EAST_BENGAL = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x025A94 x0C82AB x117060 x1E0385 x30B0A0 x3C68C9 x3E5D45 x40F5CE x4123FE x474C54 x475FC4 x55F631 x6F1170 x71E2DE x92DA2C x93E9F4 xA605E3 xAC2CB6 xB06FC2 xC81678 xCA47BA xCB5C0A xD06FA1 xD28E5F xD2E951 xDA53DA xDFA414 xE6CD14 xF04684 xF3A964 }
@@ -30,7 +30,7 @@ s:STATE_EAST_BENGAL = {
 		add_homeland = cu:bengali
 	}
 
-s:STATE_ASSAM = {
+	s:STATE_ASSAM = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x12647B x17E33F x4803C7 x70069E x86D527 x8C6C79 x954C46 xA458FC xFB1561 }
@@ -67,7 +67,7 @@ s:STATE_ASSAM = {
 		add_homeland = cu:naga
 	}
 
-s:STATE_DELHI = {
+	s:STATE_DELHI = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x1DC68F x1EA5F8 x45756F x4E70D0 x947B18 xB39D42 xB949B4 xE07020  xE4F817 }
@@ -85,7 +85,7 @@ s:STATE_DELHI = {
 		add_homeland = cu:hindustani
 	}
 
-s:STATE_AWADH = {
+	s:STATE_AWADH = {
 		create_state = {
 			country = c:AWA
 			owned_provinces = { xBBC0A2 x4E84EF x0CE121 x923D4D x669ECB xACD960 x9EA436 x1405D1 xD99008 x564B78 x337F6C x43F651 xE070A0 x7D9692 x41D87C }
@@ -99,7 +99,7 @@ s:STATE_AWADH = {
 		add_homeland = cu:avadhi
 	}
 
-s:STATE_AGRA = {
+	s:STATE_AGRA = {
 	    create_state = {
 	    	country = c:BIC
 	    	owned_provinces = { x037AF5 x048AD9 x117021 x11EE65 x13E50E x49337F x4B6538 x4E8563 x51177D x53EF28 x5432BC x584C9B x61F0A0 x63AA19 x6738CF x6B646E x733AB7 x7D8325 x8E6FE7 x98BACD x99FE9A xA4A19F  xB050DF xB4FE19 xBF1DC0 xC26B82 xCF1974 xDC471F xDCAA17  xE77282  xF37EE6 xFB8F08 xF15B70 xAD283F }
@@ -113,7 +113,7 @@ s:STATE_AGRA = {
 	    add_homeland = cu:pathan
 	}
 
-s:STATE_GUJARAT = {
+	s:STATE_GUJARAT = {
 		create_state = {
 			country = c:BER
 			owned_provinces = { x3151E0 x73656F xEB1229 xD8CEF7 xECB4F5 x90B589 x03C674 x30E365 }
@@ -161,7 +161,7 @@ s:STATE_GUJARAT = {
 		add_homeland = cu:sindi
 	}
 
-s:STATE_BUNDELKHAND = {
+	s:STATE_BUNDELKHAND = {
 	    create_state = {
 	    	country = c:BAG
 	    	owned_provinces = { x355332 xFE11FD xBC06E9 x0E5FEA x114EAE x618D5B x845EA7 xD0B021 xD0F986 }
@@ -184,7 +184,7 @@ s:STATE_BUNDELKHAND = {
 	    add_homeland = cu:chhattisgarhi
 	}
 
-s:STATE_MALWA = {
+	s:STATE_MALWA = {
 		create_state = {
 			country = c:IND
 			owned_provinces = { x82DEEF x2A9BFB xE9D03F xC0F1B9 x585F79 x4CA2A3 xB8A7B3 x0E199B x70D0E0 }
@@ -202,7 +202,7 @@ s:STATE_MALWA = {
 		add_homeland = cu:bundeli
 	}
 
-s:STATE_KASHMIR = {
+	s:STATE_KASHMIR = {
 		create_state = {
 			country = c:KAS
 			owned_provinces = { x217021 x24EF26 x3FDA5A x808216 x874936 x964219 xA875F3 xD107A3 xF469BC xFD692B  }
@@ -212,16 +212,17 @@ s:STATE_KASHMIR = {
 			owned_provinces = { x2FF385 x5A0252 xF8D822 x00161D x504561 x150D2C xF48515 x1F1AF7 x963360 x37C3E4 }
 		}
 		create_state = {
-			country = c:LAD
+			country = c:TIB
 			owned_provinces = { xD71AAB x6326A6 xCDB7DB xB0FE2D x07D342 xF28F90 x15F552 x2969A3 xB4AA65 xD25436 x43B99F x9666D9 xAA60FC x72F7C2 xB637A4 x56684E xCCD333 xC49B8C x2B6E7C x2D5D46 x5990A7 xEDCC3E x21F020 xA09736 x6AA44A x2DDFDB x18CED8  }
 		}
 		add_claim = c:BIC
+		add_claim = c:TIB
 		add_claim = c:KAS
 		add_homeland = cu:kashmiri
 		add_homeland = cu:tibetan
 	}
 
-s:STATE_PUNJAB = {
+	s:STATE_PUNJAB = {
 		create_state = {
 			country = c:PAN
 			owned_provinces = { x9CEEC1 xF58253 x713583 xE3CCA0 xA6DAD0 x3631C3 x80F0E0 x50D414 xE03121 xD921CB x91DEAB xAA60D3 xE2230E x918140 x9B38C0 xCD3942 x67DD93 xCD3E9A xB94359 xE0C4D2 x4E722C x0EC528 x9AB208 xA0B0A0 xCA5BC1 x97232F x051899 xDB08EC x1D3609 x7074E3 xD458B6 x61F7C9 x767A66 x36E637 x12D43A xA1CA4A xF8614B x6C44CE x8F5440 x402C84 x94A5A8 xCEAF5E }
@@ -234,7 +235,7 @@ s:STATE_PUNJAB = {
 		add_homeland = cu:panjabi
 	}
 
-s:STATE_HILL_PUNJAB = {
+	s:STATE_HILL_PUNJAB = {
 	    create_state = {
 	    	country = c:BIC
 	    	owned_provinces = { x5A5F96 xDB91D3 }
@@ -257,7 +258,7 @@ s:STATE_HILL_PUNJAB = {
 	    add_homeland = cu:panjabi
 	}
 
-s:STATE_CENTRAL_PROVINCES = {
+	s:STATE_CENTRAL_PROVINCES = {
 		create_state = {
 			country = c:HYD
 			owned_provinces = { x03614F x745647 x9CDEF7 xD42EF4 xDA84A6 xFE794D xE167A8 xE67BF6 xCC1F79 }
@@ -285,7 +286,7 @@ s:STATE_CENTRAL_PROVINCES = {
 		add_homeland = cu:bundeli
 	}
 
-s:STATE_SINDH = {
+	s:STATE_SINDH = {
 		create_state = {
 			country = c:SIN
 			owned_provinces = { x56F6E9 x105356 x6E9D54 x5AF594 x1A04E6 x705060 x8C4F5A x11152D x16F3F6 x3FFB31 xF90BDE x23DFA9 x02BBA0 x268E58 x808515 xDD447A x1507B8 xD7517F x8FC69D x60B021 x73A9E3 xDB079F xF5592F xB2850D x315160 xAE1ED1 xFBDCF5 xE4B4A2 x59EE31 xCC14D7 x882A58 xC7D26A }
@@ -294,7 +295,7 @@ s:STATE_SINDH = {
 		add_homeland = cu:sindi
 	}
 
-s:STATE_RAJPUTANA = {
+	s:STATE_RAJPUTANA = {
 		create_state = {
 			country = c:BIK
 			owned_provinces = { xF3C5EA x9601FD x84F1F8 xA99FB3 xC40894 xF591B3 x53A30A x01F0E0 xEBA05F x214E7A x6A103F xEB0422 x5DACF4 }
@@ -340,7 +341,7 @@ s:STATE_RAJPUTANA = {
 		add_homeland = cu:rajput
 	}
 
-s:STATE_CEYLON = {
+	s:STATE_CEYLON = {
 		create_state = {
 			country = c:BCE
 			owned_provinces = { xA0EFCC xA0A0D0 x23CE5A x8D6FA8 xDF2050 xDAB923 x1DA090 xC18817 x8A707A x967CCE x602050 xC23350 x47B038 }
@@ -361,7 +362,7 @@ s:STATE_CEYLON = {
 		add_homeland = cu:sinhala
 	}
 
-s:STATE_INDIAN_OCEAN_TERRITORY = {
+	s:STATE_INDIAN_OCEAN_TERRITORY = {
 		create_state = {
 			country = c:FRA
 			owned_provinces = { xD690E0 }
@@ -376,7 +377,7 @@ s:STATE_INDIAN_OCEAN_TERRITORY = {
 		}
 	}
 
-s:STATE_ORISSA = {
+	s:STATE_ORISSA = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { xBB9552 x597E99 xFFBC41 x38A6E6 xD031A0 xA2EF24 }
@@ -397,7 +398,7 @@ s:STATE_ORISSA = {
 		add_homeland = cu:oriya
 	}
 
-s:STATE_CIRCARS = {
+	s:STATE_CIRCARS = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x0AC82E x11F0A0 x180640 x207C4F x365CC3 x42F4F2 x477063 x8B1F32 x9070A0 x9193B1 xCDFBE6 xCFF020 xE2CF64 xE9BCE7 xEBBB7A xF8BB81 x73B187 }
@@ -410,7 +411,7 @@ s:STATE_CIRCARS = {
 		add_homeland = cu:telegu
 	}
 
-s:STATE_MYSORE = {
+	s:STATE_MYSORE = {
 		create_state = {
 			country = c:MYS
 			owned_provinces = { xE5A1AC x2A60B3 xB4ABD5 x903060 x8E3C9D x102D8B x25CBCC xBFDC26 xA26314 x16AA78 x9FE13F x1B7225 xEDFC06 x696049 }
@@ -424,7 +425,7 @@ s:STATE_MYSORE = {
 	    add_homeland = cu:deccani
 	}
 
-s:STATE_TRAVANCORE = {
+	s:STATE_TRAVANCORE = {
 		create_state = {
 			country = c:TRA
 			owned_provinces = { xEC8405 x2121D0 xFD0A78 xA11A79 x21A0D0 }
@@ -441,7 +442,7 @@ s:STATE_TRAVANCORE = {
 		add_homeland = cu:malayalam
 	}
 
-s:STATE_MADRAS = {
+	s:STATE_MADRAS = {
 		create_state = {
 			country = c:FRA
 			owned_provinces = { xABADB1 }
@@ -465,7 +466,7 @@ s:STATE_MADRAS = {
 		add_homeland = cu:kannada
 	}
 
-s:STATE_KURNOOL = {
+	s:STATE_KURNOOL = {
 	    create_state = {
 	    	country = c:BIC
 	    	owned_provinces = { x063403 x0F1912 x338BFB x34BB3B x35AB0E x461A00 x5170A0 x54D463 x59BBE1 x669373 xF2F82A xF46AEC  }
@@ -481,7 +482,7 @@ s:STATE_KURNOOL = {
 	    add_homeland = cu:deccani
 	}
 
-s:STATE_HYDERABAD = {
+	s:STATE_HYDERABAD = {
 		create_state = {
 			country = c:HYD
 			owned_provinces = { xC5F1D7 x75599C xD07020 x990C20 x4FCA8A x5E950F xE2709D x782368 xACAC7B xB4928F x90B0A0 x6C4C5A xC90323 x6B578E x9257D2 xD7D0CD x0607C9 xDE9FE5 x0B9150 x293762 x8729D5 x01F273 xE7E1D9 x774B02 x507020 xD0440A x1E32E0 x2B94C1 x25B964 xE3DECE xFFACEF xF189CD x49EAE4 xB08536 xA1516D x67DBD9 x50F020 xFDC9AD x511610 x78A5B6 x5EC767 xB83EA4 x90F0A0 xDF9BF7 xD9F23D }
@@ -492,7 +493,7 @@ s:STATE_HYDERABAD = {
 	    add_homeland = cu:kannada
 	}
 
-s:STATE_BOMBAY = {
+	s:STATE_BOMBAY = {
 		create_state = {
 			country = c:POR
 			owned_provinces = { x51F0A0 }
@@ -516,7 +517,7 @@ s:STATE_BOMBAY = {
 	    add_homeland = cu:deccani
 	}
 
-s:STATE_TENASSERIM = {
+	s:STATE_TENASSERIM = {
 		create_state = {
 			country = c:BIC
 			owned_provinces = { x9381F1 xB36203 x94B7B9 x3911C1 xFE3639 xD0EF60 x1BB979 x169A4D x9F6BAC x958E99 x59E0CA x3F4145 }
@@ -534,10 +535,12 @@ s:STATE_TENASSERIM = {
 		add_homeland = cu:malay
 	}
 
-s:STATE_KACHIN = {
+	s:STATE_KACHIN = {
 		create_state = {
 			country = c:BUR
-			owned_provinces = { x077F7F x096B34 x0BDB4D x0F9164 x118ECF x3002EA x319B9E x363A85 x3DB5A9 x3E79B6 x401054 x47B561 x4D31CA x60CBBF x675150 x695CD8 x6CF865 x7D320E x81E012 x8E1E5B x9339DC x964B33 x9AA00A x9D320D x9DE9F6 xA6F4C3 xB46F84 xB51155 xC1940E xCD31D0 xCFEFDF xD7A648 xDA0253 xE0645B xECACD2 xF212BD xF5193B xF84302 xFE971F xB8B1D2 xD18BAA }
+			owned_provinces = {
+				x096B34 x0BDB4D x118ECF x3002EA x319B9E x363A85 x3DB5A9 x3E79B6 x401054 x4D31CA x60CBBF x675150 x6CF865 x7D320E x8E1E5B x9339DC x964B33 x9D320D xA6F4C3 xB46F84 xB51155 xB8B1D2 xC1940E xCD31D0 xD18BAA xD7A648 xDA0253 xE0645B xF212BD xF5193B xFE971F
+			}
 		}
 
 		add_homeland = cu:burmese
@@ -545,12 +548,11 @@ s:STATE_KACHIN = {
 		add_homeland = cu:shan
 	}
 
-s:STATE_SHAN_STATES = {
+	s:STATE_SHAN_STATES = {
 		create_state = {
 			country = c:BUR
-			owned_provinces = { x26A4FC x375F42 x39659E x422870 x5116F0 x70292A x766EA5 x7D71CA x887519 x97D55A xAFC613 xB09BEA xD04A7B xD9D4B0 xDF2487 }
+			owned_provinces = { x26A4FC x375F42 x39659E x422870 x5116F0 x766EA5 x7D71CA x887519 x97D55A xAFC613 xB09BEA xD04A7B }
 		}
-
 		create_state = {
 			country = c:SHS
 			owned_provinces = { x1D8BBD x2414D9 x27DBA6 x2C8D05 x334200 x34E09D x36C9CC x4D639B x5745FF x66C0CA x747429 x772D64 x90EFDF x9F7026 xA125B4 xC20B31 xE7608F xEAF30B xF1F906 xF65E92 xF6A5C7 }
@@ -560,7 +562,7 @@ s:STATE_SHAN_STATES = {
 		add_homeland = cu:shan
 	}
 
-s:STATE_MANDALAY = {
+	s:STATE_MANDALAY = {
 		create_state = {
 			country = c:BUR
 			owned_provinces = { x212FE8 x2497E7 x26A2E9 x2FF9BD x397139 x546B18 x620442 x6E8FA2 x9070DF xA17AB8 xB7E202 xD2F36A xD5035C xE15EF6 xE2C923 }
@@ -575,7 +577,7 @@ s:STATE_MANDALAY = {
 
 	}
 
-s:STATE_PEGU = {
+	s:STATE_PEGU = {
 		create_state = {
 			country = c:BUR
 			owned_provinces = { x020CFE x02F3AF x1070E0 x11F060 x1FD921 x2906F0 x2BD769 x2D91EF x2F9F98 x595BB6 x81D108 xA85E24 xB0B0A0 xB13330 xC0E31F xC2EA2C xC9BBA0 xCF7060 xF0F78C }
@@ -598,7 +600,7 @@ s:STATE_PEGU = {
 		add_homeland = cu:burmese
 	}
 
-s:STATE_ARAKAN = {
+	s:STATE_ARAKAN = {
 	    create_state = {
 	    	country = c:BIC
 	    	owned_provinces = { x9A018D xD5DB0B xE85BF0 xF691D2 }
