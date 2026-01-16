@@ -1,0 +1,10 @@
+﻿FRC = {
+    color = rgb{ 236 159 90 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { french }
+    capital = STATE_TUSHAN
+}

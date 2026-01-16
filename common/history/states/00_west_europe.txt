@@ -7,6 +7,7 @@ STATES = {
 
 		add_homeland = cu:swedish
 	}
+
 	s:STATE_GOTALAND = {
 		create_state = {
 			country = c:SWE
