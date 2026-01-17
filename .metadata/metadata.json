@@ -11,6 +11,10 @@
         "replace_paths": [
             "common/history/states",
             "common/history/military_formations",
+            "common/history/global",
+            "common/history/trade",
+            "common/history/treaties",
+            "common/history/diplomacy",
             "common/map_data/state_regions"
         ]
     }
