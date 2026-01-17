@@ -269,7 +269,13 @@ STATES = {
 	s:STATE_LANGUEDOC = {
 		create_state = {
 			country = c:FRA
-			owned_provinces = { x106040 x1060C0 x1727F7 x306080 x3784B2 x5615DD x7C1D57 x906080 xB0E000 xBBB6AD xCF9FBF xECF077 xF0C060 }
+			owned_provinces = { x106040 x1727F7 x306080 x3784B2 x5615DD x7C1D57 x906080 xB0E000 xBBB6AD xCF9FBF xECF077 xF0C060 }
+		}
+		create_state = {
+			country = c:ARN
+			owned_provinces = {
+				x1060C0
+			}
 		}
 
 		add_homeland = cu:french
@@ -397,7 +403,13 @@ STATES = {
 	s:STATE_AQUITAINE = {
 		create_state = {
 			country = c:FRA
-			owned_provinces = { x073FC4 x5F7F2D x606DEC x6E16BB x70A080 x76BA85 xA220D0 xBBF036 xCD8E77 xD957E6 xF02080 xF0A080 }
+			owned_provinces = { x073FC4 x5F7F2D x606DEC x70A080 x76BA85 xA220D0 xBBF036 xCD8E77 xD957E6 xF02080 xF0A080 }
+		}
+		create_state = {
+			country = c:NAV
+			owned_provinces = {
+				x6E16BB
+			}
 		}
 
 		add_homeland = cu:french

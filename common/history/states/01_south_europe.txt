@@ -155,15 +155,21 @@ STATES = {
 
 	s:STATE_NEW_CASTILE = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x302080 x2B550F xB0A080 xB5194A xF841E6 xB0A000 xF693FD x92DDDA x89CA9E xCAA3E1 xDCD24C x41C3FC x73D6A9 x093A56 xF44640 x88CEE5 x8010A0 xA1BEC2 }
+			country = c:CAS
+			owned_provinces = { x302080 x2B550F xB0A080 xB5194A xF841E6 xF693FD x92DDDA x89CA9E xCAA3E1 xDCD24C x41C3FC x73D6A9 x093A56 xF44640 x88CEE5 x8010A0 xA1BEC2 }
+		}
+		create_state = {
+			country = c:POR
+			owned_provinces = {
+				xB0A000
+			}
 		}
 		add_homeland = cu:spanish
 	}
 
 	s:STATE_GALICIA = {
 		create_state = {
-			country = c:SPA
+			country = c:POR
 			owned_provinces = { x0EA604 x167F12 x33F984 x50E040 x583E92 xB85939 xD03554 xD0E040 }
 		}
 
@@ -173,8 +179,14 @@ STATES = {
 
 	s:STATE_ASTURIAS = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x0F84B8 x3E77F9 x5060C0 x525202 }
+			country = c:POR
+			owned_provinces = { x3E77F9 x5060C0 }
+		}
+		create_state = {
+			country = c:LEO
+			owned_provinces = {
+				x0F84B8 x525202
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -183,8 +195,28 @@ STATES = {
 
 	s:STATE_OLD_CASTILE = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x0543B8 x10C4E5 x22193A x24A9D6 x3A3528 x4D18FC x50E0C0 x590C75 x5DB702 x702000 x70A000 xA1037C xAC1425 xBF2564 xC3ED38 xCA2220 xCB3245 xD7A4DE xDC8B19 xF02000 xF0A000 xF44AAA }
+			country = c:CAS
+			owned_provinces = {
+				x3A3528 x590C75 x702000 xC3ED38 xCA2220 xD7A4DE xDC8B19 xF02000
+			}
+		}
+		create_state = {
+			country = c:LEO
+			owned_provinces = {
+				x0543B8 x10C4E5 x24A9D6 x4D18FC x50E0C0 x5DB702 x70A000 xA1037C xBF2564 xCB3245 xF0A000 xF44AAA
+			}
+		}
+		create_state = {
+			country = c:POR
+			owned_provinces = {
+				x22193A
+			}
+		}
+		create_state = {
+			country = c:NAV
+			owned_provinces = {
+				xAC1425
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -192,8 +224,14 @@ STATES = {
 
 	s:STATE_BASQUE_COUNTRY = {
 		create_state = {
-			country = c:SPC
-			owned_provinces = { x10E0C0 x48868C x702080 xABE0B3 x9EC9B8 }
+			country = c:NAV
+			owned_provinces = { x10E0C0 x702080 xABE0B3 x9EC9B8 }
+		}
+		create_state = {
+			country = c:LEO
+			owned_provinces = {
+				x48868C
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -202,12 +240,14 @@ STATES = {
 
 	s:STATE_ARAGON = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x202982 x9060C0 x339B06 x2555A4 x076DE0 x3CBF9E x45B331 xA603C7 }
+			country = c:ARN
+			owned_provinces = { x202982 x9060C0 x339B06 x2555A4 x076DE0 xA603C7 x506040 x5FB607 x30A080 }
 		}
 		create_state = {
-			country = c:SPC
-			owned_provinces = { x506040 x5FB607 x30A080 }
+			country = c:CAS
+			owned_provinces = {
+				x45B331 x3CBF9E
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -216,12 +256,8 @@ STATES = {
 
 	s:STATE_CATALONIA = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { xE0C020 xD616D2 x11E041 x906040 xC2FFD9 x890622 }
-		}
-		create_state = {
-			country = c:SPC
-			owned_provinces = { x2914C3 x0C64AC x945748 x08B4D6 x936FF3 }
+			country = c:ARN
+			owned_provinces = { xE0C020 xD616D2 x11E041 x906040 xC2FFD9 x890622 x2914C3 x0C64AC x945748 x08B4D6 x936FF3 }
 		}
 
 		add_homeland = cu:spanish
@@ -230,7 +266,7 @@ STATES = {
 
 	s:STATE_BALEARIC_ISLANDS = {
 		create_state = {
-			country = c:SPA
+			country = c:ARN
 			owned_provinces = { x7D3FD7 x60F080 }
 		}
 
@@ -240,7 +276,7 @@ STATES = {
 
 	s:STATE_LOWER_ANDALUSIA = {
 		create_state = {
-			country = c:SPA
+			country = c:ANL
 			owned_provinces = { x4E5464 xB1108A x911497 x801020 x53634F x4A1438 x3C4E5B x58E3EB x809020 x2B6ABC xD06000 x59202C }
 		}
 
@@ -249,14 +285,14 @@ STATES = {
 
 	s:STATE_UPPER_ANDALUSIA = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x099199 xA0B040 x27E575 x2030C0 xEE7F54 x20B040 x0010A0 x0362A1 x203DB5 xF50658 xEB9217 x07E82B }
+			country = c:ANL
+			owned_provinces = { x099199 xA0B040 x27E575 x2030C0 xEE7F54 x20B040 x0010A0 x0362A1 x203DB5 xEB9217 xBC6ED3 }
 		}
-
 		create_state = {
-			country = c:GBR
-			owned_provinces = { xBC6ED3 }
-			state_type = unincorporated
+			country = c:CAS
+			owned_provinces = {
+				x07E82B xF50658
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -264,8 +300,14 @@ STATES = {
 
 	s:STATE_EXTREMADURA = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { xB4471A x679A01 x009020 x97FBA4 x342BE6 x506000 xC694C3 xF19B02 x7500D4 x30A000 x4A8E78 xE47DCF }
+			country = c:ANL
+			owned_provinces = { xB4471A x679A01 x009020 x506000 xF19B02 x30A000 xE47DCF }
+		}
+		create_state = {
+			country = c:POR
+			owned_provinces = {
+				x7500D4 x4A8E78 x342BE6 xC694C3 x97FBA4
+			}
 		}
 		add_homeland = cu:spanish
 		add_homeland = cu:asturleonese
@@ -273,8 +315,14 @@ STATES = {
 
 	s:STATE_VALENCIA = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x25DD5C x721583 x8FDF80 x99E5CE xCAC27C xDFEF80 xD06040 }
+			country = c:ARN
+			owned_provinces = { x25DD5C x721583 x8FDF80 xCAC27C xDFEF80 xD06040 }
+		}
+		create_state = {
+			country = c:CAS
+			owned_provinces = {
+				x99E5CE
+			}
 		}
 		add_homeland = cu:catalan
 		add_homeland = cu:spanish
@@ -300,8 +348,14 @@ STATES = {
 
 	s:STATE_ALENTEJO = {
 		create_state = {
+			country = c:ANL
+			owned_provinces = { xEBA935 xEFC9BC xB0177A xC3BFC4 xA07080 x8B17E3 x88DCE1 x207080 }
+		}
+		create_state = {
 			country = c:POR
-			owned_provinces = { xEBA935 x84A822 xEFC9BC xB0177A xC3BFC4 xA07080 x8B17E3 x88DCE1 x207080 }
+			owned_provinces = {
+				x84A822
+			}
 		}
 
 		add_homeland = cu:portuguese
@@ -320,7 +374,7 @@ STATES = {
 
 	s:STATE_CANARY_ISLANDS = {
 		create_state = {
-			country = c:SPA
+			country = c:POR
 			owned_provinces = { x20EF01 xf0ef86 x655491 x64c2b3 xc2c164 }
 		}
 
@@ -619,8 +673,20 @@ STATES = {
 
 	s:STATE_MURCIA = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x134657 x626878 x6549AD x71158B xA03040 xB03776 xE0BED4 xB02080 }
+			country = c:CAS
+			owned_provinces = { x134657 x6549AD xA03040 xE0BED4 xB02080 }
+		}
+		create_state = {
+			country = c:ANL
+			owned_provinces = {
+				x71158B
+			}
+		}
+		create_state = {
+			country = c:ARN
+			owned_provinces = {
+				x626878 xB03776
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -628,8 +694,14 @@ STATES = {
 
 	s:STATE_LEON = {
 		create_state = {
-			country = c:SPA
-			owned_provinces = { x0D5242 x2C00C8 x38C557 x70F50D x906201 xB02000 xB1C098 xB3BC6E xD060C0 xD30171 }
+			country = c:POR
+			owned_provinces = { x0D5242 x2C00C8 x38C557 xB02000 xB1C098 xB3BC6E }
+		}
+		create_state = {
+			country = c:LEO
+			owned_provinces = {
+				xD30171 x70F50D x906201 xD060C0
+			}
 		}
 
 		add_homeland = cu:spanish
@@ -639,7 +711,13 @@ STATES = {
 	s:STATE_ENTRE_DOURO_E_MINHO = {
 		create_state = {
 			country = c:POR
-			owned_provinces = { x0EF845 x37ADD8 x641376 xA64B2E xD0A000 xD0E0C0 }
+			owned_provinces = { x0EF845 x641376 xA64B2E xD0A000 xD0E0C0 }
+		}
+		create_state = {
+			country = c:LEO
+			owned_provinces = {
+				x37ADD8
+			}
 		}
 
 		add_homeland = cu:portuguese
