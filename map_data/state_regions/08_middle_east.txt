@@ -147,6 +147,7 @@ STATE_CYPRUS = {
 
 
 
+
         building_sulfur_mine = 5
     }
     naval_exit_id = 3034
@@ -186,7 +187,7 @@ STATE_PALESTINE = {
         building_iron_mine = 24
         building_logging_camp = 5
         building_fishing_wharf = 4
-		building_sulfur_mine = 9
+        building_sulfur_mine = 9
     }
     naval_exit_id = 3034
 }

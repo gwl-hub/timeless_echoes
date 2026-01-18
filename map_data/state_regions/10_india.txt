@@ -560,14 +560,11 @@ STATE_TENASSERIM = {
     }
     naval_exit_id = 3051
 }
-
 ##---修改---##
 STATE_KACHIN = {
     id = 524
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = {
-        x096B34 x0BDB4D x118ECF x3002EA x319B9E x363A85 x3DB5A9 x3E79B6 x401054 x4D31CA x60CBBF x675150 x6CF865 x7D320E x8E1E5B x9339DC x964B33 x9D320D xA6F4C3 xB46F84 xB51155 xB8B1D2 xC1940E xCD31D0 xD18BAA xD7A648 xDA0253 xE0645B xF212BD xF5193B xFE971F
-    }
+    provinces = { x096B34 x0BDB4D x118ECF x3002EA x319B9E x363A85 x3DB5A9 x3E79B6 x401054 x4D31CA x60CBBF x675150 x6CF865 x7D320E x8E1E5B x9339DC x964B33 x9D320D xA6F4C3 xB46F84 xB51155 xB8B1D2 xC1940E xCD31D0 xD18BAA xD7A648 xDA0253 xE0645B xF212BD xF5193B xFE971F }
     traits = { "state_trait_burmese_teak" }
     city = "x81E012"
     farm = "x319B9E"
@@ -581,14 +578,11 @@ STATE_KACHIN = {
         building_gold_mine = 3
     }
 }
-
 ##---修改---##
 STATE_SHAN_STATES = {
     id = 525
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = {
-        "x1D8BBD" "x2414D9" "x26A4FC" "x27DBA6" "x2C8D05" "x334200" "x34E09D" "x36C9CC" "x375F42" "x39659E" "x422870" "x4D639B" "x5116F0" "x5745FF" "x66C0CA" "x747429" "x766EA5" "x772D64" "x7D71CA" "x887519" "x90EFDF" "x97D55A" "x9F7026" "xA125B4" "xAFC613" "xB09BEA" "xC20B31" "xD04A7B" "xE7608F" "xEAF30B" "xF1F906" "xF65E92" "xF6A5C7"
-    }
+    provinces = { "x1D8BBD" "x2414D9" "x26A4FC" "x27DBA6" "x2C8D05" "x334200" "x34E09D" "x36C9CC" "x375F42" "x39659E" "x422870" "x4D639B" "x5116F0" "x5745FF" "x66C0CA" "x747429" "x766EA5" "x772D64" "x7D71CA" "x887519" "x90EFDF" "x97D55A" "x9F7026" "xA125B4" "xAFC613" "xB09BEA" "xC20B31" "xD04A7B" "xE7608F" "xEAF30B" "xF1F906" "xF65E92" "xF6A5C7" }
     traits = { "state_trait_burmese_teak" }
     city = "xD04A7B"
     farm = "xA125B4"

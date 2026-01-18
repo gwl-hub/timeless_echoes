@@ -528,20 +528,17 @@ STATE_ILE_DE_FRANCE = {
         building_logging_camp = 4
     }
 }
-
 ##---修改---##
 STATE_PROVENCE = {
     id = 29
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x3040E0 x31C0DF x5080E0 x6D5E3F xB040E0 xB0C060 xB0C0E0 xC03918 xCB9C34
-    }
+    provinces = { x3040E0 x31C0DF x5080E0 x6D5E3F xB040E0 xB0C060 xB0C0E0 xC03918 xCB9C34 }
     traits = { "state_trait_rhone_river" "state_trait_natural_harbors" }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x31C0DF"
+    port = "x3040E0"
+    farm = "xB0C0E0"
+    mine = "xB040E0"
+    wood = "x3040E0"
     arable_land = 60
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -589,19 +586,16 @@ STATE_LANGUEDOC = {
     }
     naval_exit_id = 3032
 }
-
 ##---修改---##
 STATE_RHONE = {
     id = 32
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x1B4B66 x30C060 x3369C6 x704060 x71A804 x73F176 x7516B6 x8E88DA xB04060 xB8E48D xEF4060
-    }
+    provinces = { x1B4B66 x30C060 x3369C6 x704060 x71A804 x73F176 x7516B6 x8E88DA xB04060 xB8E48D xEF4060 }
     traits = { "state_trait_rhone_river" "state_trait_loire_coalfield" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xB04060"
+    farm = "x704060"
+    mine = "x30C060"
+    wood = "xEF4060"
     arable_land = 110
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_vineyard" }
     capped_resources = {
@@ -611,20 +605,17 @@ STATE_RHONE = {
         building_logging_camp = 14
     }
 }
-
 ##---修改---## STATE_FRENCH_LOW_COUNTRIES
 STATE_ZEELAND = {
     id = 33
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x01C0A0 xC04021
-    }
+    provinces = { x01C0A0 xC04021 }
     traits = { "state_trait_good_soils" "state_trait_nord_pas_de_calais_coalfield" }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x01C0A0"
+    port = "x01C0A0"
+    farm = "x01C0A0"
+    mine = "x01C0A0"
+    wood = "x01C0A0"
     arable_land = 70
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -653,19 +644,16 @@ STATE_PICARDY = {
     }
     naval_exit_id = 3028
 }
-
 ##---修改---## STATE_ALSACE_LORRAINE
 STATE_ALSACE = {
     id = 35
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x6E4891 xCC3250
-    }
+    provinces = { x6E4891 xCC3250 }
     traits = { "state_trait_saar_coalfield" "state_trait_rhine_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x6E4891"
+    farm = "xCC3250"
+    mine = "xCC3250"
+    wood = "x6E4891"
     arable_land = 65
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -760,7 +748,6 @@ STATE_BURGUNDY = {
         building_logging_camp = 9
     }
 }
-
 ##---修改---##
 STATE_CHAMPAGNE = {
     id = 41
@@ -769,7 +756,7 @@ STATE_CHAMPAGNE = {
     traits = { "state_trait_great_terroir" }
     city = "xD6A06D"
     farm = "xEF00DF"
-    mine = "x600883" #修改
+    mine = "x600883"
     wood = "x600883"
     arable_land = 80
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
@@ -778,18 +765,15 @@ STATE_CHAMPAGNE = {
         building_logging_camp = 11
     }
 }
-
 ##---修改---##
 STATE_FRANCHE_COMTE = {
     id = 42
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x3D8EF9 x700060 xA9D961 xB000E0 xCF46D1 xF00060
-    }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x3D8EF9 x700060 xA9D961 xB000E0 xCF46D1 xF00060 }
+    city = "xCF46D1"
+    farm = "xB000E0"
+    mine = "xF00060"
+    wood = "xCF46D1"
     arable_land = 50
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -797,18 +781,15 @@ STATE_FRANCHE_COMTE = {
         building_logging_camp = 9
     }
 }
-
 ##---修改---##
 STATE_LORRAINE = {
     id = 43
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x282DCC x3080E0 x70BFA0 x7FC1E6 xB080E0 xEFBF20
-    }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x282DCC x3080E0 x70BFA0 x7FC1E6 xB080E0 xEFBF20 }
+    city = "xB080E0"
+    farm = "x70BFA0"
+    mine = "x70BFA0"
+    wood = "x3080E0"
     arable_land = 55
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -853,20 +834,17 @@ STATE_ORLEANS = {
         building_logging_camp = 7
     }
 }
-
 ##---修改---##
 STATE_HOLLAND = {
     id = 46
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x777732 x80C0A0
-    }
+    provinces = { x777732 x80C0A0 }
     traits = { "state_trait_rhine_river" "state_trait_natural_harbors" }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x777732"
+    port = "x80C0A0"
+    farm = "x777732"
+    mine = "x777732"
+    wood = "x777732"
     arable_land = 30
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -875,19 +853,16 @@ STATE_HOLLAND = {
     }
     naval_exit_id = 3028
 }
-
 ##---修改---##
 STATE_FRIESLAND = {
     id = 47
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x4141A0 x41C021 x5A48A2 x784B8E xAF3A54 xC041A0 xC0C021 xF9DCA2
-    }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x4141A0 x41C021 x5A48A2 x784B8E xAF3A54 xC041A0 xC0C021 xF9DCA2 }
+    city = "xC0C021"
+    port = "x41C021"
+    farm = "xC041A0"
+    mine = "x4141A0"
+    wood = "x41C021"
     arable_land = 30
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -901,19 +876,16 @@ STATE_FRIESLAND = {
     }
     naval_exit_id = 3027
 }
-
 ##---修改---## STATE_GELRE
 STATE_BRABANT = {
     id = 48
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x0000DF x018061 x4C4894 x800060 x808061 x93FB2E xC0C0A0
-    }
+    provinces = { x0000DF x018061 x4C4894 x800060 x808061 x93FB2E xC0C0A0 }
     traits = { "state_trait_rhine_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xC0C0A0"
+    farm = "x800060"
+    mine = "x018061"
+    wood = "x808061"
     arable_land = 40
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -921,19 +893,16 @@ STATE_BRABANT = {
         building_logging_camp = 9
     }
 }
-
 ##---修改---## STATE_WALLONIA
 STATE_HAINAUT = {
     id = 49
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x2D32D7 x3A5FB9 x5180A0 x5362AC x70C020 x8080A0 x916574 xB0A0C0 xEF2040
-    }
+    provinces = { x2D32D7 x3A5FB9 x5180A0 x5362AC x70C020 x8080A0 x916574 xB0A0C0 xEF2040 }
     traits = { "state_trait_borinage_coalfield" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xB0A0C0"
+    farm = "x916574"
+    mine = "x2D32D7"
+    wood = "xEF2040"
     arable_land = 55
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -944,19 +913,16 @@ STATE_HAINAUT = {
         building_logging_camp = 17
     }
 }
-
 ##---修改---##
 STATE_FLANDERS = {
     id = 50
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x0141A0 x106000 x8041A0 xA0A080 xD0854D xE0A0C0
-    }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x0141A0 x106000 x8041A0 xA0A080 xD0854D xE0A0C0 }
+    city = "xA0A080"
+    port = "x0141A0"
+    farm = "xE0A0C0"
+    mine = "xE0A0C0"
+    wood = "x8041A0"
     arable_land = 90
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -965,19 +931,16 @@ STATE_FLANDERS = {
     }
     naval_exit_id = 3028
 }
-
 ##---新增---##
 STATE_LETHANIA = {
     id = 1500
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x62F70E x7F2E4E xA40093 xA9793B
-    }
+    provinces = { x62F70E x7F2E4E xA40093 xA9793B }
     traits = { "state_trait_danube_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xA40093"
+    farm = "x7F2E4E"
+    mine = "x62F70E"
+    wood = "xA9793B"
     arable_land = 80
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -985,19 +948,16 @@ STATE_LETHANIA = {
         building_logging_camp = 7
     }
 }
-
 ##---修改---##
 STATE_AUSTRIA = {
     id = 51
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x0CBB8F x1180A0 x20CF50 x316141 x84C7C3 x9001A0 xFDA6CB
-    }
+    provinces = { x0CBB8F x1180A0 x20CF50 x316141 x84C7C3 x9001A0 xFDA6CB }
     traits = { "state_trait_danube_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x316141"
+    farm = "x9001A0"
+    mine = "x9001A0"
+    wood = "x0CBB8F"
     arable_land = 80
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1005,19 +965,16 @@ STATE_AUSTRIA = {
         building_logging_camp = 7
     }
 }
-
 ##---修改---##
 STATE_BOHEMIA = {
     id = 52
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x0B9B4F x1D6B94 x2ED2B3 x400226 x465A13 x61902F x67FE18 x716141 x71E041 x74C71F x81C142 x9080A0 x9C175D xAFD2D1 xCDE96E xD286DB xEE1941 xF06141 xF0E041 xFA371D
-    }
+    provinces = { x0B9B4F x1D6B94 x2ED2B3 x400226 x465A13 x61902F x67FE18 x716141 x71E041 x74C71F x81C142 x9080A0 x9C175D xAFD2D1 xCDE96E xD286DB xEE1941 xF06141 xF0E041 xFA371D }
     traits = { "state_trait_elbe_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x81C142"
+    farm = "x9C175D"
+    mine = "x74C71F"
+    wood = "xAFD2D1"
     arable_land = 195
     arable_resources = { "building_rye_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1028,18 +985,15 @@ STATE_BOHEMIA = {
         building_gold_mine = 5
     }
 }
-
 ##---修改---##
 STATE_MORAVIA = {
     id = 53
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x08AA4B x10DFDF x12778D x1D088E x49C8F7 x4B3444 xD9A784 xEF6080
-    }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x08AA4B x10DFDF x12778D x1D088E x49C8F7 x4B3444 xD9A784 xEF6080 }
+    city = "xD9A784"
+    farm = "xEF6080"
+    mine = "x1D088E"
+    wood = "x12778D"
     arable_land = 80
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1047,19 +1001,16 @@ STATE_MORAVIA = {
         building_logging_camp = 14
     }
 }
-
 ##---修改---## STATE_STYRIA
 STATE_CARINTHIA = {
     id = 54
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x017E3C x1101A0 x155A44 x59D927 x86FD73 x8F8020 xB06141 xB4D292
-    }
+    provinces = { x017E3C x1101A0 x155A44 x59D927 x86FD73 x8F8020 xB06141 xB4D292 }
     traits = { "state_trait_drava_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xB06141"
+    farm = "x8F8020"
+    mine = "x59D927"
+    wood = "x86FD73"
     arable_land = 40
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1069,19 +1020,16 @@ STATE_CARINTHIA = {
         building_logging_camp = 8
     }
 }
-
 ##---修改---##
 STATE_TYROL = {
     id = 55
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x039D0F x1120FF x4A9C68 x51C0E0 x5D4166 x9AC196 xAB7EB0 xC74CD7 xD040E0 xD0BF60 xEC6873 xF061C0 xF0E0C0
-    }
+    provinces = { x039D0F x1120FF x4A9C68 x51C0E0 x5D4166 x9AC196 xAB7EB0 xC74CD7 xD040E0 xD0BF60 xEC6873 xF061C0 xF0E0C0 }
     traits = { "state_trait_alps_mountains" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x51C0E0"
+    farm = "x5D4166"
+    mine = "xF0E0C0"
+    wood = "xD0BF60"
     arable_land = 30
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1090,39 +1038,33 @@ STATE_TYROL = {
         building_logging_camp = 9
     }
 }
-
 ##---修改---## STATE_SOUTH_TYROL
 STATE_ISARIA = {
     id = 56
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x18A2E1 x704A5F xC347B1 xDBB84C
-    }
+    provinces = { x18A2E1 x704A5F xC347B1 xDBB84C }
     traits = { "state_trait_alps_mountains" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xC347B1"
+    farm = "xDBB84C"
+    mine = "xDBB84C"
+    wood = "xC347B1"
     arable_land = 30
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
         building_logging_camp = 6
     }
 }
-
 ##---修改---##
 STATE_POMERANIA = {
     id = 57
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x19AE19 x3C26DD x6A53CF x8001A0 x86E6F2 x89A2A9 x8C6982 x8D1E12 xA0C020 xA9BD82 xCDEAE4 xD4C37D xEF5730
-    }
+    provinces = { x19AE19 x3C26DD x6A53CF x8001A0 x86E6F2 x89A2A9 x8C6982 x8D1E12 xA0C020 xA9BD82 xCDEAE4 xD4C37D xEF5730 }
     traits = { "state_trait_oder_river" }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x6A53CF"
+    port = "xD4C37D"
+    farm = "xA0C020"
+    mine = "x19AE19"
+    wood = "xA0C020"
     arable_land = 55
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1131,21 +1073,17 @@ STATE_POMERANIA = {
     }
     naval_exit_id = 3019
 }
-
 ##---修改---##
 STATE_ELBE = {
     id = 58
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x418061 x587297 x68BE66 xA5E2E8 xC08061 xF54C13
-    }
-    prime_land = { "xC080E0" }
+    provinces = { x418061 x587297 x68BE66 xA5E2E8 xC08061 xF54C13 }
     traits = { "state_trait_elbe_river" "state_trait_hamburger_hafen" }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x587297"
+    port = "x68BE66"
+    farm = "xC08061"
+    mine = "x587297"
+    wood = "xA5E2E8"
     arable_land = 30
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1158,19 +1096,16 @@ STATE_ELBE = {
     }
     naval_exit_id = 3027
 }
-
 ##---修改---## STATE_EAST_SWITZERLAND
 STATE_ALPS = {
     id = 59
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x11C0E0 x7E4B86 x90C0E0 xD00161 xD0C0E0
-    }
+    provinces = { x11C0E0 x7E4B86 x90C0E0 xD00161 xD0C0E0 }
     traits = { "state_trait_alps_mountains" "state_trait_rhine_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x5FB41E"
+    farm = "x7E4B86"
+    mine = "x90C0E0"
+    wood = "xD00161"
     arable_land = 40
     arable_resources = { "building_rye_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1179,19 +1114,16 @@ STATE_ALPS = {
         building_logging_camp = 17
     }
 }
-
 ##---修改---## STATE_WEST_SWITZERLAND
 STATE_AARGAU = {
     id = 60
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x117FE0 x508060 x5FB41E x7ACC0B x9041E0 x9080E0 xA042B5 xD08060 xE51E78 xEBF5B1 xED07F7
-    }
+    provinces = { x117FE0 x508060 x5FB41E x7ACC0B x9041E0 x9080E0 xA042B5 xD08060 xE51E78 xEBF5B1 xED07F7 }
     traits = { "state_trait_alps_mountains" "state_trait_rhine_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xED07F7"
+    farm = "xD08060"
+    mine = "x9080E0"
+    wood = "xA042B5"
     arable_land = 50
     arable_resources = { "building_rye_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1201,20 +1133,17 @@ STATE_AARGAU = {
         building_logging_camp = 6
     }
 }
-
 ##---修改---##
 STATE_WESTPHALIA = {
     id = 61
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x1DD141 x218061 x41C0A0 x910095 x9F0060 xA001E0 xA08061
-    }
-    prime_land = {  }
+    provinces = { x1DD141 x218061 x41C0A0 x910095 x9F0060 xA001E0 xA08061 }
+    prime_land = {}
     traits = { "state_trait_ruhr_coalfield" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xA08061"
+    farm = "x1DD141"
+    mine = "x218061"
+    wood = "x1DD141"
     arable_land = 60
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1224,20 +1153,17 @@ STATE_WESTPHALIA = {
         building_logging_camp = 24
     }
 }
-
 ##---修改---## STATE_ANHALT
 STATE_OSTFALEN = {
     id = 62
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x12694A x2180E0 x392FDA x694B91 x7C8FD3 xA080E0 xA51232 xA61E6E xBBA504 xC080E0 xCBA4A5 xED8F7B
-    }
-    prime_land = {  }
+    provinces = { x12694A x2180E0 x392FDA x694B91 x7C8FD3 xA080E0 xA51232 xA61E6E xBBA504 xC080E0 xCBA4A5 xED8F7B }
+    prime_land = {}
     traits = { "state_trait_elbe_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xA61E6E"
+    farm = "xBBA504"
+    mine = "xA61E6E"
+    wood = "xA51232"
     arable_land = 75
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1245,19 +1171,16 @@ STATE_OSTFALEN = {
         building_logging_camp = 20
     }
 }
-
 ##---新增---##
 STATE_SAARLAND = {
     id = 1501
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x4899A2 xC5F13A xD001A0 xF0C0A0
-    }
+    provinces = { x4899A2 xC5F13A xD001A0 xF0C0A0 }
     traits = { "state_trait_rhine_river" "state_trait_great_terroir" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xD001A0"
+    farm = "x4899A2"
+    mine = "x4899A2"
+    wood = "xF0C0A0"
     arable_land = 55
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1266,19 +1189,16 @@ STATE_SAARLAND = {
         building_logging_camp = 11
     }
 }
-
 ##---修改---##
 STATE_RHINELAND = {
     id = 63
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x29CCD6 x518021 x904020 xC1B963 xD080A0
-    }
+    provinces = { x29CCD6 x518021 x904020 xC1B963 xD080A0 }
     traits = { "state_trait_rhine_river" "state_trait_great_terroir" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x904020"
+    farm = "x707505"
+    mine = "x11C021"
+    wood = "xD080A0"
     arable_land = 55
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1287,19 +1207,16 @@ STATE_RHINELAND = {
         building_logging_camp = 11
     }
 }
-
 ##---修改---##
 STATE_NORTH_RHINE = {
     id = 64
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x486F6A x8001E0 x834B66 x9F4072
-    }
+    provinces = { x486F6A x8001E0 x834B66 x9F4072 }
     traits = { "state_trait_rhine_river" "state_trait_ruhr_coalfield" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x9F4072"
+    farm = "x518021"
+    mine = "x834B66"
+    wood = "x486F6A"
     arable_land = 77
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1308,19 +1225,16 @@ STATE_NORTH_RHINE = {
         building_logging_camp = 7
     }
 }
-
 ##---新增---##
 STATE_NAHELAND = {
     id = 1502
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x11C021 x5D7A68 x707505 x90C020
-    }
+    provinces = { x11C021 x5D7A68 x707505 x90C020 }
     traits = { "state_trait_rhine_river" "state_trait_ruhr_coalfield" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x90C020"
+    farm = "x5D7A68"
+    mine = "x707505"
+    wood = "x11C021"
     arable_land = 77
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
@@ -1329,19 +1243,16 @@ STATE_NAHELAND = {
         building_logging_camp = 7
     }
 }
-
 ##---修改---## STATE_BRANDENBURG
 STATE_NORDMARK = {
     id = 65
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x069CFB x61C0A0 x82F9A8 x83B1A8 x9E7304 xA040A0 xE0C0A0 xF8D457
-    }
+    provinces = { x069CFB x61C0A0 x82F9A8 x83B1A8 x9E7304 xA040A0 xE0C0A0 xF8D457 }
     traits = { "state_trait_oder_river" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "xF8D457"
+    farm = "x83B1A8"
+    mine = "xE0C0A0"
+    wood = "x82F9A8"
     arable_land = 50
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1349,19 +1260,16 @@ STATE_NORDMARK = {
         building_logging_camp = 6
     }
 }
-
 ##---修改---## STATE_SCHLESWIG_HOLSTEIN
 STATE_HOLSTEIN = {
     id = 66
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x64824C x804160 xBFCC21 xE000A0
-    }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x64824C x804160 xBFCC21 xE000A0 }
+    city = "x64824C"
+    port = "x804160"
+    farm = "xBFCC21"
+    mine = "xE000A0"
+    wood = "x804160"
     arable_land = 40
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1370,19 +1278,16 @@ STATE_HOLSTEIN = {
     }
     naval_exit_id = 3019
 }
-
 ##---新增---##
 STATE_SCHLESWIG = {
     id = 1503
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x00C060 x78B203 xE3C876
-    }
-    city = ""
-    port = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    provinces = { x00C060 x78B203 xE3C876 }
+    city = "x00C060"
+    port = "x78B203"
+    farm = "x78B203"
+    mine = "x78B203"
+    wood = "x00C060"
     arable_land = 40
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
     capped_resources = {
@@ -1391,34 +1296,28 @@ STATE_SCHLESWIG = {
     }
     naval_exit_id = 3019
 }
-
 ##---修改---## STATE_WURTTEMBERG
 STATE_SCHWAB = {
     id = 67
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x118060 x565185 x8F0060 x908060 xAEBA2A xB00160 xB08061
-    }
-    prime_land = {  }
+    provinces = { x118060 x565185 x8F0060 x908060 xAEBA2A xB00160 xB08061 }
+    prime_land = {}
     traits = { "state_trait_black_forest" }
-    city = ""
-    farm = ""
-    mine = ""
-    wood = ""
+    city = "x118060"
+    farm = "xB08061"
+    mine = "xAEBA2A"
+    wood = "x118060"
     arable_land = 70
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
     capped_resources = {
         building_logging_camp = 9
     }
 }
-
 ##---修改---## STATE_BADEN
 STATE_WEST_FRANKEN = {
     id = 68
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x1141A0 x11C0A0 x1357DB x2248E2 x3E794B x4101A0 x418021 x5101A0 x8B7C67 x90C0A0 xC08020 xE0A2B9 xFF1DBB
-    }
+    provinces = { x1141A0 x11C0A0 x1357DB x2248E2 x3E794B x4101A0 x418021 x5101A0 x8B7C67 x90C0A0 xC08020 xE0A2B9 xFF1DBB }
     traits = { "state_trait_rhine_river" "state_trait_black_forest" }
     city = ""
     farm = ""
@@ -1432,14 +1331,11 @@ STATE_WEST_FRANKEN = {
         building_logging_camp = 11
     }
 }
-
 ##---修改---## STATE_HANNOVER
 STATE_ENGERN = {
     id = 69
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x165E05 x1BA4F6 x4101E0 x4D62A0 x8080E0 xBF00DF xC00161 xECC3B4
-    }
+    provinces = { x165E05 x1BA4F6 x4101E0 x4D62A0 x8080E0 xBF00DF xC00161 xECC3B4 }
     city = ""
     port = ""
     farm = ""
@@ -1458,15 +1354,12 @@ STATE_ENGERN = {
     }
     naval_exit_id = 3027
 }
-
 ##---修改---## STATE_BRUNSWICK
 STATE_THURINGEN = {
     id = 70
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x3C9B93 x43D537 x4C16EA x51C021 x66FE0A
-    }
-    prime_land = {  }
+    provinces = { x3C9B93 x43D537 x4C16EA x51C021 x66FE0A }
+    prime_land = {}
     city = ""
     farm = ""
     mine = ""
@@ -1480,14 +1373,11 @@ STATE_THURINGEN = {
         building_logging_camp = 6
     }
 }
-
 ##---修改---##
 STATE_BAVARIA = {
     id = 71
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x318021 x68CE1C x6EA29B x8C26DD xB00121 xE75868 xE76994 xFE59E7
-    }
+    provinces = { x318021 x68CE1C x6EA29B x8C26DD xB00121 xE75868 xE76994 xFE59E7 }
     traits = { "state_trait_danube_river" }
     city = "xE76994"
     farm = "xFE59E7"
@@ -1502,14 +1392,11 @@ STATE_BAVARIA = {
         building_logging_camp = 23
     }
 }
-
 ##---修改---##
 STATE_FRANCONIA = {
     id = 72
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x100060 x318061 x5141A0 x51C0A0 x9040A0 xA55FB1 xC541D2 xD04121 xD0C021 xD0C0A0
-    }
+    provinces = { x100060 x318061 x5141A0 x51C0A0 x9040A0 xA55FB1 xC541D2 xD04121 xD0C021 xD0C0A0 }
     city = ""
     farm = ""
     mine = ""
@@ -1521,14 +1408,11 @@ STATE_FRANCONIA = {
         building_logging_camp = 17
     }
 }
-
 ##---修改---## STATE_SAXONY
 STATE_MISNIENSKA = {
     id = 73
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x31E0C0 x618061 x795368 x8A448C x917939 xAFDFBF xC00A37 xCF5D8E
-    }
+    provinces = { x31E0C0 x618061 x795368 x8A448C x917939 xAFDFBF xC00A37 xCF5D8E }
     traits = { "state_trait_elbe_river" }
     city = ""
     farm = ""
@@ -1543,14 +1427,11 @@ STATE_MISNIENSKA = {
         building_logging_camp = 6
     }
 }
-
 ##---修改---## STATE_HESSE
 STATE_NORDGAU = {
     id = 74
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x010AD7 x0B0DBA x3101A0 x648AD1 x82F4B9 xA40163 xA7094D xB08021 xD041A0 xF91154
-    }
+    provinces = { x010AD7 x0B0DBA x3101A0 x648AD1 x82F4B9 xA40163 xA7094D xB08021 xD041A0 xF91154 }
     city = ""
     farm = ""
     mine = ""
@@ -1564,15 +1445,12 @@ STATE_NORDGAU = {
         building_logging_camp = 8
     }
 }
-
 ##---修改---## STATE_MECKLENBURG
 STATE_BILLUNGER = {
     id = 75
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x12E54F x24CA48 x4545BE x567452 x60809F xA04121 xD8F441 xD9A469 xE041A0 xE080A0 xE1A03A
-    }
-    prime_land = {  }
+    provinces = { x12E54F x24CA48 x4545BE x567452 x60809F xA04121 xD8F441 xD9A469 xE041A0 xE080A0 xE1A03A }
+    prime_land = {}
     city = ""
     port = ""
     farm = ""
@@ -1586,14 +1464,11 @@ STATE_BILLUNGER = {
     }
     naval_exit_id = 3019
 }
-
 ##---修改---##
 STATE_RUHR = {
     id = 584
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x0180E0 x2101E0 xD08021
-    }
+    provinces = { x0180E0 x2101E0 xD08021 }
     traits = { "state_trait_rhine_river" "state_trait_ruhr_coalfield" }
     city = "x2101E0"
     farm = "x5101A0"
@@ -1607,14 +1482,11 @@ STATE_RUHR = {
         building_logging_camp = 4
     }
 }
-
 ##---新增---##
 STATE_LAUSITZ = {
     id = 1504
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x169073 x34386E x43CE26 x614121 x76EF4E x9B9076 xA65DA6 xDF4020
-    }
+    provinces = { x169073 x34386E x43CE26 x614121 x76EF4E x9B9076 xA65DA6 xDF4020 }
     traits = { "state_trait_rhine_river" "state_trait_ruhr_coalfield" }
     city = ""
     farm = ""
@@ -1628,14 +1500,11 @@ STATE_LAUSITZ = {
         building_logging_camp = 4
     }
 }
-
 ##---新增---##
 STATE_WARTHELAND = {
     id = 1505
     subsistence_building = "building_subsistence_farm"
-    provinces = {
-        x28CEC2 x514C51 x60BF20 xB90BFF xF77289
-    }
+    provinces = { x28CEC2 x514C51 x60BF20 xB90BFF xF77289 }
     traits = { "state_trait_rhine_river" "state_trait_ruhr_coalfield" }
     city = ""
     farm = ""
