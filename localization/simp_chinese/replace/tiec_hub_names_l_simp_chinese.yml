@@ -135,14 +135,116 @@
  HUB_NAME_STATE_SCHWAB_farm: "弗赖堡"
  HUB_NAME_STATE_SCHWAB_wood: "乌尔姆"
 
+ HUB_NAME_STATE_WEST_FRANKEN_city: "法兰克福"
+ #HUB_NAME__port: ""
+ HUB_NAME_STATE_WEST_FRANKEN_farm: "威斯巴登"
+ HUB_NAME_STATE_WEST_FRANKEN_mine: "吉森"
+ HUB_NAME_STATE_WEST_FRANKEN_wood: "海德堡"
+
+ HUB_NAME_STATE_ENGERN_city: "奥尔登堡"
+ HUB_NAME_STATE_ENGERN_port: "布特亚丁根"
+ HUB_NAME_STATE_ENGERN_mine: "比勒费尔德"
+ HUB_NAME_STATE_ENGERN_farm: "奥斯纳布吕克"
+ HUB_NAME_STATE_ENGERN_wood: "弗希塔"
+
+ HUB_NAME_STATE_THURINGEN_city: "爱尔福特"
+ HUB_NAME_STATE_THURINGEN_mine: "诺德豪森"
+ HUB_NAME_STATE_THURINGEN_farm: "韦尼格罗德"
+ HUB_NAME_STATE_THURINGEN_wood: "瑙姆堡"
+
+ HUB_NAME_STATE_BAVARIA_city: "慕尼黑"
+ HUB_NAME_STATE_BAVARIA_mine: "罗森海姆"
+ HUB_NAME_STATE_BAVARIA_farm: "雷根斯堡"
+ HUB_NAME_STATE_BAVARIA_wood: "普拉特灵"
+
+ HUB_NAME_STATE_FRANCONIA_city: "纽伦堡"
+ HUB_NAME_STATE_FRANCONIA_mine: "富尔达"
+ HUB_NAME_STATE_FRANCONIA_farm: "科堡"
+ HUB_NAME_STATE_FRANCONIA_wood: "维尔茨堡"
+
+ HUB_NAME_STATE_MISNIENSKA_city: "德累斯顿"
+ HUB_NAME_STATE_MISNIENSKA_mine: "莱比锡"
+ HUB_NAME_STATE_MISNIENSKA_farm: "迈森"
+ HUB_NAME_STATE_MISNIENSKA_wood: "格拉"
+
+ HUB_NAME_STATE_NORDGAU_city: "安贝格"
+ HUB_NAME_STATE_NORDGAU_farm: "茨维瑟尔"
+ HUB_NAME_STATE_NORDGAU_mine: "魏登"
+ HUB_NAME_STATE_NORDGAU_wood: "英戈尔施塔特"
+
+ HUB_NAME_STATE_RUHR_city: "杜塞尔多夫"
+ HUB_NAME_STATE_RUHR_mine: "佐林根"
+ HUB_NAME_STATE_RUHR_wood: "锡根"
+ HUB_NAME_STATE_RUHR_farm: "圣奥古斯丁"
+
  HUB_NAME_STATE_WARTHELAND_city: "施塔加德"
- HUB_NAME__port: ""
- HUB_NAME__farm: ""
- HUB_NAME__mine: ""
- HUB_NAME__wood: ""
+ #HUB_NAME__port: ""
+ HUB_NAME_STATE_WARTHELAND_farm: "库斯特林"
+ HUB_NAME_STATE_WARTHELAND_mine: "古本"
+ HUB_NAME_STATE_WARTHELAND_wood: "格林贝格"
 
  HUB_NAME_STATE_LAUSITZ_city: "科特布斯"
- HUB_NAME__port: ""
- HUB_NAME__farm: ""
- HUB_NAME__mine: ""
- HUB_NAME__wood: ""
+ #HUB_NAME__port: ""
+ HUB_NAME_STATE_LAUSITZ_farm: "于特博格"
+ HUB_NAME_STATE_LAUSITZ_mine: "采尔布斯特"
+ HUB_NAME_STATE_LAUSITZ_wood: "拉德贝格"
+
+
+####---------南欧---------####
+ HUB_NAME_STATE_ROMAGNA_city: "博洛尼亚"
+ HUB_NAME_STATE_ROMAGNA_port: "拉文纳"
+ HUB_NAME_STATE_ROMAGNA_mine: "巴尼奥-迪罗马涅"
+ HUB_NAME_STATE_ROMAGNA_farm: "圣马力诺"
+ HUB_NAME_STATE_ROMAGNA_wood: "费拉拉"
+
+ HUB_NAME_STATE_UMBRIA_city: "安科纳"
+ HUB_NAME_STATE_UMBRIA_port: "佩萨罗"
+ HUB_NAME_STATE_UMBRIA_mine: "佩鲁贾"
+ HUB_NAME_STATE_UMBRIA_farm: "法布里亚诺"
+ HUB_NAME_STATE_UMBRIA_wood: "乌尔比诺"
+
+ HUB_NAME_STATE_CARNIOLA_city: "卢布尔雅那"
+ HUB_NAME_STATE_CARNIOLA_mine: "普图伊"
+ HUB_NAME_STATE_CARNIOLA_farm: "马里博尔"
+ HUB_NAME_STATE_CARNIOLA_wood: "新梅斯托"
+
+ ####---------东欧---------####
+ HUB_NAME_STATE_MAZOVIA_city: "普沃茨克"
+ HUB_NAME_STATE_MAZOVIA_mine: "姆瓦瓦"
+ HUB_NAME_STATE_MAZOVIA_farm: "沃姆扎"
+ HUB_NAME_STATE_MAZOVIA_wood: "努尔"
+
+ HUB_NAME_STATE_PODLASKIE_city: "比亚韦斯托克"
+ HUB_NAME_STATE_PODLASKIE_mine: "奥古斯图夫"
+ HUB_NAME_STATE_PODLASKIE_farm: "苏瓦乌基"
+ HUB_NAME_STATE_PODLASKIE_wood: "瓦佩"
+
+ HUB_NAME_STATE_GREATER_POLAND_city: "华沙"
+ HUB_NAME_STATE_GREATER_POLAND_mine: "罗兹"
+ HUB_NAME_STATE_GREATER_POLAND_farm: "卡利什"
+ HUB_NAME_STATE_GREATER_POLAND_wood: "琴斯托霍瓦"
+
+ HUB_NAME_STATE_SANDOMIRENSIS_city: "拉多姆"
+ HUB_NAME_STATE_SANDOMIRENSIS_mine: "桑多梅日"
+ HUB_NAME_STATE_SANDOMIRENSIS_farm: "斯坦日察"
+ HUB_NAME_STATE_SANDOMIRENSIS_wood: "切辛斯基"
+
+ HUB_NAME_STATE_KALVARIJA_city: "阿利图斯"
+ HUB_NAME_STATE_KALVARIJA_mine: "普列奈"
+ HUB_NAME_STATE_KALVARIJA_farm: "加尔利阿瓦"
+ HUB_NAME_STATE_KALVARIJA_wood: "沃祖伦"
+
+ HUB_NAME_STATE_VOLHYNIA_city: "卢茨克"
+ HUB_NAME_STATE_VOLHYNIA_mine: "萨尔内"
+ HUB_NAME_STATE_VOLHYNIA_farm: "杜布诺"
+ HUB_NAME_STATE_VOLHYNIA_wood: "里夫内"
+
+ HUB_NAME_STATE_CHELM_city: "科韦利"
+ HUB_NAME_STATE_CHELM_mine: "罗伊斯彻"
+ HUB_NAME_STATE_CHELM_farm: "图里西克"
+ HUB_NAME_STATE_CHELM_wood: "卡拉辛"
+
+ HUB_NAME_STATE_WRATISLAVIA_city: "卡缅涅茨"
+ HUB_NAME_STATE_WRATISLAVIA_mine: "切基诺沃格拉德"
+ HUB_NAME_STATE_WRATISLAVIA_farm: "列季切夫"
+ HUB_NAME_STATE_WRATISLAVIA_wood: "巴尔"
