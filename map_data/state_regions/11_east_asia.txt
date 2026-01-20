@@ -19,6 +19,7 @@ STATE_DZUNGARIA = {
         undiscovered_amount = 10
     }
 }
+
 ##---修改---##
 STATE_TIANSHAN = {
     id = 479
@@ -32,16 +33,17 @@ STATE_TIANSHAN = {
     arable_land = 40
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" }
 }
+
 ##---修改---##
 STATE_SICHUAN = {
     id = 480
     subsistence_building = "building_subsistence_rice_farm"
     provinces = { x0502BE x092323 x09C8CB x0BAD6F x0D68E8 x102905 x11062E x11B3F7 x12B742 x143D50 x154288 x157E2E x162AC1 x1C5B2A x1C8A07 x2332C5 x24A95A x25C936 x2CC651 x2F07EE x39A321 x3E073E x411CFE x41F76A x42DB73 x49C4AB x4BBCD9 x4C02B1 x5056A4 x5304E5 x59CA77 x5D7F15 x5F792D x60B060 x6FFCF0 x710D15 x735688 x745C03 x7511D0 x7D9239 x7F3356 x7F900E x83A248 x85F99B x87C535 x891A77 x8A6C0F x8B74E5 x8C298E x8D0615 x8F60D5 x8FC46D x93091D x98345A x9F1EF5 x9F88D3 xA1C52B xAD69D9 xAE99AF xAF900C xB391A8 xBAD952 xBB4B6C xBC9630 xBE3227 xBE3ADF xBF0445 xBFC5D3 xC38352 xC5FA12 xC97B8A xCAEF49 xD3C3F5 xD57DC5 xD7D182 xD91B4A xE0B060 xE9438D xEA3DB0 xF0F6C5 xF47E4A xFF933F }
     traits = { "state_trait_yangtze_river" "state_trait_the_red_basin" }
-    city = "x60E0D5"
-    farm = "x28C7CA"
+    city = ""
+    farm = ""
     mine = "xF0F6C5"
-    wood = "xC943C3"
+    wood = ""
     arable_land = 330
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_opium_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_vineyard" }
     capped_resources = {
@@ -50,6 +52,7 @@ STATE_SICHUAN = {
         building_logging_camp = 23
     }
 }
+
 ##---修改---##
 STATE_YUNNAN = {
     id = 481
@@ -68,6 +71,7 @@ STATE_YUNNAN = {
         building_logging_camp = 17
     }
 }
+
 ##---修改---## STATE_GUIZHOU
 STATE_ZANGKE = {
     id = 482
@@ -85,6 +89,7 @@ STATE_ZANGKE = {
         building_logging_camp = 26
     }
 }
+
 ##---修改---## STATE_SHAOZHOU
 STATE_NANHAI = {
     id = 483
@@ -105,6 +110,7 @@ STATE_NANHAI = {
     }
     naval_exit_id = 3056
 }
+
 ##---修改---##
 STATE_ALXA = {
     id = 484
@@ -144,6 +150,7 @@ STATE_HINGGAN = {
         building_logging_camp = 6
     }
 }
+
 ##---修改---## STATE_GUANGXI
 STATE_HEPU = {
     id = 486
@@ -151,6 +158,7 @@ STATE_HEPU = {
     provinces = { x0422AC x32BFFB x37E3AC x477755 x4E581C x53ABCA x58D3A8 x6D1ACD x702462 x7131E0 x8D45C0 x94D1BC x9A21B1 xA98A12 xA9B6D4 xBC6F1C xC3BDF0 xC407AF xC77200 xDCC7E1 xE38868 xF0F0A0 }
     traits = { "state_trait_pearl_river" }
     city = "x37E3AC"
+    port = ""
     farm = "x8834F9"
     mine = "x505080"
     wood = "xCC1018"
@@ -159,7 +167,9 @@ STATE_HEPU = {
     capped_resources = {
         building_logging_camp = 9
     }
+    naval_exit_id = 3054
 }
+
 ##---修改---##
 STATE_BEIJING = {
     id = 487
@@ -206,6 +216,7 @@ STATE_SHENGJING = {
     }
     naval_exit_id = 3057
 }
+
 ##---修改---##
 STATE_OUTER_MANCHURIA = {
     id = 488
@@ -237,6 +248,7 @@ STATE_OUTER_MANCHURIA = {
     }
     naval_exit_id = 3059
 }
+
 ##---修改---##
 STATE_SOUTHERN_MANCHURIA = {
     id = 489
@@ -256,6 +268,7 @@ STATE_SOUTHERN_MANCHURIA = {
         building_fishing_wharf = 8
     }
 }
+
 ##---修改---##
 STATE_NORTHERN_MANCHURIA = {
     id = 490
@@ -297,6 +310,7 @@ STATE_SHANXI = {
         undiscovered_amount = 30
     }
 }
+
 ##---修改---##
 STATE_NINGXIA = {
     id = 492
@@ -313,6 +327,7 @@ STATE_NINGXIA = {
         building_logging_camp = 8
     }
 }
+
 ##---修改---##
 STATE_GANSU = {
     id = 493
@@ -328,6 +343,7 @@ STATE_GANSU = {
         building_logging_camp = 5
     }
 }
+
 ##---修改---##
 STATE_XIAN = {
     id = 494
@@ -367,6 +383,7 @@ STATE_QINGHAI = {
         building_logging_camp = 6
     }
 }
+
 ##---修改---## STATE_CHONGQING
 STATE_DONGCHUAN = {
     id = 496
@@ -388,6 +405,7 @@ STATE_DONGCHUAN = {
         undiscovered_amount = 10
     }
 }
+
 ##---修改---## STATE_GUANGDONG
 STATE_GUANGZHOU = {
     id = 497
@@ -407,6 +425,7 @@ STATE_GUANGZHOU = {
     }
     naval_exit_id = 3056
 }
+
 ##---修改---##
 STATE_FUJIAN = {
     id = 498
@@ -425,6 +444,7 @@ STATE_FUJIAN = {
     }
     naval_exit_id = 3056
 }
+
 ##---修改---## STATE_ZHEJIANG
 STATE_KUAIJI = {
     id = 499
@@ -443,6 +463,7 @@ STATE_KUAIJI = {
     }
     naval_exit_id = 3058
 }
+
 ##---修改---##
 STATE_JIANGSU = {
     id = 500
@@ -461,6 +482,7 @@ STATE_JIANGSU = {
     }
     naval_exit_id = 3057
 }
+
 ##---修改---## STATE_NANJING
 STATE_DANYANG = {
     id = 501
@@ -518,6 +540,7 @@ STATE_ZHILI = {
     }
     naval_exit_id = 3057
 }
+
 ##---修改---## STATE_JIANGXI
 STATE_LULING = {
     id = 504
@@ -535,6 +558,7 @@ STATE_LULING = {
         building_logging_camp = 15
     }
 }
+
 ##---修改---##
 STATE_SOUTHERN_ANHUI = {
     id = 505
@@ -568,6 +592,7 @@ STATE_NORTHERN_ANHUI = {
         building_logging_camp = 6
     }
 }
+
 ##---修改---## STATE_WESTERN_HUBEI
 STATE_WULING = {
     id = 507
@@ -584,6 +609,7 @@ STATE_WULING = {
         building_logging_camp = 9
     }
 }
+
 ##---修改---## STATE_EASTERN_HUBEI
 STATE_JIANGXIA = {
     id = 508
@@ -600,6 +626,7 @@ STATE_JIANGXIA = {
         building_logging_camp = 8
     }
 }
+
 ##---修改---##
 STATE_HUNAN = {
     id = 509
@@ -659,6 +686,7 @@ STATE_SHANDONG = {
     }
     naval_exit_id = 3057
 }
+
 ##---修改---## STATE_SUZHOU
 STATE_GUANGLING = {
     id = 512
@@ -678,6 +706,7 @@ STATE_GUANGLING = {
     }
     naval_exit_id = 3058
 }
+
 ##---修改---##
 STATE_ULIASTAI = {
     id = 513
@@ -696,6 +725,7 @@ STATE_ULIASTAI = {
         building_logging_camp = 5
     }
 }
+
 ##---修改---##
 STATE_URGA = {
     id = 514
@@ -763,6 +793,7 @@ STATE_BANGKOK = {
     naval_exit_id = 3053
 }
 ##---修改---## STATE_TONKIN
+
 STATE_JIAOZHI = {
     id = 517
     subsistence_building = "building_subsistence_rice_farm"
@@ -786,6 +817,7 @@ STATE_JIAOZHI = {
     }
     naval_exit_id = 3054
 }
+
 ##---修改---##
 STATE_ANNAM = {
     id = 518
@@ -835,6 +867,7 @@ STATE_MEKONG = {
     }
     naval_exit_id = 3053
 }
+
 ##---修改---##
 STATE_LAOS = {
     id = 520
@@ -1230,6 +1263,7 @@ STATE_PYONGYANG = {
     }
     naval_exit_id = 3057
 }
+
 ##---新增---##
 STATE_XIZHOU = {
     id = 1700
@@ -1251,6 +1285,7 @@ STATE_XIZHOU = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_HEZHONG = {
     id = 1701
@@ -1272,6 +1307,7 @@ STATE_HEZHONG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_YUNMENG = {
     id = 1702
@@ -1293,6 +1329,7 @@ STATE_YUNMENG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_YONGCHANG = {
     id = 1703
@@ -1314,6 +1351,7 @@ STATE_YONGCHANG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_BEIHAI = {
     id = 1704
@@ -1335,6 +1373,7 @@ STATE_BEIHAI = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_XINGANLING = {
     id = 1705
@@ -1356,6 +1395,7 @@ STATE_XINGANLING = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_HANZHONG = {
     id = 1706
@@ -1377,6 +1417,7 @@ STATE_HANZHONG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_SHUZHONG = {
     id = 1707
@@ -1398,6 +1439,7 @@ STATE_SHUZHONG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_LINGNAN = {
     id = 1708
@@ -1419,6 +1461,7 @@ STATE_LINGNAN = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_CANGWU = {
     id = 1709
@@ -1440,6 +1483,7 @@ STATE_CANGWU = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_QIANZHONG = {
     id = 1710
@@ -1461,6 +1505,7 @@ STATE_QIANZHONG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_XIANGYANG = {
     id = 1711
@@ -1482,6 +1527,7 @@ STATE_XIANGYANG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_POYANG = {
     id = 1712
@@ -1503,6 +1549,7 @@ STATE_POYANG = {
         undiscovered_amount = 10
     }
 }
+
 ##---新增---##
 STATE_JIBEI = {
     id = 1713
