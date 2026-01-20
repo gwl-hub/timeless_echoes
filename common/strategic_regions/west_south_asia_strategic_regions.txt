@@ -64,8 +64,10 @@ region_punjab = {
 region_himalayas = {
 	graphical_culture = "asian"
 	capital_province = x06698A
-	map_color = { 177 207 205 }
-	states = { STATE_HIMALAYAS STATE_LHASA STATE_NGARI STATE_KASHMIR STATE_QINGHAI STATE_EASTERN_HIMALAYAS }
+	map_color = rgb{ 177 207 205 }
+	states = {
+		STATE_HIMALAYAS STATE_LHASA STATE_NGARI STATE_KASHMIR STATE_QINGHAI STATE_EASTERN_HIMALAYAS STATE_SICHUAN STATE_YONGCHANG STATE_XIZHOU
+	}
 }
 
 region_central_india = {
