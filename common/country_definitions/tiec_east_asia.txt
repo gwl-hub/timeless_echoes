@@ -37,3 +37,13 @@ UOS = {
     religion = confucian
     capital = STATE_GANSU
 }
+
+JPS = {
+    color = rgb{ 109 88 114 }
+    country_type = unrecognized
+
+    tier = kingdom
+
+    cultures = { japanese }
+    capital = STATE_KANSAI
+}

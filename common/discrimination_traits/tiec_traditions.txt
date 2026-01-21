@@ -1,0 +1,7 @@
+tradition_baltic = {
+    type = tradition
+}
+
+tradition_holy_empire = {
+    type = tradition
+}

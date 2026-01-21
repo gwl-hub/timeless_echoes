@@ -13,7 +13,7 @@
 }
 
 NTU = {
-	color = { 62 92 54 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -24,7 +24,7 @@ NTU = {
 }
 
 NTO = {
-	color = { 148 185 190 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -35,7 +35,7 @@ NTO = {
 }
 
 KNK = {
-	color = { 190 173 103 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -46,7 +46,7 @@ KNK = {
 }
 
 PPU = {
-	color = { 81 97 170 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -57,7 +57,7 @@ PPU = {
 }
 
 HLA = { # Halia, for Bougainville
-	color = { 210 184 220 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -68,7 +68,7 @@ HLA = { # Halia, for Bougainville
 }
 
 BLA = { # Bilua
-	color = { 140 166 75 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -101,7 +101,7 @@ KTI = { # Kutai
 }
 
 FJI = { # Fiji
-	color = { 159 173 219 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -112,7 +112,7 @@ FJI = { # Fiji
 }
 
 SKH = { # Sakhalin
-	color = { 54 102 190 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -123,7 +123,7 @@ SKH = { # Sakhalin
 }
 
 MCR = { # Micronesia
-	color = { 248 218 99 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -135,7 +135,7 @@ MCR = { # Micronesia
 
 
 VNT = { # Vanuatu
-	color = { 37 214 50 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -146,7 +146,7 @@ VNT = { # Vanuatu
 }
 
 NRU = { # Nauru
-	color = { 231 131 17 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -180,7 +180,7 @@ AOT = { # Aotearoa
 }
 
 ULR = { # Uluru
-	color = { 112 54 16 }
+	color = { 0.522 0.447 0.38 }
 
 	tier = principality
 
@@ -238,7 +238,7 @@ UNT = { # United Tribes of New Zealand
 
 NNG = { # Noongar
 
-	color = { 209 160 107 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -262,7 +262,7 @@ KAU = { # Kaurna
 
 GML = { # Gamilaraay
 
-	color = { 91 191 83 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -438,7 +438,7 @@ SUL = {
 
 # Sulawesi
 SLW = {
-	color = { 153 0 0 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -531,7 +531,7 @@ PNS = { # Polynesia
 }
 
 WTI = { # Wati
-	color = { 54 112 16 }
+	color = { 0.522 0.447 0.38 }
 
 	tier = principality
 
@@ -543,7 +543,7 @@ WTI = { # Wati
 }
 
 MRN = { # Mirning
-	color = { 3 113 211 }
+	color = { 0.522 0.447 0.38 }
 
 	tier = principality
 
@@ -556,7 +556,7 @@ MRN = { # Mirning
 
 # Mindanao
 MND = {
-	color = { 255 255 204 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 

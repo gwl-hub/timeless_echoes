@@ -530,8 +530,9 @@ STATES = {
 	s:STATE_WESTERN_SERBIA = {
 		create_state = {
 			country = c:SER
-			owned_provinces = { x9DFFAF }
-			owned_provinces = { x10A060 x4B1F45 x4D115A x90A061 xEDBA20 xF9E78E x4773E6  }
+			owned_provinces = {
+				x10A060 x4773E6 x4B1F45 x4D115A x90A061 x9DFFAF xEDBA20 xF9E78E
+			}
 		}
 		add_homeland = cu:serb
 	}

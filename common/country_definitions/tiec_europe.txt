@@ -19,3 +19,124 @@ NOV = {
     cultures = { novgorodian }
     capital = STATE_NOVGOROD
 }
+
+ARL = {
+    color = rgb { 87 83 46 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { francoprovencal }
+    capital = STATE_FRANCHE_COMTE
+}
+
+FRK = {
+    color = rgb { 106 131 80 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { rhine south_german }
+    capital = STATE_WEST_FRANKEN
+}
+
+KTN = {
+    color = rgb { 50 76 90 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { south_german }
+    capital = STATE_CARINTHIA
+}
+
+LLR = {
+    color = rgb { 131 80 100 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { rhine }
+    capital = STATE_NORTH_RHINE
+}
+
+LNZ = {
+    color = rgb { 137 149 158 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { rhine }
+    capital = STATE_SAARLAND
+}
+
+LTH = {
+    color = rgb { 35 120 97 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { rhine }
+    capital = STATE_NORTH_RHINE
+}
+
+LUS = {
+    color = rgb { 175 104 104 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { north_german }
+    capital = STATE_NORDMARK
+}
+
+MEN = {
+    color = rgb { 142 27 67 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { north_german }
+    capital = STATE_MISNIENSKA
+}
+
+SLA = {
+    color = rgb { 134 142 27 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { north_german czech }
+    capital = STATE_LOWER_SILESIA
+}
+
+SWB = {
+    color = rgb { 85 63 53 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { alemannic }
+    capital = STATE_SCHWAB
+}
+
+TRG = {
+    color = rgb { 55 85 53 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { north_german }
+    capital = STATE_THURINGEN
+}

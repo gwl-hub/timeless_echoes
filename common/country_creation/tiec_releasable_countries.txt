@@ -1,0 +1,126 @@
+ARL = {
+    states = {
+        STATE_PROVENCE
+        STATE_RHONE
+        STATE_SAVOY
+        STATE_FRANCHE_COMTE
+        STATE_AARGAU
+    }
+
+    ai_will_do = { always = no }
+}
+
+FRK = {
+    states = {
+        STATE_NAHELAND
+        STATE_WEST_FRANKEN
+        STATE_FRANCONIA
+    }
+
+    ai_will_do = { always = no }
+}
+
+KTN = {
+    states = {
+        STATE_CARINTHIA
+        STATE_CARNIOLA
+        STATE_ISTRIA
+    }
+
+    ai_will_do = { always = no }
+}
+
+LLR = {
+    states = {
+        STATE_HAINAUT
+        STATE_BRABANT
+        STATE_NORTH_RHINE
+        STATE_RUHR
+    }
+
+    ai_will_do = { always = no }
+}
+
+LNZ = {
+    states = {
+        STATE_LORRAINE
+        STATE_SAARLAND
+        STATE_RHINELAND
+    }
+
+    ai_will_do = { always = no }
+}
+
+LTH = {
+    states = {
+        STATE_LORRAINE
+        STATE_SAARLAND
+        STATE_RHINELAND
+        STATE_HAINAUT
+        STATE_BRABANT
+        STATE_NORTH_RHINE
+        STATE_RUHR
+    }
+
+    ai_will_do = { always = no }
+}
+
+LUS = {
+    states = {
+        STATE_BILLUNGER
+        STATE_NORDMARK
+        STATE_LAUSITZ
+        STATE_MISNIENSKA
+    }
+
+    ai_will_do = { always = no }
+}
+
+MEN = {
+    states = {
+        STATE_MISNIENSKA
+    }
+
+    ai_will_do = { always = no }
+}
+
+SLA = {
+    states = {
+        STATE_LOWER_SILESIA
+        STATE_UPPER_SILESIA
+    }
+
+    ai_will_do = { always = no }
+}
+
+SWB = {
+    states = {
+        STATE_ALSACE
+        STATE_SCHWAB
+        STATE_ISARIA
+        STATE_ALPS
+    }
+
+    ai_will_do = { always = no }
+}
+
+TRG = {
+    states = {
+        STATE_THURINGEN
+    }
+
+    ai_will_do = { always = no }
+}
+
+NOV = {
+    states = {
+        STATE_NOVGOROD
+        STATE_EAST_KARELIA
+        STATE_KOLA
+        STATE_ARKHANGELSK
+        STATE_NENETSIA
+        STATE_GALICH
+    }
+
+    ai_will_do = { always = no }
+}

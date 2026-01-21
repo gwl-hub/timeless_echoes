@@ -1,15 +1,14 @@
-﻿# Important note: Only use capital letters and numbers for tags, or else you may get weird bugs in civil wars
-
-GER = {
-	color = { 147 130 110 }
-
-	country_type = recognized
-
-	tier = empire
-
-	cultures = { north_german south_german }
-	capital = STATE_BRANDENBURG
-}
+﻿##---修改---##
+#GER = {
+#	color = rgb{ 147 130 110 }
+#
+#	country_type = recognized
+#
+#	tier = empire
+#
+#	cultures = { north_german south_german }
+#	capital = STATE_BRANDENBURG
+#}
 
 GBR = {
 	color = hsv{ 0.99  0.7  0.9 }
@@ -23,13 +22,13 @@ GBR = {
 }
 
 SCA = {
-	color = { 62  122  189 }
+	color = rgb{ 62  122  189 }
 
 	country_type = recognized
 
 	tier = empire
 
-	cultures = { swedish norwegian danish icelandic }
+	cultures = { swedish }
 	capital = STATE_SVEALAND
 }
 
@@ -41,11 +40,11 @@ RUS = {
 	tier = empire
 
 	cultures = { russian }
-	capital = STATE_INGRIA
+	capital = STATE_MOSCOW
 }
 
 FRA = {
-	color = { 20  50  210 }
+	color = rgb{ 20  50  210 }
 
 	country_type = recognized
 
@@ -55,15 +54,16 @@ FRA = {
 	capital = STATE_ILE_DE_FRANCE
 }
 
+##---修改---##
 PRU = {
-	color = { 0 49 83 }
+	color = rgb{ 0 49 83 }
 
 	country_type = recognized
 
 	tier = kingdom
 
-	cultures = { north_german }
-	capital = STATE_BRANDENBURG
+	cultures = { prusak }
+	capital = STATE_EAST_PRUSSIA
 }
 
 WES = {
@@ -91,37 +91,38 @@ POM = {
 }
 
 AUS = {
-	color = { 211  220  240 }
+	color = rgb{ 211  220  240 }
 
 	country_type = recognized
 
-	tier = empire
+	tier = grand_principality
 
 	cultures = { south_german }
 	capital = STATE_AUSTRIA
 
-	primary_unit_color = { 211 220 240 }
-	secondary_unit_color  = { 94 120 165 }
-	tertiary_unit_color = { 20 20 20 }
+	primary_unit_color = rgb{ 211 220 240 }
+	secondary_unit_color  = rgb{ 94 120 165 }
+	tertiary_unit_color = rgb{ 20 20 20 }
 }
 
+##---修改---##
 USA = {
-	color = { 66  94  193 }
+	color = rgb{ 66  94  193 }
 
 	country_type = recognized
 
 	tier = empire
 
 	cultures = { yankee dixie }
-	capital = STATE_DISTRICT_OF_COLUMBIA
+	capital = STATE_MASSACHUSETTS
 
-	primary_unit_color = { 20 20 120 }
+	primary_unit_color = rgb{ 20 20 120 }
 	secondary_unit_color  = { 150 190 210 }
 	tertiary_unit_color = { 5 5 90 }
 }
 
 CSA = {
-	color = { 190  186  202 }
+	color = rgb{ 190  186  202 }
 
 	country_type = recognized
 
@@ -176,7 +177,7 @@ AGJ = {
 }
 
 AMZ = {
-	color = { 42 102 64 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -438,42 +439,6 @@ SPA = {
 	capital = STATE_NEW_CASTILE
 }
 
-WLL = {
-	color = { 131  141  142 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { wallonian }
-	capital = STATE_WALLONIA
-	is_named_from_capital = yes
-}
-
-ANH = {
-	color = { 203  93  124 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_ANHALT
-	is_named_from_capital = yes
-}
-
-BAD = {
-	color = { 118  229  215 }
-
-	country_type = recognized
-
-	tier = grand_principality
-
-	cultures = { south_german }
-	capital = STATE_BADEN
-	is_named_from_capital = yes
-}
-
 BAV = {
 	color = { 121  175  235 }
 
@@ -483,18 +448,6 @@ BAV = {
 
 	cultures = { south_german }
 	capital = STATE_BAVARIA
-	is_named_from_capital = yes
-}
-
-BRA = {
-	color = { 116  92  39 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_BRUNSWICK
 	is_named_from_capital = yes
 }
 
@@ -528,7 +481,7 @@ FRM = {
 	tier = city_state
 
 	cultures = { north_german }
-	capital = STATE_HESSE
+	capital = STATE_WEST_FRANKEN
 }
 
 HAM = {
@@ -542,30 +495,6 @@ HAM = {
 	capital = STATE_ELBE
 }
 
-HAN = {
-	color = { 164  217  127 }
-
-	country_type = recognized
-
-	tier = kingdom
-
-	cultures = { north_german }
-	capital = STATE_HANNOVER
-	is_named_from_capital = yes
-}
-
-HES = {
-	color = { 146  108  146 }
-
-	country_type = recognized
-
-	tier = grand_principality
-
-	cultures = { north_german }
-	capital = STATE_HESSE
-	is_named_from_capital = yes
-}
-
 HOL = {
 	color = { 220  150  158 }
 
@@ -574,7 +503,7 @@ HOL = {
 	tier = principality
 
 	cultures = { north_german }
-	capital = STATE_SCHLESWIG_HOLSTEIN
+	capital = STATE_HOLSTEIN
 	is_named_from_capital = yes
 }
 
@@ -586,7 +515,7 @@ LUB = {
 	tier = city_state
 
 	cultures = { north_german }
-	capital = STATE_SCHLESWIG_HOLSTEIN
+	capital = STATE_BILLUNGER
 }
 
 LUX = {
@@ -608,30 +537,8 @@ MEC = {
 	tier = grand_principality
 
 	cultures = { north_german }
-	capital = STATE_MECKLENBURG
+	capital = STATE_BILLUNGER
 	is_named_from_capital = yes
-}
-
-NAS = {
-	color = { 107  94  169 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_HESSE
-}
-
-OLD = {
-	color = { 147  130  118 }
-
-	country_type = recognized
-
-	tier = grand_principality
-
-	cultures = { north_german }
-	capital = STATE_HANNOVER
 }
 
 SAX = {
@@ -642,20 +549,7 @@ SAX = {
 	tier = kingdom
 
 	cultures = { north_german }
-	capital = STATE_SAXONY
-	is_named_from_capital = yes
-}
-
-WUR = {
-	color = { 111  162  128 }
-
-	country_type = recognized
-
-	tier = kingdom
-
-	cultures = { south_german }
-	religion = protestant
-	capital = STATE_WURTTEMBERG
+	capital = STATE_ENGERN
 	is_named_from_capital = yes
 }
 
@@ -2491,7 +2385,7 @@ BYE = {
 }
 
 PLC = {
-	color = { 219  31  62 }
+	color = rgb { 112 65 26 }
 
 	country_type = recognized
 
@@ -2548,7 +2442,7 @@ BRI = {
 }
 
 PAT = {
-	color = { 196 25 10 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2559,7 +2453,7 @@ PAT = {
 }
 
 THL = {
-	color = { 57 124 138 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2570,7 +2464,7 @@ THL = {
 }
 
 SLK = {
-	color = { 122 14 52 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2581,7 +2475,7 @@ SLK = {
 }
 
 TNG = {
-	color = { 69 38 162 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2636,7 +2530,7 @@ ORG = {
 }
 
 COM = {
-	color = { 96 57 19 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2658,7 +2552,7 @@ SEQ = {
 }
 
 DKT = {
-	color = { 68 14 98 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2669,7 +2563,7 @@ DKT = {
 }
 
 LKT = {
-	color = { 198 114 168 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2680,7 +2574,7 @@ LKT = {
 }
 
 NVJ = {
-	color = { 126 180 154 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2691,7 +2585,7 @@ NVJ = {
 }
 
 ARP = {
-	color = { 223 204 125 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2702,7 +2596,7 @@ ARP = {
 }
 
 NZP = {
-	color = { 220 190 50 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2713,7 +2607,7 @@ NZP = {
 }
 
 ABS = {
-	color = { 199 102 22 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -2724,7 +2618,7 @@ ABS = {
 }
 
 IRC = {
-	color = { 61 158 124 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3010,7 +2904,7 @@ KHN = { # Kachin
 }
 
 AIN = { # Ainu Mosir
-	color = { 201 197 124 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3080,7 +2974,7 @@ YUE = { # Yue
 }
 
 OAX = { # Oaxaca
-	color = { 158 118 120 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3092,7 +2986,7 @@ OAX = { # Oaxaca
 }
 
 MCO = { # Michoacan
-	color = { 158 18 20 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3128,7 +3022,7 @@ AYM = { # Aymara
 }
 
 WYU = { # Wayuu
-	color = { 40 96 65 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3140,7 +3034,7 @@ WYU = { # Wayuu
 }
 
 TPI = { # Tupinamba
-	color = { 157 209 192 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3164,7 +3058,7 @@ PUE = { # Pueblo
 }
 
 NNV = { # Nunavut
-	color = { 205 214 216 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3176,7 +3070,7 @@ NNV = { # Nunavut
 }
 
 NVL = { # Navajoland
-	color = { 126 180 154 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3188,7 +3082,7 @@ NVL = { # Navajoland
 }
 
 ATB = { # Athabaska
-	color = { 88 105 137 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3200,7 +3094,7 @@ ATB = { # Athabaska
 }
 
 CSC = { # Cascadia
-	color = { 105 152 73 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3224,7 +3118,7 @@ IRO = { # Haudenosaunee, archaically known as the Iroquois Confederacy
 }
 
 CTF = { # the Council of Three Fires, Niswa-mishkodewinan
-	color = { 220 147 37 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3236,7 +3130,7 @@ CTF = { # the Council of Three Fires, Niswa-mishkodewinan
 }
 
 SLS = { # Salish
-	color = { 50 152 173 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3248,7 +3142,7 @@ SLS = { # Salish
 }
 
 BNN = { # Bannock
-	color = { 129 56 7 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3284,7 +3178,7 @@ SML = { # Seminole
 }
 
 UTE = { # Ute
-	color = { 235 126 175 }
+	color = { 0.522 0.447 0.38 }
 
 	cultures = { paiute }
 
@@ -3296,7 +3190,7 @@ UTE = { # Ute
 }
 
 PWN = { # Pawnee
-	color = { 252 84 118 }
+	color = { 0.522 0.447 0.38 }
 
 	cultures = { caddoan }
 
@@ -3308,7 +3202,7 @@ PWN = { # Pawnee
 }
 
 APC = { # Apacheria
-	color = { 198 158 109 }
+	color = { 0.522 0.447 0.38 }
 
 	cultures = { apache }
 
@@ -3320,7 +3214,7 @@ APC = { # Apacheria
 }
 
 BLF = { # Niitsitapi / Blackfoot Confederacy
-	color = hsv{ 0.63 0.68 0.60 }
+	color = { 0.522 0.447 0.38 }
 
 	cultures = { siouan }
 
@@ -3332,7 +3226,7 @@ BLF = { # Niitsitapi / Blackfoot Confederacy
 }
 
 CCM = { # O'odham Country
-	color = hsv{ 0.19 0.61 0.67 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3344,7 +3238,7 @@ CCM = { # O'odham Country
 }
 
 ORN = { # Orinoco
-	color = hsv{ 0.28 0.79 0.47 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3356,7 +3250,7 @@ ORN = { # Orinoco
 }
 
 MUI = { # Muisca
-	color = { 162 182 64 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3402,7 +3296,7 @@ RIO = {
 }
 
 PNI = {
-	color = hsv360{ 120  75  61 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = recognized
 
@@ -3413,7 +3307,7 @@ PNI = {
 }
 
 CEY = {
-	color = hsv360{ 0  70  61 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = unrecognized
 
@@ -3436,7 +3330,7 @@ BLH = {
 }
 
 NGF = {
-	color = {41 37 37}
+	color = rgb { 140 68 44 }
 
 	country_type = recognized
 
@@ -3630,7 +3524,7 @@ TPG = {
 }
 
 GNI = {
-	color = { 73 139 166 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -3683,126 +3577,6 @@ TRH = { # Turkestan
 
 	cultures = { uzbek kirgiz kazak turkmen tajik uighur }
 	capital = STATE_UZBEKIA
-}
-
-# Saxe-Coburg-Gotha
-COB = {
-	color = { 180  137  148 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_SAXONY
-}
-
-# Saxe-Meiningen
-MEI = {
-	color = { 144  181  106 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_SAXONY
-}
-
-# Saxe-Weimar
-WEI = {
-	color = { 69 188 45 }
-
-	country_type = recognized
-
-	tier = grand_principality
-
-	cultures = { north_german }
-	capital = STATE_SAXONY
-}
-
-# Schwarzburg
-SCW = {
-	color = { 98 92 94 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_SAXONY
-}
-
-# Hesse-Kassel
-HEK = {
-	color = { 150 55 75 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_HESSE
-}
-
-# Lippe-Detmold
-LIP = {
-	color = { 203  62  185 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_WESTPHALIA
-}
-
-# Schaumburg-Lippe
-SCM = {
-	color = { 25 155 155 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_WESTPHALIA
-}
-
-# Mecklenburg-Strelitz
-MST = {
-	color = { 239  232  106 }
-
-	country_type = recognized
-
-	tier = grand_principality
-
-	cultures = { north_german }
-	capital = STATE_MECKLENBURG
-}
-
-# Hohenzollern
-HOH = {
-	color = { 48  169  96 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { south_german }
-	capital = STATE_WURTTEMBERG
-}
-
-# Waldeck
-WLD = {
-	color = { 169  194  107 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { north_german }
-	capital = STATE_HESSE
 }
 
 # India
@@ -4251,7 +4025,7 @@ SPU = {
 }
 
 RSM = {
-	color = { 110 10 45 }
+	color = rgb{ 110 10 45 }
 
 	country_type = recognized
 
@@ -4262,24 +4036,24 @@ RSM = {
 }
 
 HRE = {
-	color = { 250  250  245 }
-
-	country_type = recognized
-
-	tier = hegemony
-
-	cultures = { north_german south_german czech dutch flemish wallonian alemannic north_italian slovene }
-	capital = STATE_AUSTRIA
-}
-
-UNL = {
-	color = { 255 118 28 }
+	color = rgb { 142 142 118 }
 
 	country_type = recognized
 
 	tier = empire
 
-	cultures = { dutch flemish wallonian }
+	cultures = { north_german south_german czech rhine alemannic north_italian slovene }
+	capital = STATE_NORDGAU
+}
+
+UNL = {
+	color = rgb{ 255 118 28 }
+
+	country_type = recognized
+
+	tier = empire
+
+	cultures = { dutch }
 	capital = STATE_HOLLAND
 }
 
@@ -4349,7 +4123,6 @@ GRG = {
 	capital = STATE_GEORGIA
 }
 
-
 FLR = {
 	color = { 255 198 142 }
 
@@ -4371,17 +4144,6 @@ PAK = {
 	cultures = { kashmiri panjabi sindi baluchi pashtun }
 	religion = sunni
 	capital = STATE_SINDH
-}
-
-TIS = {
-	color = { 190 133 82 }
-
-	country_type = unrecognized
-
-	tier = empire
-
-	cultures = { cherokee iroquoian siouan }
-	capital = STATE_OKLAHOMA
 }
 
 KAB = {
@@ -4475,7 +4237,7 @@ BHW = {
 }
 
 TRM = { # Turkmenia
-	color = { 156 74 74 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -4557,7 +4319,7 @@ LIM = { # Limburg
 
 	cultures = { dutch }
 
-	capital = STATE_GELRE
+	capital = STATE_BRABANT
 }
 
 GAR = { # Garhwal
@@ -4597,7 +4359,7 @@ ALW = { # Alwar
 }
 
 NGA = { # Naga
-	color = {  204 250 204 }
+	color = { 0.522 0.447 0.38 }
 	country_type = decentralized
 
 	tier = principality
@@ -4607,7 +4369,7 @@ NGA = { # Naga
 }
 
 TIP = { # Tipperah
-	color = { 255 204 204 }
+	color = { 0.522 0.447 0.38 }
 	country_type = decentralized
 
 	tier = principality
@@ -4617,7 +4379,7 @@ TIP = { # Tipperah
 }
 
 KKI = { # Kuki / Lushai
-	color = { 190 190 190 }
+	color = { 0.522 0.447 0.38 }
 	country_type = decentralized
 
 	tier = principality
@@ -4627,7 +4389,7 @@ KKI = { # Kuki / Lushai
 }
 
 MGH = { # Khasi
-	color = { 255 222 173 }
+	color = { 0.522 0.447 0.38 }
 	country_type = decentralized
 
 	tier = principality
@@ -5053,7 +4815,7 @@ MPH = {
 }
 
 KLO = {
-	color = { 3 165 252 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -5066,7 +4828,7 @@ KLO = {
 }
 
 DGR = {
-	color = { 235 222 52 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -5079,7 +4841,7 @@ DGR = {
 }
 
 SCT = {
-	color = { 50 162 210 }
+	color = { 0.522 0.447 0.38 }
 
 	country_type = decentralized
 
@@ -5106,7 +4868,7 @@ BNT = {
 
 # Eden
 EDE = {
-	color = { 226 194 106 }
+	color = rgb{ 226 194 106 }
 
 	country_type = unrecognized
 
@@ -5148,7 +4910,7 @@ ARN = {
 }
 
 LEO = {
-	color = { 99 14 87 }
+	color = rgb { 73 36 67 }
 
 	country_type = recognized
 
@@ -5159,7 +4921,7 @@ LEO = {
 }
 
 ASU = {
-	color = { 104 173 230 }
+	color = rgb { 67 93 113 }
 
 	country_type = recognized
 
@@ -5170,7 +4932,7 @@ ASU = {
 }
 
 SC1 = { # New Spain
-	color = { 247 231 124 }
+	color = rgb{ 247 231 124 }
 
 	country_type = colonial
 
@@ -5181,7 +4943,7 @@ SC1 = { # New Spain
 }
 
 SC2 = { # New Grenada
-	color = { 199 184 84 }
+	color = rgb{ 199 184 84 }
 
 	country_type = colonial
 

@@ -1,7 +1,30 @@
 ﻿l_simp_chinese:
- pwun: "罗马"
+
+ north_german: "易北"
+ south_german: "多瑙"
+ east_german: "条顿"
+ byelorussian: "白罗斯"
+ czech: "波西米亚"
+ dutch: "尼德兰"
  novgorodian: "诺夫哥罗德"
+ pwun: "罗马"
+ prusak: "普努萨克"
+ rhine: "莱茵"
+ russian: "罗斯"
+ swedish: "维德兰"
+ manchu: "女真"
+ han: "华夏"
+ korean: "高丽"
+
+ #传统
+ tradition_russosphere: "东斯拉夫文化圈"
+ tradition_baltic: "波罗的文化圈"
+ tradition_holy_empire: "神圣罗马帝国文化圈"
 
  heritage_italic: "拉丁"
 
  language_latin: "拉丁语"
+
+ #称谓（复数）
+ PLURAL_DEMONYM_russian: "罗斯人"
+ PLURAL_DEMONYM_byelorussian: "白罗斯人"

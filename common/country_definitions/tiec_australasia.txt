@@ -1,5 +1,5 @@
 PAA = {
-    color = rgb{ 77 68 204 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -10,7 +10,7 @@ PAA = {
 }
 
 KART = {
-    color = rgb{ 244 126 55 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -21,7 +21,7 @@ KART = {
 }
 
 NQYA = {
-    color = rgb{ 18 141 110 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -32,7 +32,7 @@ NQYA = {
 }
 
 ARNH = {
-    color = rgb { 83 42 83 }
+    color = rgb { 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -43,7 +43,7 @@ ARNH = {
 }
 
 ARAN = {
-    color = rgb{ 182 165 254 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -54,7 +54,7 @@ ARAN = {
 }
 
 PAMA = {
-    color = rgb{ 207 182 66 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -65,7 +65,7 @@ PAMA = {
 }
 
 DYIR = {
-    color = rgb{ 238 39 2 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -76,7 +76,7 @@ DYIR = {
 }
 
 MARI = {
-    color = rgb{ 55 24 41 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 
@@ -87,7 +87,7 @@ MARI = {
 }
 
 WIRA = {
-    color = rgb{ 140 70 67 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 

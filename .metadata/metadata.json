@@ -16,6 +16,11 @@
             "common/history/treaties",
             "common/history/diplomacy",
             "common/country_definitions",
+            "common/country_creation",
+            "common/country_formation",
+            "common/dynamic_country_map_colors",
+            "common/geographic_regions",
+            "common/themes",
             "common/map_data/state_regions"
         ]
     }

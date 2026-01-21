@@ -8,7 +8,9 @@
 		meat
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_holy_empire
+	}
 	male_common_first_names = {
 		Adelbert Adolf Albrecht Alexander Alfred August
 		Bernhard Burkhard Bruno
@@ -135,7 +137,9 @@ south_german= {
 		meat
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_holy_empire
+	}
 	male_common_first_names = {
 		Adolf Albrecht Alexander Alfons Alois Anton Arthur Albert Arnulf
 		Bernhard Benignus
@@ -1191,7 +1195,7 @@ alemannic= {
 		meat
 	}
 
-	traditions = { tradition_helvetic }
+	traditions = { tradition_holy_empire }
 	male_common_first_names = {
 		Adolf Alexander Anton Augustus Albert Andreas Ambros Alois
 		Benedicht
@@ -1284,7 +1288,9 @@ swedish= {
 		coffee
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_baltic
+	}
 
 	male_common_first_names = {
 		Albrecht Alexander Aron Arnold Anton August Axel Albert Anders Adolf Andreas Abraham Axel_Knut
@@ -1408,7 +1414,9 @@ danish= {
 		tea
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_baltic
+	}
 	male_common_first_names = {
 		Aasmund
 		Aage
@@ -1751,7 +1759,9 @@ finnish= {
 		coffee
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_baltic
+	}
 	male_common_first_names = {
 		Aatto
 		Abraham
@@ -2414,7 +2424,9 @@ north_italian= {
 	religion = catholic
 	heritage = heritage_italic
 	language = language_italian
-	traditions = { }
+	traditions = {
+		tradition_holy_empire
+	}
 
 	obsessions = {
 		wine
@@ -4543,7 +4555,9 @@ polish= {
 		liquor
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_baltic
+	}
 	male_common_first_names = {
 		Adam Aleksander Antoni Agenor
 		Boleslaw Bonawentura Bronislaw
@@ -4637,7 +4651,9 @@ lithuanian= {
 		liquor
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_baltic
+	}
 	male_common_first_names = {
 		Adolfas
 		Aleksandras
@@ -4788,13 +4804,15 @@ czech= {
 	color= hsv{ 0.66 0.32 0.99 }
 	religion = catholic
 	heritage = heritage_west_slavic
-	language = language_west_slavic
+	language = language_germanophone
 
 	obsessions = {
 		liquor
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_holy_empire
+	}
 	male_common_first_names = {
 		Abraham
 		Alexander
@@ -22614,7 +22632,7 @@ francoprovencal = {
 		sugar
 	}
 
-	traditions = { tradition_helvetic }
+	traditions = { tradition_holy_empire }
 
 	male_common_first_names = {
 		AmE_dE_ AntouE_no Anjo Adrien Armand Andre

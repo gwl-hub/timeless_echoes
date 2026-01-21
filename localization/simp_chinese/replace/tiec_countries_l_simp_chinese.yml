@@ -18,6 +18,98 @@
  WIRA: "维拉杜里"
  WIRA_ADJ: "威拉杜里"
 
- ##------------欧洲----------##
+ ##------------欧洲-新增---------##
  ETR: "伊特鲁里亚"
  ETR_ADJ: "伊特鲁里亚"
+ NOV: "诺夫哥罗德"
+ NOV_ADJ: "诺夫哥罗德"
+ #----德意志----#
+ ARL: "阿尔勒"
+ ARL_ADJ: "阿尔勒"
+ FRL: "弗里斯兰"
+ FRL_ADJ: "弗里斯兰"
+ FRK: "法兰克尼亚"
+ FRK_ADJ: "法兰克尼亚"
+ KTN: "卡兰塔尼亚"
+ KTN_ADJ: "卡兰塔尼亚"
+ LLR: "洛迪尔"
+ LLR_ADJ: "洛迪尔"
+ LNZ: "洛林"
+ LNZ_ADJ: "洛林"
+ LTH: "洛塔林吉亚"
+ LTH_ADJ: "洛塔林吉亚"
+ LUS: "卢萨蒂亚"
+ LUS_ADJ: "卢萨蒂亚"
+ MEN: "迈森"
+ MEN_ADJ: "迈森"
+ NAV: "潘普洛纳"
+ NAV_ADJ: "潘普洛纳"
+ SLA: "西里西亚"
+ SLA_ADJ: "西里西亚"
+ SWB: "施瓦本"
+ SWB_ADJ: "施瓦本"
+ TRG: "图林根"
+ TRG_ADJ: "图林根"
+
+ #----阿拉伯----#
+ JER: "耶路撒冷"
+ JER_ADJ: "耶路撒冷"
+ RUB: "鲁卜哈利"
+ RUB_ADJ: "鲁卜哈利"
+
+
+ #----华-夏----#
+ JIN: "肃慎国"
+ JIN_ADJ: "肃慎"
+ KOR: "高丽"
+ KOR_ADJ: "高丽"
+ MIN: "朱吴国"
+ MIN_ADJ: "东溟"
+ PXK: "陈汉国"
+ PXK_ADJ: "汉川"
+ UOS: "甘凉国"
+ UOS_ADJ: "甘凉"
+
+ dyn_c_korea_joseon: "高丽"
+ dyn_c_korea_joseon_adj: "高丽"
+ dyn_c_empire_of_korea: "高丽王国"
+ dyn_c_empire_of_korea_adj: "高丽"
+
+ #----日-本----#
+ JPS: "扶桑"
+ JPS_ADJ: "扶桑"
+
+ #----北-美----#
+ FRC: "赛里斯"
+ FRC_ADJ: "赛里斯"
+
+ #----北-非----#
+ BEJ: "柏加联盟"
+ BEJ_ADJ: "柏加"
+
+##------------欧洲-修改---------##
+ BYE: "白罗斯"
+ BYE_ADJ: "白罗斯"
+ CAT: "巴塞罗那"
+ CAT_ADJ: "巴塞罗那"
+ EDE: "伊甸园"
+ EDE_ADJ: "伊甸园"
+ HRE: "德意志"
+ HRE_ADJ: "德意志"
+ MCH: "女真"
+ MCH_ADJ: "女真"
+ RUS: "罗斯"
+ RUS_ADJ: "罗斯"
+ SCA: "维德兰"
+ SCA_ADJ: "维德兰"
+ TIB: "吐蕃"
+ TIB_ADJ: "吐蕃"
+ XIN: "喀喇契丹"
+ XIN_ADJ: "喀喇契丹"
+
+
+
+ dyn_c_rsfsr: "罗斯苏维埃联盟"
+ dyn_c_rsfsr_adj: "罗斯"
+ dyn_c_russian_republic: "罗斯共和国"
+ dyn_c_russian_republic_adj: "罗斯"
