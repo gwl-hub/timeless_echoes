@@ -15,6 +15,7 @@
             "common/history/trade",
             "common/history/treaties",
             "common/history/diplomacy",
+            "common/country_definitions",
             "common/map_data/state_regions"
         ]
     }

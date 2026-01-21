@@ -1,14 +1,10 @@
 STATES = {
 	s:STATE_DAGESTAN = {
 		create_state = {
-			country = c:RUS
-			owned_provinces = { x01D041 x4C6398 x537501 x72A1AB x9F1D8F xBD38C5 xDA5ABE }
+			country = c:ARM
+			owned_provinces = { x01D041 x4C6398 x537501 x72A1AB x9F1D8F xBD38C5 xDA5ABE x8FD393 xC09041 x0F3A99 x3B6A9E x84A24F xC01040 }
 			state_type = unincorporated
 
-		}
-		create_state = {
-			country = c:CHC
-			owned_provinces = { x8FD393 xC09041 x0F3A99 x3B6A9E x84A24F xC01040 }
 		}
 
 		add_homeland = cu:north_caucasian
@@ -33,33 +29,28 @@ STATES = {
 
 	s:STATE_ARMENIA = {
 		create_state = {
-			country = c:RUS
+			country = c:ARM
 			owned_provinces = { x805000 xAB3AF1 xDC0812 x005000 x16A02D x30DF60 x3161E0 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:armenian
 		add_homeland = cu:azerbaijani
-		add_claim = c:PER
 	}
 
 	s:STATE_AZERBAIJAN = {
 		create_state = {
-			country = c:RUS
+			country = c:ARM
 			owned_provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D x6EB08E xBFD159 xD77566 xE7B07C }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:armenian
 		add_homeland = cu:azerbaijani
-		add_claim = c:PER
 	}
 
 	s:STATE_GREATER_CAUCASUS = {
 		create_state = {
-			country = c:RUS
+			country = c:ARM
 			owned_provinces = { x011141 x40D001 x73A639 x801000 x85DCE4 xC9B445 xD1A8AF xD65AC8 x3537D5 x4A4DF9 x74A861 x9BC69B xC0CF80 xC27075 xD15CBD xD62036 xF0E0DF xFB38B0 xFB53B8 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:georgian

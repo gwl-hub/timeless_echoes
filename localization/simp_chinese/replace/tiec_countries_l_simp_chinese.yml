@@ -1,0 +1,23 @@
+﻿l_simp_chinese:
+ KART: "卡尔图"
+ KART_ADJ: "卡尔图"
+ PAA: "帕坎提"
+ PAA_ADJ: "帕坎提"
+ NQYA: "恩甘平-亚帕"
+ NQYA_ADJ: "恩甘平-亚帕"
+ ARNH: "阿纳姆"
+ ARNH_ADJ: "阿纳姆"
+ ARAN: "阿伦特"
+ ARAN_ADJ: "阿伦特"
+ PAMA: "帕玛"
+ PAMA_ADJ: "帕玛"
+ MARI: "玛拉"
+ MARI_ADJ: "马里奇"
+ DYIR: "迪尔巴利克"
+ DYIR_ADJ: "迪尔巴利克"
+ WIRA: "维拉杜里"
+ WIRA_ADJ: "威拉杜里"
+
+ ##------------欧洲----------##
+ ETR: "伊特鲁里亚"
+ ETR_ADJ: "伊特鲁里亚"

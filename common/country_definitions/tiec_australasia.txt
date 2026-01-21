@@ -1,0 +1,98 @@
+PAA = {
+    color = rgb{ 77 68 204 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_NEW_SOUTH_WALES
+}
+
+KART = {
+    color = rgb{ 244 126 55 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_WESTERN_AUSTRALIA
+}
+
+NQYA = {
+    color = rgb{ 18 141 110 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_NORTHERN_TERRITORY
+}
+
+ARNH = {
+    color = rgb { 83 42 83 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_NORTHERN_TERRITORY
+}
+
+ARAN = {
+    color = rgb{ 182 165 254 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_NORTHERN_TERRITORY
+}
+
+PAMA = {
+    color = rgb{ 207 182 66 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_QUEENSLAND
+}
+
+DYIR = {
+    color = rgb{ 238 39 2 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_QUEENSLAND
+}
+
+MARI = {
+    color = rgb{ 55 24 41 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_QUEENSLAND
+}
+
+WIRA = {
+    color = rgb{ 140 70 67 }
+
+    country_type = decentralized
+
+    tier = principality
+
+    cultures = { aborigine }
+    capital = STATE_NEW_SOUTH_WALES
+}

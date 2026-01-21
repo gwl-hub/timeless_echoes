@@ -1,7 +1,7 @@
 STATES = {
 	s:STATE_LOMBARDY = {
 		create_state = {
-			country = c:HRE
+			country = c:ETR
 			owned_provinces = {
 				x3F1E38 x4713EE x50C060 x70B8A9 x867A90 xA40CE9 xD04060
 			}
@@ -10,7 +10,7 @@ STATES = {
 
 	s:STATE_PIEDMONT = {
 		create_state = {
-			country = c:HRE
+			country = c:ETR
 			owned_provinces = {
 				x1140E0 x11C061 x54728A x5F6BAA x904061 x90C060 xA9397D xAA6958 xACB500 xD080E0 xDA86EA xF00544
 			}
@@ -19,7 +19,7 @@ STATES = {
 
 	s:STATE_SARDINIA = {
 		create_state = {
-			country = c:SAR
+			country = c:ARN
 			owned_provinces = { xFD923D x80D020 xA61F49 x0D6170 xD8550D xFA1A93 x30A040 xDC4AE3 }
 		}
 
@@ -28,7 +28,7 @@ STATES = {
 
 	s:STATE_MALTA = {
 		create_state = {
-			country = c:GBR
+			country = c:ARN
 			owned_provinces = { x015121 x3a8b51 }
 			state_type = unincorporated
 		}
@@ -47,7 +47,7 @@ STATES = {
 
 	s:STATE_CORSICA = {
 		create_state = {
-			country = c:PAP
+			country = c:ETR
 			owned_provinces = {
 				x706E78 xEF4020 x396B5C
 			}
@@ -84,7 +84,13 @@ STATES = {
 	s:STATE_ABRUZZO = {
 		create_state = {
 			country = c:SIC
-			owned_provinces = { xE782CC x72531E xA6F611 x31C0A0 x0AE57A x0D3025 xF34DC0 }
+			owned_provinces = { xA6F611 x31C0A0 x0D3025 xF34DC0 }
+		}
+		create_state = {
+			country = c:PAP
+			owned_provinces = {
+				x72531E x0AE57A xE782CC
+			}
 		}
 
 		add_homeland = cu:south_italian
@@ -92,7 +98,7 @@ STATES = {
 
 	s:STATE_SAVOY = {
 		create_state = {
-			country = c:HRE
+			country = c:ETR
 			owned_provinces = {
 				x56B04B x6B4BA4 xD000E0 xDDDD3B
 			}
@@ -101,7 +107,7 @@ STATES = {
 
 	s:STATE_EMILIA = {
 		create_state = {
-			country = c:HRE
+			country = c:ETR
 			owned_provinces = {
 				x0B3B43 x700120 xEF0021 xF08021 xF080A0
 			}
@@ -110,7 +116,7 @@ STATES = {
 
 	s:STATE_TUSCANY = {
 		create_state = {
-			country = c:HRE
+			country = c:ETR
 			owned_provinces = {
 				x32BA1A x6A7662 x7080A0 xB04020 xF000A0 xF12431 xFAFCD4
 			}
@@ -119,7 +125,7 @@ STATES = {
 
 	s:STATE_ROMAGNA = {
 		create_state = {
-			country = c:PAP
+			country = c:ETR
 			owned_provinces = {
 				x7000A0 x708020 xFE3729
 			}
@@ -137,7 +143,7 @@ STATES = {
 
 	s:STATE_VENETIA = {
 		create_state = {
-			country = c:VEN
+			country = c:HRE
 			owned_provinces = {
 				x108021 x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB001A0 xB080A0 xC02A3F
 			}
@@ -146,7 +152,7 @@ STATES = {
 
 	s:STATE_SICILY = {
 		create_state = {
-			country = c:SIC
+			country = c:ARN
 			owned_provinces = { x805120 x8A0548 xF0AF66 xC090A0 x702CA8 x00D020 xB7B8F1 }
 		}
 
@@ -403,41 +409,37 @@ STATES = {
 
 	s:STATE_EASTERN_THRACE = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { xF0A020 x115006 x608BB0 xF02082 xFCF160 x2073F0 x194E90 }
 		}
 
 		add_homeland = cu:greek
-		add_homeland = cu:turkish
+		add_homeland = cu:pwun
 	}
 
 	s:STATE_DOBRUDJA = {
 		create_state = {
-			country = c:TUR
-			owned_provinces = { xD9E021 xB06121 x7f25cd x7763F3 x940C8D xA3D7CE x316021 }
-		}
-		create_state = {
-			country = c:RUS
-			owned_provinces = { x50F5CB }
+			country = c:BUL
+			owned_provinces = { xD9E021 xB06121 x7f25cd x7763F3 x940C8D xA3D7CE x316021 x50F5CB }
 		}
 
 		add_homeland = cu:bulgarian
 		add_homeland = cu:romanian
-		add_homeland = cu:turkish
 	}
 
 	s:STATE_ALBANIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { x7BE071 xC42EC6 x71C0E0 xD0A061 x5A148F xC771E0 x51A061 x68131C xB77F92 }
 		}
 
 		add_homeland = cu:albanian
+		add_homeland = cu:pwun
 	}
 
 	s:STATE_BOSNIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BOS
 			owned_provinces = { x5F13FD x9021E0 xAC2DD3 x1121E0 x3F67BA xD021A0 x23D67C x19AF6A x51A0A0 xD0A0A0 xDA817B x7C904A xA40356 x50209F x3B7D2B x1E7362 xF06101 }
 		}
 
@@ -448,21 +450,21 @@ STATES = {
 
 	s:STATE_NORTHERN_THRACE = {
 		create_state = {
-			country = c:TUR
+			country = c:BUL
 			owned_provinces = { x95BCE8 xF0A0E0 xC7D441 xF021A0 x6E7192 x9D0D6C x15CDCD x455522 xAF56D0 x7121A0 x0DE556 }
 		}
 
-		add_homeland = cu:turkish
+		add_homeland = cu:greek
 		add_homeland = cu:bulgarian
 	}
 
 	s:STATE_BULGARIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BUL
 			owned_provinces = { xC866AF xCDD237 xB4F1D6 x2038F6 xB55757 x71A0A0 xC2E2B9 x6768DB xEC96F3 xE8D59C x64275F xF0A0A0 xD06121 x52BF3E xC59A98 xEFEAA0 }
 		}
 
-		add_homeland = cu:turkish
+		add_homeland = cu:greek
 		add_homeland = cu:bulgarian
 	}
 
@@ -477,7 +479,7 @@ STATES = {
 
 	s:STATE_DALMATIA = {
 		create_state = {
-			country = c:AUS
+			country = c:BOS
 			owned_provinces = { xF9421B xEFA0C0 x11A0E0 }
 		}
 
@@ -487,7 +489,7 @@ STATES = {
 
 	s:STATE_CROATIA = {
 		create_state = {
-			country = c:CRO
+			country = c:HRE
 			owned_provinces = { x71A041 x70DF00 x6D8BC6 xF021C0 x71A0C0 xB39050 xB339EC x458E4C }
 		}
 
@@ -497,7 +499,7 @@ STATES = {
 
 	s:STATE_SLAVONIA = {
 		create_state = {
-			country = c:CRO
+			country = c:HUN
 			owned_provinces = { x51A021 x106020 x13318D x906121 x80CF00 x902161 x1A4DF9 }
 		}
 
@@ -507,7 +509,7 @@ STATES = {
 
 	s:STATE_ISTRIA = {
 		create_state = {
-			country = c:VEN
+			country = c:HRE
 			owned_provinces = {
 				x3060BF x36B2E3 x56C78A xB061C0 xF0A040
 			}
@@ -516,54 +518,36 @@ STATES = {
 
 	s:STATE_MONTENEGRO = {
 		create_state = {
-			country = c:TUR
-			owned_provinces = { xF5F6C2 xA12F82 x446E84 }
-		}
-		create_state = {
-			country = c:MON
-			owned_provinces = { x8C6292 }
-		}
-		create_state = {
-			country = c:AUS
-			owned_provinces = { x90A0E0 }
+			country = c:BOS
+			owned_provinces = { x90A0E0 x8C6292 xF5F6C2 xA12F82 x446E84 }
 		}
 
 		add_homeland = cu:serb
 		add_homeland = cu:albanian
-		add_claim = c:MON
+		add_claim = c:BOS
 	}
 
 	s:STATE_WESTERN_SERBIA = {
 		create_state = {
 			country = c:SER
-			owned_provinces = { x10A060 x4B1F45 x4D115A x90A061 xEDBA20 xF9E78E x4773E6 }
-		}
-		create_state = {
-			country = c:TUR
 			owned_provinces = { x9DFFAF }
+			owned_provinces = { x10A060 x4B1F45 x4D115A x90A061 xEDBA20 xF9E78E x4773E6  }
 		}
 		add_homeland = cu:serb
-		add_claim = c:SER
 	}
 
 	s:STATE_EASTERN_SERBIA = {
 		create_state = {
-			country = c:TUR
-			owned_provinces = { x18B761 x334B53 x62A730 xAC083C xD021E0 }
-		}
-
-		create_state = {
 			country = c:SER
-			owned_provinces = { x9061A0 x3B6092 x40AF95 x74F1F4 }
+			owned_provinces = { x18B761 x334B53 x62A730 xAC083C xD021E0 x9061A0 x3B6092 x40AF95 x74F1F4 }
 		}
 
 		add_homeland = cu:serb
-		add_claim = c:SER
 	}
 
 	s:STATE_KOSOVO = {
 		create_state = {
-			country = c:TUR
+			country = c:SER
 			owned_provinces = { x45E06A xA5D3A9 xB852BB xD02161 }
 		}
 
@@ -573,17 +557,17 @@ STATES = {
 
 	s:STATE_CRETE = {
 		create_state = {
-			country = c:EGY
+			country = c:BYZ
 			owned_provinces = { x0B9BBE x6010A0 }
 		}
 
-		add_homeland = cu:turkish
+		add_homeland = cu:pwun
 		add_homeland = cu:greek
 	}
 
 	s:STATE_WEST_AEGEAN_ISLANDS = {
 		create_state = {
-			country = c:GRE
+			country = c:BYZ
 			owned_provinces = { x6090A0 x6960a0 }
 		}
 
@@ -592,17 +576,16 @@ STATES = {
 
 	s:STATE_EAST_AEGEAN_ISLANDS = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { x2190A0 xE011A0 xC56452 }
 		}
 
-		add_homeland = cu:turkish
 		add_homeland = cu:greek
 	}
 
 	s:STATE_ATTICA = {
 		create_state = {
-			country = c:GRE
+			country = c:BYZ
 			owned_provinces = { xC72C61 x8D7F62 x518791 x0A645C xBF5160 x465F8D xCA246A xA010A0 }
 		}
 
@@ -611,60 +594,57 @@ STATES = {
 
 	s:STATE_THESSALIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { xACFFA7 x80D060 xE6E868 x01D0E0 x8050E0 x18C9AD }
 		}
 
 		add_homeland = cu:greek
-		add_claim = c:GRE
 	}
 
 	s:STATE_SKOPIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { x11E0A0 x7CF777 x419E6F x800FE7 x596DE2 x494421 xE0118B }
 		}
 
 		add_homeland = cu:greek
 		add_homeland = cu:bulgarian
-		add_homeland = cu:turkish
+		add_homeland = cu:pwun
 		add_homeland = cu:albanian
 	}
 
 	s:STATE_MACEDONIA = {
 		create_state = {
-			country = c:TUR
+			country = c:BYZ
 			owned_provinces = { x90E0A0 x01D060 x75CAD1 xBA7B5B x506020 x70A0E0 xE48F39 xD2619E x021374 }
 		}
 
 		add_homeland = cu:greek
-		add_homeland = cu:turkish
+		add_homeland = cu:pwun
 	}
 
 	s:STATE_WESTERN_THRACE = {
 		create_state = {
-			country = c:TUR
+			country = c:BUL
 			owned_provinces = { xBE51B7 x6181D2 xF02020 x0261AB xEDECFB x702020 xB2249C }
 		}
 
 		add_homeland = cu:greek
-		add_homeland = cu:turkish
 		add_homeland = cu:bulgarian
 	}
 
 	s:STATE_IONIAN_ISLANDS = {
 		create_state = {
-			country = c:ION
+			country = c:BYZ
 			owned_provinces = { x4B79CA x405060 }
 		}
 
 		add_homeland = cu:greek
-		add_claim = c:GRE
 	}
 
 	s:STATE_PELOPONNESE = {
 		create_state = {
-			country = c:GRE
+			country = c:BYZ
 			owned_provinces = { x0055D7 x43409D xC0D060 xBA3449 x61E57E }
 		}
 
