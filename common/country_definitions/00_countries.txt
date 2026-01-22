@@ -4043,7 +4043,7 @@ HRE = {
 	tier = empire
 
 	cultures = { north_german south_german czech rhine alemannic north_italian slovene }
-	capital = STATE_NORDGAU
+	capital = STATE_FRANCONIA
 }
 
 UNL = {

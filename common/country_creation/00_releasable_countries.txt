@@ -669,8 +669,8 @@ CAT = {
 
 	ai_will_do = { always = no }
 	possible = {
-		owns_entire_state_region = s:STATE_CATALONIA
-		owns_entire_state_region = s:STATE_ARAGON
+		owns_entire_state_region = STATE_CATALONIA
+		#owns_entire_state_region = STATE_ARAGON
 	}
 }
 
