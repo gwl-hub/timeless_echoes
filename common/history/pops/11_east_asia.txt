@@ -1549,9 +1549,9 @@
 	}
 
 	s:STATE_RYUKYU_ISLANDS = {
-		region_state:JAP = {
+		region_state:MIN = {
 			create_pop = {
-				culture = japanese
+				culture = han
 				size = 259181
 			}
 		}

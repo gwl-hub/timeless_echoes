@@ -113,7 +113,7 @@ USA = {
 
 	tier = empire
 
-	cultures = { yankee dixie }
+	cultures = { yankee }
 	capital = STATE_MASSACHUSETTS
 
 	primary_unit_color = rgb{ 20 20 120 }

@@ -461,3 +461,63 @@ rhine={
         1 = caucasian
     }
 }
+
+diris={#（Draco+Iris）
+    color= rgb{ 164 193 223 }
+    religion = catholic
+    heritage = heritage_han
+    language = language_francophone
+    traditions = { tradition_sinosphere }
+    obsessions = {
+        meat fruit
+    }
+    male_common_first_names={
+        Nubecula
+        Clarus
+        Matutinus
+        Venturus
+        Stellamaris
+        Montifer
+        Pennatus
+        Caelicus
+        Profundus
+        Lucifero
+
+
+    }
+    female_common_first_names = {
+        Nubecula
+        Clarus
+        Matutinus
+        Venturus
+        Stellamaris
+        Specularis
+        Liliosa
+        Lunaria
+        Gemmaria
+        Cantavola
+
+    }
+    noble_last_names = {
+        Cui
+        Li
+        Nie
+        Zhang
+    }
+    common_last_names={
+        Draconis
+        Iridius
+        Ventus
+        Silvius
+        Terranus
+        Fluvius
+        Albidus
+        Atramentis
+        Abyssius
+        Stellifer
+    }
+    ethnicities = {
+        1 = caucasian
+    }
+    graphics = european
+}

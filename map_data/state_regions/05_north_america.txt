@@ -30,7 +30,7 @@ STATE_OLYMPIA = {
     capped_resources = {
         building_coal_mine = 24
         building_sulfur_mine = 32
-        building_logging_camp = 13
+        building_logging_camp = 12
         building_fishing_wharf = 12
     }
     resource = {
@@ -327,6 +327,7 @@ STATE_HELVETIA = {
         building_coal_mine = 32
         building_lead_mine = 18
         building_logging_camp = 7
+        building_gold_mine = 15
     }
     resource = {
         type = "building_oil_rig"
@@ -348,6 +349,7 @@ STATE_APOLLONIA = {
     capped_resources = {
         building_coal_mine = 40
         building_logging_camp = 7
+        building_gold_mine = 5
     }
     resource = {
         type = "building_oil_rig"
@@ -371,6 +373,7 @@ STATE_OROPEDA = {
     capped_resources = {
         building_lead_mine = 45
         building_logging_camp = 11
+        building_gold_mine = 6
     }
     resource = {
         type = "building_oil_rig"

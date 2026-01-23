@@ -20,20 +20,8 @@ JER = {#耶路撒冷王国
     capital = STATE_PALESTINE
 }
 
-LBD = {
-    color = rgb{ 185 178 120 }
-
-    country_type = decentralized
-
-    tier = principality
-
-    cultures = { bedouin }
-    religion = sunni
-    capital = STATE_LIBYAN_DESERT
-}
-
 RUB = {
-    color = rgb{ 154 145 80 }
+    color = rgb{ 0.522 0.447 0.38 }
 
     country_type = decentralized
 

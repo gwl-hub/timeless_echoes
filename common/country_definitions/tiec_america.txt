@@ -5,6 +5,6 @@
 
     tier = kingdom
 
-    cultures = { french }
-    capital = STATE_TUSHAN
+    cultures = { diris }
+    capital = STATE_GUIXU
 }

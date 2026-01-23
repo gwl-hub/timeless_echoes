@@ -621,11 +621,11 @@ STATES = {
 
 	s:STATE_RYUKYU_ISLANDS = {
 		create_state = {
-			country = c:JAP
+			country = c:MIN
 			owned_provinces = { xf0f061 xf0d080 }
 		}
 
-		add_homeland = cu:japanese
+		add_homeland = cu:han
 	}
 
 	s:STATE_CHUGOKU = {
