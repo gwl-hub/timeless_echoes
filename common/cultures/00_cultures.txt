@@ -7701,7 +7701,7 @@ siberian= {
 
 yakut= {
 	color= hsv{ 0.24 0.49 0.50 }
-	religion = orthodox
+	religion = animist #MOD修改
 	heritage = heritage_siberian
 	language = language_siberian
 	traditions = { }
@@ -10063,7 +10063,7 @@ japanese= {
 
 manchu= {
 	color= rgb{ 233 207 84 }
-	religion = confucian
+	religion = shamanism
 	heritage = heritage_manchu
 	language = language_jurchenic
 	name_format = last_first

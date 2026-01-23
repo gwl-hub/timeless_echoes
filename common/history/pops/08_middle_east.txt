@@ -17,7 +17,14 @@
 				size = 7000
 			}
 		}
+		region_state:RUB = {
+			create_pop = {
+				culture = bedouin
+				size = 17000
+			}
+		}
 	}
+
 	s:STATE_OMAN = {
 		region_state:OMA = {
 			create_pop = {
@@ -60,7 +67,14 @@
 				size = 9000
 			}
 		}
+		region_state:RUB = {
+			create_pop = {
+				culture = bedouin
+				size = 11000
+			}
+		}
 	}
+
 	s:STATE_ABU_DHABI = {
 		region_state:ABU = {
 			create_pop = {
@@ -146,7 +160,14 @@
 				size = 270
 			}
 		}
+		region_state:RUB = {
+			create_pop = {
+				culture = bedouin
+				size = 9000
+			}
+		}
 	}
+
 	s:STATE_YEMEN = {
 		region_state:ZAI = {
 			create_pop = {
@@ -255,7 +276,15 @@
 				size = 8100
 			}
 		}
+		region_state:RUB = {
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 22000
+			}
+		}
 	}
+
 	s:STATE_HEDJAZ = {
 		region_state:HDJ = {
 			create_pop = {
@@ -290,7 +319,20 @@
 				size = 300
 			}
 		}
+		region_state:JER = {
+			create_pop = {
+				culture = bedouin
+				size = 240000
+			}
+		}
+		region_state:RUB = {
+			create_pop = {
+				culture = bedouin
+				size = 13000
+			}
+		}
 	}
+
 	s:STATE_HAIL = {
 		region_state:JAB = {
 			create_pop = {
@@ -335,6 +377,7 @@
 			}
 		}
 	}
+
 	s:STATE_CYPRUS = {
 		region_state:TUR = {
 			create_pop = {
@@ -367,8 +410,9 @@
 			}
 		}
 	}
+
 	s:STATE_TRANSJORDAN = {
-		region_state:EGY = {
+		region_state:JER = {
 			create_pop = {
 				culture = bedouin
 				religion = sunni
@@ -406,8 +450,9 @@
 			}
 		}
 	}
+
 	s:STATE_PALESTINE = {
-		region_state:EGY = {
+		region_state:JER = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -454,8 +499,9 @@
 			}
 		}
 	}
+
 	s:STATE_LEBANON = {
-		region_state:EGY = {
+		region_state:TUR = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -511,8 +557,9 @@
 			}
 		}
 	}
+
 	s:STATE_SYRIA = {
-		region_state:EGY = {
+		region_state:TUR = {
 			create_pop = {
 				culture = mashriqi
 				religion = shiite
@@ -554,8 +601,9 @@
 			}
 		}
 	}
+
 	s:STATE_ALEPPO = {
-		region_state:EGY = {
+		region_state:TUR = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -616,6 +664,7 @@
 			}
 		}
 	}
+
 	s:STATE_BAGHDAD = {
 		region_state:TUR = {
 			create_pop = {
@@ -669,6 +718,7 @@
 			}
 		}
 	}
+
 	s:STATE_MOSUL = {
 		region_state:TUR = {
 			create_pop = {
@@ -714,6 +764,7 @@
 			}
 		}
 	}
+
 	s:STATE_DEIR_EZ_ZOR = {
 		region_state:TUR = {
 			create_pop = {
@@ -746,6 +797,7 @@
 			}
 		}
 	}
+
 	s:STATE_BASRA = {
 		region_state:TUR = {
 			create_pop = {
@@ -791,6 +843,7 @@
 			}
 		}
 	}
+
 	s:STATE_FARS = {
 		region_state:PER = {
 			create_pop = {
@@ -822,6 +875,7 @@
 			}
 		}
 	}
+
 	s:STATE_LARISTAN = {
 		region_state:PER = {
 			create_pop = {
@@ -888,8 +942,9 @@
 			}
 		}
 	}
+
 	s:STATE_SISTAN = {
-		region_state:MAK = {
+		region_state:PER = {
 			create_pop = {
 				culture = baluchi
 				size = 101002
@@ -912,8 +967,6 @@
 				culture = baluchi
 				size = 8200
 			}
-		}
-		region_state:OMA = {
 			create_pop = {
 				culture = baluchi
 				size = 5102
@@ -933,8 +986,6 @@
 				culture = baluchi
 				size = 213
 			}
-		}
-		region_state:KAN = {
 			create_pop = {
 				culture = persian
 				size = 9800
@@ -959,6 +1010,7 @@
 			}
 		}
 	}
+
 	s:STATE_KHORASAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1001,6 +1053,7 @@
 			}
 		}
 	}
+
 	s:STATE_KHUZESTAN = {
 		region_state:ARB = {
 			create_pop = {
@@ -1035,6 +1088,7 @@
 			}
 		}
 	}
+
 	s:STATE_ISFAHAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1080,6 +1134,7 @@
 			}
 		}
 	}
+
 	s:STATE_MAZANDARAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1118,6 +1173,7 @@
 			}
 		}
 	}
+
 	s:STATE_IRAKAJEMI = {
 		region_state:PER = {
 			create_pop = {
@@ -1152,6 +1208,7 @@
 			}
 		}
 	}
+
 	s:STATE_SEMNAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1174,6 +1231,7 @@
 			}
 		}
 	}
+
 	s:STATE_TABRIZ = {
 		region_state:PER = {
 			create_pop = {
@@ -1212,6 +1270,7 @@
 			}
 		}
 	}
+
 	s:STATE_KERMAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1238,6 +1297,7 @@
 			}
 		}
 	}
+
 	s:STATE_URMIA = {
 		region_state:PER = {
 			create_pop = {
@@ -1276,6 +1336,7 @@
 			}
 		}
 	}
+
 	s:STATE_PERSIAN_KURDISTAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1310,6 +1371,7 @@
 			}
 		}
 	}
+
 	s:STATE_LURISTAN = {
 		region_state:PER = {
 			create_pop = {
@@ -1349,10 +1411,11 @@
 			}
 		}
 	}
+
 	s:STATE_HUDAVENDIGAR = {
-		region_state:TUR = {
+		region_state:BYZ = {
 			create_pop = {
-				culture = turkish
+				culture = pwun
 				size = 838494
 			}
 			create_pop = {
@@ -1388,10 +1451,11 @@
 			}
 		}
 	}
+
 	s:STATE_AYDIN = {
-		region_state:TUR = {
+		region_state:BYZ = {
 			create_pop = {
-				culture = turkish
+				culture = pwun
 				size = 598129
 			}
 			create_pop = {
@@ -1431,6 +1495,7 @@
 			}
 		}
 	}
+
 	s:STATE_KONYA = {
 		region_state:TUR = {
 			create_pop = {
@@ -1465,6 +1530,7 @@
 			}
 		}
 	}
+
 	s:STATE_KASTAMONU = {
 		region_state:TUR = {
 			create_pop = {
@@ -1491,6 +1557,7 @@
 			}
 		}
 	}
+
 	s:STATE_DIYARBAKIR = {
 		region_state:TUR = {
 			create_pop = {
@@ -1533,11 +1600,12 @@
 			}
 		}
 	}
+
 	s:STATE_ADANA = {
-		region_state:EGY = {
+		region_state:TUR = {
 			create_pop = {
 				culture = turkish
-				size = 270062
+				size = 300012
 			}
 			create_pop = {
 				culture = kurdish
@@ -1545,36 +1613,7 @@
 			}
 			create_pop = {
 				culture = armenian
-				size = 33596
-			}
-			create_pop = {
-				culture = greek
-				size = 5023
-			}
-			create_pop = {
-				culture = greek
-				religion = catholic
-				size = 801
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = north_caucasian
-				size = 400
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lacustrine_bantu
-				size = 1000
-			}
-		}
-		region_state:TUR = {
-			create_pop = {
-				culture = turkish
-				size = 30012
-			}
-			create_pop = {
-				culture = armenian
-				size = 2010
+				size = 36506
 			}
 			create_pop = {
 				culture = greek
@@ -1592,6 +1631,7 @@
 			}
 		}
 	}
+
 	s:STATE_TRABZON = {
 		region_state:TUR = {
 			create_pop = {
@@ -1633,6 +1673,7 @@
 			}
 		}
 	}
+
 	s:STATE_ERZURUM = {
 		region_state:TUR = {
 			create_pop = {
@@ -1688,6 +1729,7 @@
 			}
 		}
 	}
+
 	s:STATE_KARS = {
 		region_state:TUR = {
 			create_pop = {
@@ -1727,7 +1769,7 @@
 				size = 1400
 			}
 		}
-		region_state:RUS = {
+		region_state:ARM = {
 			create_pop = {
 				culture = azerbaijani
 				size = 17000
@@ -1742,6 +1784,7 @@
 			}
 		}
 	}
+
 	s:STATE_ANKARA = {
 		region_state:TUR = {
 			create_pop = {

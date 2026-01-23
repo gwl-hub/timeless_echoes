@@ -17,8 +17,8 @@ GBR = {
 
 	tier = empire
 
-	cultures = { british scottish }
-	capital = STATE_HOME_COUNTIES
+	cultures = { irish scottish }
+	capital = STATE_LOWLANDS
 }
 
 SCA = {

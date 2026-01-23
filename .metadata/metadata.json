@@ -21,7 +21,9 @@
             "common/dynamic_country_map_colors",
             "common/geographic_regions",
             "common/themes",
-            "common/map_data/state_regions"
+            "common/cultures",
+            "common/strategic_regions",
+            "map_data/state_regions"
         ]
     }
 }

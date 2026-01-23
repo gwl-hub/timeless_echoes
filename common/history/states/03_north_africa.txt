@@ -287,8 +287,6 @@ STATES = {
 		create_state = {
 			country = c:CYR
 			owned_provinces = { "x025170" "x04DAA1" "x1189D2" "x13063D" "x1898D8" "x209020" "x2B40DE" "x34A20C" "x40D0E0" "x4FB39B" "x55361C" "x574B81" "x800FBB" "x8D408F" "x97E206" "x99D6C9" "xA01020" "xA247FB" "xA645B8" "xAD6337" "xB0EEAE" "xBCB1A5" "xBDFE7F" "xC74D58" "xD7040F" "xDF191B" "xE123F5" "xE2D391" "xEEE9E6" "xFA4247" }
-
-			state_type = unincorporated
 		}
 		create_state = {
 			country = c:TBI
@@ -299,7 +297,7 @@ STATES = {
 		add_homeland = cu:bedouin
 		add_homeland = cu:teda
 
-		add_claim = c:TRI
+		add_claim = c:CYR
 	}
 
 	s:STATE_LIBYAN_DESERT = {
@@ -436,12 +434,10 @@ STATES = {
 			country = c:OUA
 			owned_provinces = { "x033DA4" "x07AE87" "x142E23" "x165AFE" "x1890DF" "x1D428D" "x227149" "x2338D0" "x2E4FA5" "x40A972" "x45BFC9" "x5D2F40" "x5EC4E2" "x66A0E2" "x6BFCB0" "x6CD340" "x6D92B0" "x6EA5E1" "x707040" "x773EC8" "x7C501F" "x7D7938" "x83453A" "x960903" "x9DCE76" "xA4E077" "xA7265D" "xA82DDA" "xACA020" "xBA9B97" "xCE8372" "xD4208F" "xD593BD" "xDCF50C" "xDD82F0" "xDFEFC0" "xE6467D" "xE6E919" "xE98100" "xEF06DD" "xF4772A" "xFC3163" "xFE8CB7" }
 		}
-
 		create_state = {
 			country = c:RGB
 			owned_provinces = { "x13001D" "x15A720" "x221FEA" "x2504D1" "x2750DE" "x30719D" "x31194F" "x36AB5B" "x36B7F9" "x3C0D4E" "x44DE38" "x4810FC" "x4F90FE" "x52FA05" "x54B70E" "x577C8B" "x57D5A9" "x593F25" "x5DF3C0" "x5FED21" "x61957F" "x61D564" "x654CF8" "x6E746C" "x70660A" "x71E938" "x7909BC" "x7EB77F" "x8400B9" "x849CB5" "x87B2CE" "x88561A" "x89EA99" "x8E2538" "x8FA78B" "x91F526" "x965518" "xA6894A" "xAB7050" "xABECE6" "xB53884" "xB641E9" "xB92E03" "xBDEDE0" "xC0BC97" "xC20B5C" "xCBB3C9" "xCDAEDD" "xCF7001" "xD9450D" "xD950C5" "xDE33E1" "xE53421" "xE5D72E" "xEA8822" "xEF1273" "xF06D38" "xF2F684" "xF7237C" "xFA8A80" "xFAA6D6" "xFBC3C9" }
 		}
-
 		create_state = {
 			country = c:ADR
 			owned_provinces = { "x00F5CD" "x024A01" "x06CE66" "x105E98" "x1AF58B" "x1BCE6A" "x206C06" "x231FB9" "x2981D1" "x2A9897" "x36F5C8" "x3949EC" "x3BE292" "x3DA010" "x40529F" "x429D72" "x4882B4" "x496913" "x57036F" "x5E59AC" "x6849B4" "x739402" "x767E95" "x86526E" "x9CB643" "x9D65EB" "x9E92BD" "xA500B0" "xA5AEC3" "xA77A56" "xB5389F" "xBA44EA" "xC3567A" "xCDA26C" "xD60BDF" "xDCA035" "xEFAD69" "xF2485D" "xF62ACE" "xF64C5E" "xFE6ABD" }

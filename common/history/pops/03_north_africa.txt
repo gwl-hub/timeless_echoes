@@ -60,6 +60,7 @@
 			}
 		}
 	}
+
 	s:STATE_UPPER_EGYPT = {
 		region_state:EGY = {
 			create_pop = {
@@ -95,7 +96,18 @@
 				size = 4102
 			}
 		}
+		region_state:BEJ = {
+			create_pop = {
+				culture = misri
+				size = 120008
+			}
+			create_pop = {
+				culture = bedouin
+				size = 17996
+			}
+		}
 	}
+
 	s:STATE_MIDDLE_EGYPT = {
 		region_state:EGY = {
 			create_pop = {
@@ -136,9 +148,49 @@
 				size = 16210
 			}
 		}
+		region_state:BEJ = {
+			create_pop = {
+				culture = misri
+				size = 942937
+			}
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox
+				size = 176001
+			}
+			create_pop = {
+				culture = turkish
+				pop_type = aristocrats
+				size = 4030
+			}
+			create_pop = {
+				culture = turkish
+				pop_type = bureaucrats
+				size = 502
+			}
+			create_pop = {
+				culture = bedouin
+				size = 13020
+			}
+			create_pop = {
+				culture = sephardic
+				size = 2602
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 2601
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 16210
+			}
+		}
 	}
+
 	s:STATE_EGYPTIAN_DESERT = {
-		region_state:EGY = {
+		region_state:CYR = {
 			create_pop = {
 				culture = bedouin
 				size = 10948
@@ -152,19 +204,34 @@
 				culture = misri
 				size = 13206
 			}
+		}
+		region_state:TBI = {
 			create_pop = {
-				culture = sudanese
-				size = 8123
+				culture = bedouin
+				size = 1948
+			}
+		}
+		region_state:BEJ = {
+			create_pop = {
+				culture = bedouin
+				size = 20948
+			}
+		}
+		region_state:EGY = {
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox
+				size = 2184
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = sudanese
-				size = 1589
+				culture = misri
+				size = 23206
 			}
 		}
 	}
+
 	s:STATE_MATRUH = {
-		region_state:EGY = {
+		region_state:CYR = {
 			create_pop = {
 				culture = bedouin
 				size = 7801
@@ -184,8 +251,9 @@
 			}
 		}
 	}
+
 	s:STATE_SINAI = {
-		region_state:EGY = {
+		region_state:JER = {
 			create_pop = {
 				culture = misri
 				size = 8012
@@ -204,14 +272,14 @@
 				size = 871
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = sudanese
+				culture = north_italian
 				size = 101
 			}
 		}
 	}
+
 	s:STATE_ERITREA = {
-		region_state:EGY = {
+		region_state:BEJ = {
 			create_pop = {
 				culture = tigray
 				size = 75764
@@ -260,6 +328,7 @@
 			}
 		}
 	}
+
 	s:STATE_DONGOLA = {
 		region_state:EGY = {
 			create_pop = {
@@ -286,9 +355,82 @@
 				size = 40000
 			}
 		}
+		region_state:BEJ = {
+			create_pop = {
+				culture = bedouin
+				size = 156000
+			}
+			create_pop = {
+				culture = sudanese
+				size = 40004
+			}
+			create_pop = {
+				culture = beja
+				size = 82000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 46000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = beja
+				size = 40000
+			}
+		}
+		region_state:TBI = {
+			create_pop = {
+				culture = bedouin
+				size = 156000
+			}
+			create_pop = {
+				culture = sudanese
+				size = 40004
+			}
+			create_pop = {
+				culture = beja
+				size = 82000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 46000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = beja
+				size = 40000
+			}
+		}
+		region_state:SUD = {
+			create_pop = {
+				culture = bedouin
+				size = 156000
+			}
+			create_pop = {
+				culture = sudanese
+				size = 40004
+			}
+			create_pop = {
+				culture = beja
+				size = 82000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 46000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = beja
+				size = 40000
+			}
+		}
 	}
+
 	s:STATE_KORDOFAN = {
-		region_state:EGY = {
+		region_state:SUD = {
 			create_pop = {
 				culture = sudanese
 				size = 224396
@@ -312,16 +454,25 @@
 				size = 50400
 			}
 		}
+		region_state:TBI = {
+			create_pop = {
+				culture = sudanese
+				size = 4396
+			}
+		}
 	}
+
 	s:STATE_DARFUR = {
 		region_state:DFR = {
 			create_pop = {
 				culture = fur
 				size = 199192
 			}
+		}
+		region_state:TBI = {
 			create_pop = {
-				culture = dinka
-				size = 14400
+				culture = fur
+				size = 199192
 			}
 			create_pop = {
 				pop_type = slaves
@@ -334,8 +485,9 @@
 			}
 		}
 	}
+
 	s:STATE_BLUE_NILE = {
-		region_state:EGY = {
+		region_state:SUD = {
 			create_pop = {
 				culture = sudanese
 				size = 307600
@@ -370,9 +522,21 @@
 				size = 228000
 			}
 		}
+		region_state:BEJ = {
+			create_pop = {
+				culture = beja
+				size = 26000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 228000
+			}
+		}
 	}
+
 	s:STATE_MARRAKECH = {
-		region_state:MOR = {
+		region_state:ANL = {
 			create_pop = {
 				culture = maghrebi
 				size = 686700
@@ -392,8 +556,9 @@
 			}
 		}
 	}
+
 	s:STATE_FEZ = {
-		region_state:MOR = {
+		region_state:ANL = {
 			create_pop = {
 				culture = maghrebi
 				size = 878696
@@ -413,8 +578,9 @@
 			}
 		}
 	}
+
 	s:STATE_AL_RIF = {
-		region_state:MOR = {
+		region_state:ANL = {
 			create_pop = {
 				culture = maghrebi
 				size = 374188
@@ -433,31 +599,10 @@
 				size = 34000
 			}
 		}
-		region_state:SPA = {
-			create_pop = {
-				culture = sephardic
-				size = 751
-			}
-			create_pop = {
-				culture = spanish
-				size = 9123
-			}
-			create_pop = {
-				culture = portuguese
-				size = 341
-			}
-			create_pop = {
-				culture = north_italian
-				size = 576
-			}
-			create_pop = {
-				culture = berber
-				size = 5612
-			}
-		}
 	}
+
 	s:STATE_INNER_MOROCCO = {
-		region_state:MOR = {
+		region_state:ANL = {
 			create_pop = {
 				culture = berber
 				size = 322000
@@ -492,8 +637,9 @@
 			}
 		}
 	}
+
 	s:STATE_ALGIERS = {
-		region_state:MAS = {
+		region_state:ALD = {
 			create_pop = {
 				culture = maghrebi
 				size = 541914
@@ -516,35 +662,10 @@
 				size = 24012
 			}
 		}
-		region_state:FRA = {
-			create_pop = {
-				culture = maghrebi
-				size = 84722
-			}
-			create_pop = {
-				culture = berber
-				size = 40143
-			}
-			create_pop = {
-				culture = turkish
-				size = 2701
-			}
-			create_pop = {
-				culture = sephardic
-				size = 7849
-			}
-			create_pop = {
-				culture = french
-				size = 1201
-			}
-			create_pop = {
-				culture = bambara
-				size = 3401
-			}
-		}
 	}
+
 	s:STATE_CONSTANTINE = {
-		region_state:CON = {
+		region_state:ALD = {
 			create_pop = {
 				culture = maghrebi
 				size = 245953
@@ -567,54 +688,10 @@
 				size = 32020
 			}
 		}
-		region_state:AIT = {
-			create_pop = {
-				culture = maghrebi
-				size = 18124
-			}
-			create_pop = {
-				culture = berber
-				size = 262139
-			}
-			create_pop = {
-				culture = sephardic
-				size = 304
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bambara
-				size = 9281
-			}
-		}
-		region_state:FRA = {
-			create_pop = {
-				culture = maghrebi
-				size = 18830
-			}
-			create_pop = {
-				culture = berber
-				size = 11020
-			}
-			create_pop = {
-				culture = turkish
-				size = 301
-			}
-			create_pop = {
-				culture = sephardic
-				size = 1778
-			}
-			create_pop = {
-				culture = french
-				size = 351
-			}
-			create_pop = {
-				culture = bambara
-				size = 1209
-			}
-		}
 	}
+
 	s:STATE_ORAN = {
-		region_state:MAS = {
+		region_state:ALD = {
 			create_pop = {
 				culture = maghrebi
 				size = 612178
@@ -637,7 +714,7 @@
 				size = 18401
 			}
 		}
-		region_state:FRA = {
+		region_state:ANL = {
 			create_pop = {
 				culture = maghrebi
 				size = 41020
@@ -655,8 +732,9 @@
 				size = 2604
 			}
 			create_pop = {
-				culture = french
-				size = 681
+				culture = spanish
+				religion = sunni
+				size = 1681
 			}
 			create_pop = {
 				culture = bambara
@@ -664,6 +742,7 @@
 			}
 		}
 	}
+
 	s:STATE_TUNISIA = {
 		region_state:TUN = {
 			create_pop = {
@@ -703,8 +782,9 @@
 			}
 		}
 	}
+
 	s:STATE_TRIPOLI = {
-		region_state:TRI = {
+		region_state:TUN = {
 			create_pop = {
 				culture = maghrebi
 				size = 139628
@@ -751,15 +831,16 @@
 				size = 4000
 			}
 		}
-		region_state:ZWY = {
+		region_state:TBI = {
 			create_pop = {
 				culture = bedouin
 				size = 10000
 			}
 		}
 	}
+
 	s:STATE_LIBYA = {
-		region_state:TRI = {
+		region_state:CYR = {
 			create_pop = {
 				culture = bedouin
 				size = 153396
@@ -782,7 +863,11 @@
 				size = 20000
 			}
 		}
-		region_state:ZWY = {
+		region_state:TBI = {
+			create_pop = {
+				culture = teda
+				size = 8000
+			}
 			create_pop = {
 				culture = bedouin
 				size = 25000
@@ -792,13 +877,8 @@
 				size = 5000
 			}
 		}
-		region_state:TBI = {
-			create_pop = {
-				culture = teda
-				size = 8000
-			}
-		}
 	}
+
 	s:STATE_LIBYAN_DESERT = {
 		region_state:FZN = {
 			create_pop = {
@@ -809,12 +889,6 @@
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 6000
-			}
-		}
-		region_state:ZWY = {
-			create_pop = {
-				culture = bedouin
-				size = 8000
 			}
 		}
 		region_state:AJJ = {
@@ -828,8 +902,13 @@
 				culture = teda
 				size = 8000
 			}
+			create_pop = {
+				culture = bedouin
+				size = 8000
+			}
 		}
 	}
+
 	s:STATE_SAHARA = {
 		region_state:TUA = {
 			create_pop = {
@@ -882,6 +961,7 @@
 			}
 		}
 	}
+
 	s:STATE_EAST_SAHARA = {
 		region_state:AHG = {
 			create_pop = {
@@ -935,6 +1015,7 @@
 			}
 		}
 	}
+
 	s:STATE_WEST_SAHARA = {
 		region_state:TEK = {
 			create_pop = {
@@ -978,6 +1059,7 @@
 			}
 		}
 	}
+
 	s:STATE_MAURITANIA = {
 		region_state:OUA = {
 			create_pop = {
@@ -1071,6 +1153,7 @@
 			}
 		}
 	}
+
 	s:STATE_INNER_MAURITANIA = {
 		region_state:OUA = {
 			create_pop = {
@@ -1123,6 +1206,7 @@
 			}
 		}
 	}
+
 	s:STATE_EASTERN_MALI = {
 		region_state:MSN = {
 			create_pop = {
@@ -1148,6 +1232,7 @@
 			}
 		}
 	}
+
 	s:STATE_WESTERN_MALI = {
 		region_state:SGU = {
 			create_pop = {
@@ -1184,6 +1269,7 @@
 			}
 		}
 	}
+
 	s:STATE_TIMBUKTU = {
 		region_state:ADG = {
 			create_pop = {
@@ -1281,6 +1367,7 @@
 			}
 		}
 	}
+
 	s:STATE_NIGER = {
 		region_state:AIR = {
 			create_pop = {
@@ -1343,6 +1430,7 @@
 			}
 		}
 	}
+
 	s:STATE_CHAD = {
 		region_state:WAD = {
 			create_pop = {

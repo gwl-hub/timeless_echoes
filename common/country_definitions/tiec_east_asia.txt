@@ -15,7 +15,7 @@ MIN = {
     tier = kingdom
 
     cultures = { han }
-    capital = STATE_ZHEJIANG
+    capital = STATE_DANYANG
 }
 
 PXK = {
@@ -26,7 +26,7 @@ PXK = {
     tier = kingdom
     religion = catholic
     cultures = { han }
-    capital = STATE_CHONGQING
+    capital = STATE_DONGCHUAN
 }
 
 UOS = {

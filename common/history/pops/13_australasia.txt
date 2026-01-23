@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_NEW_SOUTH_WALES = {
-		region_state:NSW = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 63200
@@ -14,9 +14,39 @@
 				size = 16080
 			}
 		}
+		region_state:WIRA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:KAU = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:SAS = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:PAA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:GML = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
 	}
 	s:STATE_VICTORIA = {
-		region_state:NSW = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 31118
@@ -29,7 +59,7 @@
 	}
 
 	s:STATE_TASMANIA = {
-		region_state:TAS = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 200
@@ -41,7 +71,7 @@
 		}
 	}
 	s:STATE_QUEENSLAND = {
-		region_state:NSW = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 59200
@@ -51,16 +81,64 @@
 				size = 4000
 			}
 		}
+		region_state:MARI = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:KAU = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:PAMA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:ARNH = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:ARAN = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:DYIR = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:PAA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:GML = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
 	}
 	s:STATE_SOUTH_AUSTRALIA = {
-		region_state:SAS = {
+		region_state:AST = {
 			create_pop = {
 				culture = australian
 				size = 10500
 			}
 			create_pop = {
 				culture = aborigine
-				size = 18000
+				size = 52000
 			}
 		}
 		region_state:KAU = {
@@ -80,9 +158,15 @@
 				size = 12500
 			}
 		}
+		region_state:PAA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
 	}
 	s:STATE_WESTERN_AUSTRALIA = {
-		region_state:WAS = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 51456
@@ -92,29 +176,27 @@
 				size = 3004
 			}
 		}
-		region_state:NNG = {
+		region_state:NQYA = {
 			create_pop = {
 				culture = aborigine
 				size = 21100
 			}
 		}
-		region_state:WTI = {
+		region_state:KART = {
 			create_pop = {
 				culture = aborigine
-				#size = 4044 # historical increased for gameplay
 				size = 12500
 			}
 		}
-		region_state:MRN = {
+		region_state:WTI = {
 			create_pop = {
 				culture = aborigine
-				#size = 2000 # historical increased for gameplay
 				size = 10000
 			}
 		}
 	}
 	s:STATE_NORTHERN_TERRITORY = {
-		region_state:NSW = {
+		region_state:AST = {
 			create_pop = {
 				culture = aborigine
 				size = 29000
@@ -123,31 +205,49 @@
 		region_state:WTI = {
 			create_pop = {
 				culture = aborigine
-				#size = 2804 #historical increased for gameplay
 				size = 12500
+			}
+		}
+		region_state:NQYA = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:ARNH = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:ARAN = {
+			create_pop = {
+				culture = aborigine
+				size = 34000
+			}
+		}
+		region_state:KAU = {
+			create_pop = {
+				culture = aborigine
+				size = 3000
+			}
+		}
+		region_state:KART = {
+			create_pop = {
+				culture = aborigine
+				size = 17000
 			}
 		}
 	}
 	s:STATE_NORTH_ISLAND = {
 		region_state:UNT = {
 			create_pop = {
-				culture = maori
-				religion = protestant
-				size = 30000
-			}
-			create_pop = {
-				culture = maori
-				size = 25000
-			}
-		}
-		region_state:NSW = {
-			create_pop = {
-				culture = maori
-				size = 5000
-			}
-			create_pop = {
 				culture = australian
 				size = 1004
+			}
+			create_pop = {
+				culture = maori
+				size = 60000
 			}
 		}
 		region_state:NTO = {

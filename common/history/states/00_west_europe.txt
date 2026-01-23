@@ -199,7 +199,6 @@ STATES = {
 		create_state = {
 			country = c:GBR
 			owned_provinces = { x688E79 x0A38AF x2BE1C8 xA06040 xCFCD2B xAA6FA1 x20E040 xA0C0E0 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:irish
@@ -211,7 +210,6 @@ STATES = {
 		create_state = {
 			country = c:GBR
 			owned_provinces = { xEF3F71 xE06040 xF53F9B xBDAB32 xA0E0C0 x849939 x02061B xECB3A5 x969279 xD9BB34 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:irish
@@ -221,7 +219,6 @@ STATES = {
 		create_state = {
 			country = c:GBR
 			owned_provinces = { xA0E040 xA2A933 x1E9CB2 xAEAF93 x2060C0 xCC3E24 x5B3F6F x5086D4 x60E040 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:irish
@@ -231,7 +228,6 @@ STATES = {
 		create_state = {
 			country = c:GBR
 			owned_provinces = { x20E0C0 x641238 xE5C4FE xC7847D xA060C0 x5DEF58 x85F13B x656D90 }
-			state_type = unincorporated
 		}
 
 		add_homeland = cu:irish
@@ -259,7 +255,7 @@ STATES = {
 
 	s:STATE_NORMANDY = {
 		create_state = {
-			country = c:FRA
+			country = c:ENG
 			owned_provinces = { x065CAE x1020C0 x65728E x79C0E6 x9020C0 xA786BB xB06080 xB8903B xD642B5 }
 		}
 		create_state = {
@@ -314,7 +310,11 @@ STATES = {
 	s:STATE_PICARDY = {
 		create_state = {
 			country = c:FRA
-			owned_provinces = { x075199 x10A0C0 x7040A0 xC4C61A xCF1F6D xE0A624 }
+			owned_provinces = { x075199 x10A0C0 x7040A0 xC4C61A xCF1F6D }
+		}
+		create_state = {
+			country = c:ENG
+			owned_provinces = { xE0A624 }
 		}
 
 		add_homeland = cu:french

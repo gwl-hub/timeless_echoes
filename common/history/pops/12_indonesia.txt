@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_MALAYA = {
-		region_state:JOH = {
+		region_state:DEI = {
 			create_pop = {
 				culture = malay
 				size = 399600
@@ -14,8 +14,6 @@
 				culture = yue
 				size = 27404
 			}
-		}
-		region_state:SEL = {
 			create_pop = {
 				culture = malay
 				size = 209000
@@ -29,8 +27,6 @@
 				culture = yue
 				size = 22000
 			}
-		}
-		region_state:PRK = {
 			create_pop = {
 				culture = malay
 				size = 136000
@@ -44,23 +40,6 @@
 				culture = yue
 				size = 9000
 			}
-		}
-		region_state:SIA = {
-			create_pop = {
-				culture = malay
-				size = 248000
-			}
-			create_pop = {
-				culture = yue
-				size = 12800
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = yue
-				size = 4000
-			}
-		}
-		region_state:BIC = {
 			create_pop = {
 				culture = malay
 				size = 100000
@@ -76,6 +55,21 @@
 			create_pop = {
 				culture = british
 				size = 2796
+			}
+		}
+		region_state:SIA = {
+			create_pop = {
+				culture = malay
+				size = 248000
+			}
+			create_pop = {
+				culture = yue
+				size = 12800
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = yue
+				size = 4000
 			}
 		}
 	}
@@ -154,26 +148,7 @@
 		}
 	}
 	s:STATE_WEST_BORNEO = {
-		region_state:LAN = {
-			create_pop = {
-				culture = bornean
-				size = 32000
-			}
-			create_pop = {
-				culture = dayak
-				size = 9000
-			}
-			create_pop = {
-				culture = dayak
-				religion = sunni
-				size = 6700
-			}
-			create_pop = {
-				culture = hakka
-				size = 26000
-			}
-		}
-		region_state:DEI = {
+		region_state:BNJ = {
 			create_pop = {
 				culture = bornean
 				size = 39660
@@ -197,8 +172,6 @@
 				religion = protestant
 				size = 2000
 			}
-		}
-		region_state:SMB = {
 			create_pop = {
 				culture = bornean
 				size = 60000
@@ -221,8 +194,6 @@
 				culture = hakka
 				size = 1000
 			}
-		}
-		region_state:PON = {
 			create_pop = {
 				culture = bornean
 				size = 78000
@@ -245,8 +216,6 @@
 				culture = hakka
 				size = 1200
 			}
-		}
-		region_state:STG = {
 			create_pop = {
 				culture = bornean
 				size = 20000
@@ -335,31 +304,6 @@
 			create_pop = {
 				culture = bornean
 				size = 70000
-			}
-		}
-		region_state:DEI = {
-			create_pop = {
-				culture = bornean
-				size = 10200
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bornean
-				size = 2000
-			}
-			create_pop = {
-				culture = dayak
-				size = 5000
-			}
-			create_pop = {
-				culture = dayak
-				religion = sunni
-				size = 3000
-			}
-			create_pop = {
-				culture = dayak
-				religion = protestant
-				size = 500
 			}
 		}
 	}
@@ -519,8 +463,6 @@
 				culture = yue
 				size = 5120
 			}
-		}
-		region_state:SAK = {
 			create_pop = {
 				culture = sumatran
 				size = 360120
@@ -543,8 +485,6 @@
 				culture = yue
 				size = 15200
 			}
-		}
-		region_state:JMB = {
 			create_pop = {
 				culture = sumatran
 				size = 77021
@@ -629,30 +569,6 @@
 				size = 14002
 			}
 		}
-		region_state:SAK = {
-			create_pop = {
-				culture = sumatran
-				size = 116019
-			}
-			create_pop = {
-				culture = yue
-				size = 3600
-			}
-			create_pop = {
-				culture = batak
-				size = 22012
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = batak
-				size = 6800
-			}
-			create_pop = {
-				culture = batak
-				religion = sunni
-				size = 8402
-			}
-		}
 		region_state:DEI = {
 			create_pop = {
 				culture = sumatran
@@ -684,6 +600,28 @@
 			create_pop = {
 				culture = dutch
 				size = 210
+			}
+			create_pop = {
+				culture = sumatran
+				size = 116019
+			}
+			create_pop = {
+				culture = yue
+				size = 3600
+			}
+			create_pop = {
+				culture = batak
+				size = 22012
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = batak
+				size = 6800
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 8402
 			}
 		}
 	}
@@ -845,32 +783,29 @@
 		}
 	}
 	s:STATE_SUNDA_ISLANDS = {
-		region_state:BAL = {
-			create_pop = {
-				culture = balinese
-				religion = hindu
-				size = 555992
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = balinese
-				size = 20000
-			}
-			create_pop = {
-				culture = balinese
-				size = 61504
-			}
+		region_state:DEI = {
 			create_pop = {
 				culture = moluccan
-				size = 144400
+				size = 450800
+			}
+			create_pop = {
+				culture = dutch
+				size = 388
 			}
 			create_pop = {
 				culture = moluccan
 				religion = animist
-				size = 55996
+				size = 155996
 			}
-		}
-		region_state:POR = {
+			create_pop = {
+				culture = melanesian
+				size = 48000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = moluccan
+				size = 50000
+			}
 			create_pop = {
 				culture = melanesian
 				size = 40000
@@ -899,29 +834,28 @@
 				religion = catholic
 				size = 3996
 			}
-		}
-		region_state:DEI = {
 			create_pop = {
-				culture = moluccan
-				size = 450800
+				culture = balinese
+				religion = hindu
+				size = 555992
 			}
 			create_pop = {
-				culture = dutch
-				size = 388
+				pop_type = slaves
+				culture = balinese
+				size = 20000
+			}
+			create_pop = {
+				culture = balinese
+				size = 61504
+			}
+			create_pop = {
+				culture = moluccan
+				size = 144400
 			}
 			create_pop = {
 				culture = moluccan
 				religion = animist
-				size = 155996
-			}
-			create_pop = {
-				culture = melanesian
-				size = 48000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = moluccan
-				size = 50000
+				size = 55996
 			}
 		}
 	}
@@ -1013,17 +947,13 @@
 		}
 	}
 	s:STATE_LUZON = {
-		region_state:PHI = {
-			create_pop = {
-				culture = spanish
-				size = 942
-			}
+		region_state:MIN = {
 			create_pop = {
 				culture = filipino_mestizo
 				size = 47548
 			}
 			create_pop = {
-			    culture = tagalog
+			    culture = han
 			    size = 862014
 			}
 			create_pop = {
@@ -1036,7 +966,6 @@
 			}
 			create_pop = {
 			    culture = tagalog
-			    religion = animist
 			    size = 7694
 			}
 			create_pop = {
@@ -1063,11 +992,7 @@
 		}
 	}
 	s:STATE_VISAYAS = {
-		region_state:PHI = {
-			create_pop = {
-				culture = spanish
-				size = 475
-			}
+		region_state:MND = {
 			create_pop = {
 				culture = filipino_mestizo
 				size = 26724
