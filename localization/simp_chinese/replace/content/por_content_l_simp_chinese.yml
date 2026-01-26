@@ -1,0 +1,79 @@
+﻿l_simp_chinese:
+ event_effects_por_events.1_tt: "可能发生以下其中之一#indent_newline:3 \n$event_effect_all_of_the_following$#indent_newline:3 \n•$por_add_primary_culture_tt$\n•随机一个伊比利亚地区建造#Bold 1#!级[GetBuildingType('building_university').GetName]建筑\n•[ROOT.GetCountry.GetName]获得#tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_dawn_of_iberia_tt $modifier_dawn_of_iberia$#!\n•[ROOT.GetCountry.GetName]与[SCOPE.sCountry('anl_scope').GetName]走向#green 联合#!#!\n$event_effect_all_of_the_following$#indent_newline:3 \n•[ROOT.GetCountry.GetName]获得#tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_lusitanian_crusade_tt $modifier_lusitanian_crusade$#!\n•可能导致以下两种结果：#indent_newline:4 \n•[ROOT.GetCountry.GetName]与[SCOPE.sCountry('anl_scope').GetName]进一步#green 联合#!\n•[ROOT.GetCountry.GetName]与[SCOPE.sCountry('anl_scope').GetName]进一步#red 对抗#!#!"
+ por_add_primary_culture_tt: "[SCOPE.sCulture('maghrebi_culture_scope').GetName]、[SCOPE.sCulture('berber_culture_scope').GetName]和[SCOPE.sCulture('bidan_culture_scope').GetName]成为[ROOT.GetCountry.GetName]的[Concept('concept_primary_cultures', '$concept_primary_culture$')]"
+
+ modifier_dawn_of_iberia_tt: "[GetStaticModifier('modifier_dawn_of_iberia').GetName|v]\n[GetStaticModifier('modifier_dawn_of_iberia').GetDesc]"
+ modifier_lusitanian_crusade_tt: "[GetStaticModifier('modifier_lusitanian_crusade').GetName|v]\n[GetStaticModifier('modifier_lusitanian_crusade').GetDesc]"
+
+ #延续布拉干萨王朝
+ je_braganca_dynasty: "延续联合王冠"
+ je_braganca_dynasty_reason: "自从#gold 西班牙王国#!崩溃后，其治下的土地一直处于纷争和战乱中，这里不乏有贵族尝试重新统一西班牙这片土地，但到最后，他们无一不惨淡收藏，秩序的崩坏使得那些阴暗处的虫子再无枷锁，异教徒，强盗，投机商他们欣然瓜分西班牙这块肥肉。\n\n面对日益严峻的的危机，[ROOT.GetCountry.GetCapital.GetCityHubName]政府作为曾经伊比利亚数百年唯二的合法统治者，确该担起统一的重担。\n\n#bold 伊比利亚乱局#!也该结束了，[ROOT.GetCountry.GetRuler.GetLastName]家族必将整个#B 伊比利亚#!纳入一个王冠之中。"
+
+ owns_minimum_spanish_homelands_tt: "拥有#b 至少3块#!#tooltippable #tooltip:[GetPlayer.GetTooltipTag],spanish_homeland_states_tt[SCOPE.sCulture('spanish_culture_scope').GetName]本土#!#!"
+ por_not_has_monarchy_tt: "[ROOT.GetCountry.GetRuler.GetFirstName]女王和她的家族失去了在[ROOT.GetCountry.GetName]的全部权力和地位"
+ lose_spanish_approve_tt: "[ROOT.GetCountry.GetName]失去[SCOPE.sCulture('spanish_culture_scope').GetName]人的支持"
+ modifier_dawn_of_iberia: "伊比利亚的曙光"
+
+ consolidation_of_the_spanish_crown_button: "整合莱昂王冠"
+ consolidation_of_the_spanish_crown_tt: "#b 莱昂#!王冠是[concept_crown_land][Concept('concept_subject','$concept_subjects$')]类型，且拥有低于#v 25#!的[concept_liberty_desire]"
+ consolidation_of_the_spanish_crown_button_desc: "有关[ROOT.GetCountry.GetAdjective]的#b 莱昂#!王冠领地自治权问题，已经到了亟待解决的事务。一方面#b 莱昂#!王冠作为[ROOT.GetCountry.GetRuler.GetLastName]家族的#italic 王冠领地#!而存在，另一方面，#b 莱昂#!王冠的存在使得我们无法整合全部力量应对南方的#green 穆斯林#!国家和#gold 加泰罗尼亚#!人。\n\n为了能够彻底统一伊比利亚，必须将王冠领地[Concept('concept_crown_land','$concept_crown_lands$')]完全整合入[ROOT.GetCountry.GetName]的领土之中。"
+ modifier_integrate_the_crown: "合并#b 莱昂#!王冠"
+ modifier_braganza_family_rule: "圣地捍卫者"
+
+ issue_edict_of_santiago_button: "圣地亚哥敕令"
+ issue_edict_of_santiago_button_desc: "几百年以来在基督徒与穆斯林发生无数的冲突，一步步将伊比利亚拉入深渊。如今[ROOT.GetCountry.GetRuler.GetFirstName]女王号召宗教和解，每一个伊比利亚的人，无论他是西班牙人还是葡萄牙人，无论他的信仰如何，都给予他们公平，保障他自由的地位"
+ modifier_edict_of_santiago: "圣地亚哥敕令"
+ modifier_historic_reconciliation: "世纪大和解"
+ modifier_acute_pain: "切肤之痛"
+ start_land_restoration_movement: "[ROOT.GetCountry.GetName]开启针对[SCOPE.sCountry('anl_scope').GetName]的#red 失地收复运动#!"
+ modifier_lusitanian_crusade: "伊比利亚#gold 十字军#!"
+
+ por_events.1.t: "永恒王冠"
+ por_events.1.d: "[ROOT.GetCountry.GetName]和#b 莱昂#!将永远联合，成为葡萄牙人和西班牙人永恒的王冠。"
+ por_events.1.f: "谁能带领我们？\n不是敲骨吸髓的主教们\n更不是那些自诩正义，却干着打家劫舍的骑士团\n只有沐浴在女皇光辉下，罪孽才得以洗涤\n愿，天佑女皇！"
+ por_events.1.a: "以宽容对待每一个民族"
+ por_events.1.b: "延续十字军的传统，绝不和解！"
+
+ por_events.2.t: "屈服或毁灭"
+ por_events.2.d: "[SCOPE.sCountry('por_scope').GetName]要求我们进一步联合，否则他们会动用武力"
+ por_events.2.f: "这些可恶的基督徒，为什么老是对我们充满敌意？但愿苏丹[ROOT.GetCountry.GetRuler.GetFirstName]能为我们选择一条正确的路吧。"
+ por_events.2.a: "暂时屈服"
+ por_events.2.b: "那便一战吧"
+
+ por_events.3.t: "和解"
+ por_events.3.d: "[SCOPE.sCountry('anl_scope').GetName]接受了我们的条件"
+ por_events.3.f: ""
+ por_events.3.a: "很好，伊比利亚的版图又增加一块"
+
+ por_events.4.t: "反抗"
+ por_events.4.d: "[SCOPE.sCountry('anl_scope').GetName]竟敢反抗我们"
+ por_events.4.f: ""
+ por_events.4.a: "必须对他们重拳出击"
+
+#联合天主教诸王国
+ je_collaboration_of_iberia: "联合天主教诸王国"
+ je_collaboration_of_iberia_reason: "同为[ROOT.GetCountry.GetStateReligion.GetName]统治下的国家，争斗并不能带来和平。何况南边[SCOPE.sCountry('anl_scope').GetName]的#green 穆斯林#!异教徒还在虎视眈眈，他们出卖自己的灵魂，换来撒旦帮助，意图腐蚀整个[GetStrategicRegion('region_iberia').GetName]。为了灵魂的纯洁，为了我们的良善不被亵渎，也为了南方被恶魔侵蚀的土地，伊比利亚的[ROOT.GetCountry.GetStateReligion.GetName]徒联合起来！"
+ has_war_iberia_tt: "与[GetStrategicRegion('region_iberia').GetName]的任意[ROOT.GetCountry.GetStateReligion.GetName]国家在外交博弈中#red 敌对#!或者#red 开战#!"
+ change_relation_anl_tt: "大幅改善与[SCOPE.sCountry('anl_scope').GetName]关系"
+ not_guarantee_independence_cas_tt: "$guarantee_independence$"
+ collaboration_of_iberia_1_button: "与[SCOPE.sCountry('cas_scope').GetNameNoFormatting]交好"
+ collaboration_of_iberia_1_button_desc: "[SCOPE.sCountry('cas_scope').GetName]在#gold 教皇#![SCOPE.sCountry('pap_scope').GetRuler.GetFirstName]的支持下为[SCOPE.sCountry('anl_scope').GetName]#green 穆斯林#!的扩张，身为#yellow 天主教#!国家，我们应当对他们给与支持"
+ cas_already_secularized_tt: "[SCOPE.sCountry('cas_scope').GetNameNoFlag]已经#v 世俗化#!"
+ cat_ensure_independence_tt: "以下所有：\n•[SCOPE.sCountry('cat_scope').GetName]处于独立地位\n•[SCOPE.sCountry('cat_scope').GetName]与[ROOT.GetCountry.GetName]的关系大于$relations_friendly$\n•[SCOPE.sCountry('cat_scope').GetName]没有失去[SCOPE.sCulture('catalan_culture_scope').GetName]的[Concept('concept_homeland','$concept_homelands$')]"
+ collaboration_of_iberia_1_button_effect: "[ROOT.GetCountry.GetName]开始保障[SCOPE.sCountry('cas_scope').GetName]的#yellow 独立#!"
+ not_issue_edict_of_santiago_tt: "没有颁布[GetStaticModifier('modifier_edict_of_santiago').GetName|v]\n[GetStaticModifier('modifier_edict_of_santiago').GetDesc]"
+ modifier_spear_of_god: "天主之矛"
+ collaboration_of_iberia_1_tt: "没有与其它#yellow 天主教#!国家交好"
+ modifier_struggle_or_submission: "斗争与顺服"
+ collaboration_of_iberia_2_button: "要求[SCOPE.sCountry('cas_scope').GetNameNoFlag]世俗化"
+ collaboration_of_iberia_2_button_desc: "尽管[SCOPE.sCountry('cas_scope').GetNameNoFlag]为驱逐异教徒做出了巨大的贡献，但是为了[GetStrategicRegion('region_iberia').GetName]的统一。我们诚挚的恳请教皇[SCOPE.sCountry('pap_scope').GetRuler.GetFirstName]冕下您能够允许[SCOPE.sCountry('cas_scope').GetNameNoFlag]世俗化，原真诚与良善能回应我们的期许。\n上帝不可能无限制的原谅，特别是那些曾经背叛过的人更加不可饶恕。"
+ collaboration_of_iberia_2_button_effect: "[SCOPE.sCountry('cas_scope').GetName]世俗化"
+ modifier_recovering_lost_territories: "版图+1＆罪孽-1"
+
+
+
+
+
+
+
+

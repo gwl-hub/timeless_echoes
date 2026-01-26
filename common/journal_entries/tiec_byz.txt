@@ -1,0 +1,250 @@
+je_eternity_phoenix = {
+    icon = "gfx/interface/icons/event_icons/eternity_phoenix.dds"
+    group = je_group_internal_affairs
+    is_shown_when_inactive = {}
+    possible = {}
+    immediate = {
+        set_variable = { name = corruption_level_var value = 1 }
+        set_variable = { name = reform_level_var value = 0 }
+    }
+    scripted_progress_bar = corruption_progress_bar
+    scripted_progress_bar = reform_progress_bar
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = eternity_phoenix_tt
+            }
+        }
+    }
+
+    weight = 1000
+    should_be_pinned_by_default = yes
+    complete = {
+        custom_tooltip = {
+            text = reform_progress_complete_tt
+            scope:journal_entry = { "scripted_bar_progress(reform_progress_bar)" >= 100 }
+        }
+    }
+    on_complete = {
+        remove_modifier = modifier_Decaying_Empire
+        hidden_effect = {
+            change_variable = { name = byz_light add =1 }
+        }
+    }
+    fail = {
+        is_subject = yes
+    }
+    on_fail = {
+        hidden_effect = {
+            change_variable = { name = byz_light add =1 }
+        }
+    }
+    invalid = {
+
+    }
+    on_monthly_pulse = {
+        effect = {
+            tiec_corruption_level_change = yes
+            tiec_reform_level_change = yes
+            modifier_amendment_effect = yes
+        }
+    }
+}
+
+je_former_glory = {
+    icon = "gfx/interface/icons/event_icons/event_protest.dds"
+    group = je_group_historical_content
+    immediate = {
+        set_variable = {
+            name = byz_light
+            value = 0
+        }
+        create_character = {
+            culture = cu:pwun
+            religion = rel:orthodox
+            is_agitator = yes
+            female = no
+            interest_group = ig_landowners
+            ideology = ideology_market_liberal
+            historical = yes
+            birth_date = 1810.1.8
+            add_random_trait = personality
+            add_random_trait = skill
+            add_random_trait = condition
+        }
+    }
+    complete = {
+        custom_tooltip = {
+            text = te_complete_byz_light_tt
+            #has_variable = te_complete_byz_light
+            has_variable = holy_war_var
+        }
+        custom_tooltip = {
+            text = je_byz_complete_tt
+            scope:journal_entry = {
+                is_goal_complete = yes
+            }
+        }
+    }
+    on_complete = {
+        trigger_event = {
+            id = byz_events.1
+        }
+    }
+    fail = {
+        country_rank < rank_value:major_power
+        is_subject = yes
+    }
+    on_fail = {
+        trigger_event = {
+            id =  byz_events.2
+        }
+    }
+    status_desc = {
+        triggered_desc = {
+            desc = je_byz_glory_constantine_status
+        }
+    }
+    current_value = {
+        value = var:byz_light
+    }
+    goal_add_value = {
+        add = 4
+    }
+    progressbar = yes
+    weight = 500
+    should_be_pinned_by_default = yes
+}
+
+je_control_egypt = {
+    icon = "gfx/interface/icons/event_icons/event_fire.dds"
+    group = je_group_historical_content
+    is_shown_when_inactive = {}
+    possible = {}
+
+    immediate = {
+        ig:ig_armed_forces = { save_scope_as = byz_armed_forces }
+        trigger_event = {
+            id = byz_events.3
+        }
+    }
+    modifiers_while_active = {
+        modifier_military_enthusiasm
+    }
+    complete = {
+        custom_tooltip = {
+            text = own_entire_egypt_tt
+            country_or_subject_owns_entire_state_region = STATE_UPPER_EGYPT
+            country_or_subject_owns_entire_state_region = STATE_MIDDLE_EGYPT
+            country_or_subject_owns_entire_state_region = STATE_LOWER_EGYPT
+            country_or_subject_owns_entire_state_region = STATE_EGYPTIAN_DESERT
+            country_or_subject_owns_entire_state_region = STATE_MATRUH
+            country_or_subject_owns_entire_state_region = STATE_LIBYA
+            country_or_subject_owns_entire_state_region = STATE_SINAI
+        }
+    }
+    on_complete = {
+        hidden_effect = {
+            change_variable = { name = byz_light add =1 }
+        }
+        add_journal_entry = { type = je_eternal_city }
+        trigger_event = {
+            id = byz_events.4
+        }
+    }
+    fail = {
+        OR = {
+            is_subject = yes
+            custom_tooltip = {
+                text = egypt_occupied_by_other_powers_tt
+                any_country = {
+                    NOT = { this = ROOT }
+                    country_rank = rank_value:great_power
+                    OR = {
+                        country_or_subject_owns_entire_state_region = STATE_UPPER_EGYPT
+                        country_or_subject_owns_entire_state_region = STATE_MIDDLE_EGYPT
+                        country_or_subject_owns_entire_state_region = STATE_LOWER_EGYPT
+                        country_or_subject_owns_entire_state_region = STATE_EGYPTIAN_DESERT
+                        country_or_subject_owns_entire_state_region = STATE_MATRUH
+                        country_or_subject_owns_entire_state_region = STATE_LIBYA
+                        country_or_subject_owns_entire_state_region = STATE_SINAI
+                    }
+                }
+            }
+        }
+    }
+    on_fail = {
+        add_modifier = {
+            name = modifier_bitter_failure
+            months = 120
+        }
+        hidden_effect = {
+            change_variable = { name = byz_light add =1 }
+        }
+    }
+    on_monthly_pulse = {}
+    status_desc = {
+        triggered_desc = {
+            desc = je_control_egypt_status
+        }
+    }
+    current_value = {}
+    goal_add_value = {}
+    progressbar = no
+    weight = 400
+    should_be_pinned_by_default = yes
+}
+
+je_eternal_city = {
+    icon = "gfx/interface/icons/event_icons/event_fire.dds"
+    group = je_group_historical_content
+    is_shown_when_inactive = {}
+    possible = {}
+
+    immediate = {
+
+    }
+    modifiers_while_active = {
+        modifier_unbearable_pain
+    }
+    complete = {
+        custom_tooltip = {
+            text = owns_north_italian_state_tt
+            country_or_subject_owns_entire_state_region = STATE_PIEDMONT
+            country_or_subject_owns_entire_state_region = STATE_LOMBARDY
+            country_or_subject_owns_entire_state_region = STATE_EMILIA
+            country_or_subject_owns_entire_state_region = STATE_VENETIA
+            country_or_subject_owns_entire_state_region = STATE_TUSCANY
+            country_or_subject_owns_entire_state_region = STATE_ROMAGNA
+            country_or_subject_owns_entire_state_region = STATE_UMBRIA
+            country_or_subject_owns_entire_state_region = STATE_LAZIO
+            country_or_subject_owns_entire_state_region = STATE_CORSICA
+        }
+        custom_tooltip = {
+            text = owns_south_italian_state_tt
+            country_or_subject_owns_entire_state_region = STATE_ABRUZZO
+            country_or_subject_owns_entire_state_region = STATE_CAMPANIA
+            country_or_subject_owns_entire_state_region = STATE_APULIA
+            country_or_subject_owns_entire_state_region = STATE_CALABRIA
+            country_or_subject_owns_entire_state_region = STATE_SICILY
+            country_or_subject_owns_entire_state_region = STATE_MALTA
+            country_or_subject_owns_entire_state_region = STATE_SARDINIA
+        }
+    }
+    on_complete = {
+        trigger_event = {
+            id = byz_events.5
+            popup = yes
+        }
+    }
+    status_desc = {
+        triggered_desc = {
+            desc = je_byz_glory_constantine_status
+        }
+    }
+    current_value = {}
+    goal_add_value = {}
+    progressbar = no
+    weight = 400
+    should_be_pinned_by_default = yes
+}

@@ -14,55 +14,37 @@
 			}
 			create_building={
 				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
 				add_ownership={
 					building={
 						type="building_trade_center"
 						country="c:EGY"
-						levels=3
+						levels=5
 						region="STATE_LOWER_EGYPT"
 					}
 					country={
 						country="c:EGY"
 						levels=5
 					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=11
+						region="STATE_LOWER_EGYPT"
+					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
 			create_building={
 				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:EGY"
-						levels=2
+						levels=3
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_wooden_buildings" }
-			}
-			create_building={
-				building="building_paper_mill"
-				add_ownership={
-					country={
-						country="c:EGY"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled"  }
-			}
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:EGY"
-						levels=3
-						region="STATE_LOWER_EGYPT"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms"  }
 			}
 			create_building={
 				building="building_arms_industry"
@@ -73,29 +55,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_muskets" "pm_automation_disabled"  }
-			}
-			create_building={
-				building="building_shipyard"
-				add_ownership={
-					country={
-						country="c:EGY"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_basic_shipbuilding"  }
-			}
-			create_building={
-				building="building_military_shipyard"
-				add_ownership={
-					country={
-						country="c:EGY"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_military_shipbuilding_wooden"  }
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
 			}
 			create_building={
 				building="building_wheat_farm"
@@ -108,7 +68,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -121,7 +81,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_opium_plantation"
@@ -134,7 +94,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_opium_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_opium_plantation" "pm_road_carts" }
 			}
 			create_building={
 				building="building_sugar_plantation"
@@ -142,12 +102,12 @@
 					building={
 						type="building_manor_house"
 						country="c:EGY"
-						levels=1
+						levels=4
 						region="STATE_LOWER_EGYPT"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_sugar_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "pm_road_carts" "slave_exploitation_sugar" }
 			}
 			create_building={
 				building="building_tobacco_plantation"
@@ -160,7 +120,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" "default_labour_tobacco" "molds" }
 			}
 			create_building={
 				building="building_cotton_plantation"
@@ -173,7 +133,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_cotton_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_cotton_plantation" "pm_road_carts" "slave_exploitation_cotton" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -181,15 +141,142 @@
 					building={
 						type="building_fishing_wharf"
 						country="c:EGY"
-						levels=3
+						levels=2
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=2
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=2
 						region="STATE_LOWER_EGYPT"
 					}
 				}
 				reserves=1
-				activate_production_methods={  "pm_unrefrigerated" "pm_fishing_trawlers" }
+				activate_production_methods={ "pm_unrefrigerated" "pm_fishing_trawlers" }
 			}
 			create_building={
 				building="building_port"
+				add_ownership={
+					building={
+						type="building_port"
+						country="c:EGY"
+						levels=3
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=6
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_shipyard"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=2
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_food_industry"
+						country="c:EGY"
+						levels=3
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=4
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_manual_dough_processing" "pm_disabled_canning" "pm_disabled_distillery" "pm_sweeteners" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					country={
+						country="c:BEJ"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_paper_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_textile_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_university"
 				add_ownership={
 					country={
 						country="c:EGY"
@@ -197,15 +284,83 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_basic_port" }
-			}
-			create_building={
-				building="building_giza_necropolis"
-				level=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
 	}
 	s:STATE_UPPER_EGYPT={
+		region_state:BEJ={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_fishing_trawlers" }
+			}
+			create_building={
+				building="building_dye_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_dye_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
+				building="building_sugar_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "pm_road_carts" "worker_exploitation_sugar" }
+			}
+			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:BEJ"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_road_carts" }
+			}
+		}
 		region_state:EGY={
 			create_building={
 				building="building_wheat_farm"
@@ -218,7 +373,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools" }
 			}
 			create_building={
 				building="building_fishing_wharf"
@@ -231,7 +386,106 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_simple_ranch" "pm_standard_fences" "pm_butchering_tools" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_textile_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_UPPER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=2
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:EGY"
+						levels=1
+						region="STATE_UPPER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_art_academy"
+						country="c:EGY"
+						levels=1
+						region="STATE_UPPER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_furniture_manufactory"
+						country="c:EGY"
+						levels=1
+						region="STATE_UPPER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_no_luxuries" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
 	}
@@ -257,7 +511,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_wooden_buildings" }
+				activate_production_methods={ "pm_iron_frame_buildings" }
 			}
 			create_building={
 				building="building_wheat_farm"
@@ -270,7 +524,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_citrus_orchards" }
 			}
 			create_building={
 				building="building_cotton_plantation"
@@ -283,7 +537,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_cotton_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_cotton_plantation" "slave_exploitation_cotton" "pm_road_carts" }
 			}
 			create_building={
 				building="building_sugar_plantation"
@@ -291,12 +545,12 @@
 					building={
 						type="building_manor_house"
 						country="c:EGY"
-						levels=1
+						levels=3
 						region="STATE_MIDDLE_EGYPT"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_sugar_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "slave_exploitation_sugar" "pm_road_carts" }
 			}
 			create_building={
 				building="building_tobacco_plantation"
@@ -309,24 +563,116 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_tobacco_plantation" "hand_rolled" "pm_road_carts" "lectors_tobacco" }
 			}
-		}
-	}
-	s:STATE_EGYPTIAN_DESERT={
-		region_state:EGY={
-		}
-	}
-	s:STATE_MATRUH={
-		region_state:EGY={
-		}
-	}
-	s:STATE_SINAI={
-		region_state:EGY={
-		}
-	}
-	s:STATE_ERITREA={
-		region_state:EGY={
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_paper_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=3
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_shipyard"
+						country="c:EGY"
+						levels=2
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_furniture_manufactory"
+						country="c:EGY"
+						levels=2
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=3
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_no_luxuries" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_textile_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_port"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=2
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
 			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
@@ -334,14 +680,56 @@
 						type="building_fishing_wharf"
 						country="c:EGY"
 						levels=1
-						region="STATE_ERITREA"
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
 			}
 			create_building={
-				building="building_port"
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_art_academy"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=5
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_naval_base"
 				add_ownership={
 					country={
 						country="c:EGY"
@@ -349,9 +737,151 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_anchorage" }
+				activate_production_methods={ "pm_no_naval_theory" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=4
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
+		region_state:BEJ={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_banana_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_banana_plantation" "pm_road_carts" "worker_exploitation_banana" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:BEJ"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_tobacco_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" "default_labour_tobacco" "molds" }
+			}
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_road_carts" }
+			}
+		}
+	}
+	s:STATE_EGYPTIAN_DESERT={
+		region_state:CYR={
+		}
+		region_state:TBI={
+		}
+		region_state:BEJ={
+		}
+		region_state:EGY={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+		}
+	}
+	s:STATE_MATRUH={
+		region_state:CYR={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:CYR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+		}
+	}
+	s:STATE_SINAI={
+		region_state:JER={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:JER"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
+			}
+		}
+	}
+	s:STATE_ERITREA={
 		region_state:AWS={
 			create_building={
 				building="building_fishing_wharf"
@@ -364,7 +894,44 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					country={
+						country="c:AWS"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_anchorage" }
+			}
+		}
+		region_state:BEJ={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_fishing_wharf"
+						country="c:BEJ"
+						levels=1
+						region="STATE_ERITREA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_sugar_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "default_labour" "pm_road_carts" }
 			}
 		}
 	}
@@ -376,12 +943,12 @@
 					building={
 						type="building_manor_house"
 						country="c:EGY"
-						levels=2
+						levels=3
 						region="STATE_DONGOLA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_fig_orchards" }
+				activate_production_methods={ "pm_simple_farming" "pm_fig_orchards" "pm_tools" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -394,25 +961,197 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_art_academy"
+						country="c:EGY"
+						levels=1
+						region="STATE_DONGOLA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:EGY"
+						levels=1
+						region="STATE_DONGOLA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_tooling_workshop"
+						country="c:EGY"
+						levels=1
+						region="STATE_DONGOLA"
+					}
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_furniture_manufactory"
+						country="c:EGY"
+						levels=1
+						region="STATE_DONGOLA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_no_luxuries" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_textile_mill"
+						country="c:EGY"
+						levels=1
+						region="STATE_DONGOLA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_traditional_looms" "pm_craftsman_sewing" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+		}
+		region_state:BEJ={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_MIDDLE_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					country={
+						country="c:EGY"
+						levels=1
+					}
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
+				building="building_millet_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:EGY"
+						levels=1
+						region="STATE_LOWER_EGYPT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_fig_orchards" }
+			}
+			create_building={
+				building="building_sugar_plantation"
+				add_ownership={
+				}
+				reserves=1
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "worker_exploitation_sugar" "pm_road_carts" }
+			}
+		}
+		region_state:TBI={
+		}
+		region_state:SUD={
 		}
 	}
 	s:STATE_KORDOFAN={
-		region_state:EGY={
+		region_state:SUD={
 			create_building={
-				building="building_livestock_ranch"
+				building="building_logging_camp"
 				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:EGY"
+					country={
+						country="c:SUD"
 						levels=1
-						region="STATE_KORDOFAN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
+		}
+		region_state:TBI={
 		}
 	}
 	s:STATE_DARFUR={
@@ -426,744 +1165,1604 @@
 						levels=1
 						region="STATE_DARFUR"
 					}
+					country={
+						country="c:DFR"
+						levels=1
+					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
-				building="building_barrack"
+				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:DFR"
-						levels=5
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
+		}
+		region_state:TBI={
 		}
 	}
 	s:STATE_BLUE_NILE={
-		region_state:EGY={
+		region_state:SUD={
 			create_building={
-				building="building_millet_farm"
+				building="building_logging_camp"
 				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:EGY"
+						type="building_logging_camp"
+						country="c:SUD"
+						levels=4
+						region="STATE_BLUE_NILE"
+					}
+					country={
+						country="c:SUD"
 						levels=2
-						region="STATE_BLUE_NILE"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_fig_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_road_carts" "pm_no_equipment" "pm_no_hardwood" }
 			}
+		}
+		region_state:BEJ={
 			create_building={
-				building="building_sugar_plantation"
+				building="building_logging_camp"
 				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:EGY"
-						levels=1
-						region="STATE_BLUE_NILE"
+					country={
+						country="c:BEJ"
+						levels=2
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_sugar_plantation" "pm_road_carts"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 			create_building={
 				building="building_coffee_plantation"
 				add_ownership={
-					building={
-						type="building_manor_house"
+					country={
 						country="c:EGY"
-						levels=2
-						region="STATE_BLUE_NILE"
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "coffee_plantation_dry_process" "pm_road_carts"  }
+				activate_production_methods={ "coffee_plantation_dry_process" "coffee_plantation_patio_drying" "default_labour" "pm_road_carts" }
 			}
 			create_building={
-				building="building_logging_camp"
+				building="building_tobacco_plantation"
 				add_ownership={
-					building={
-						type="building_logging_camp"
+					country={
 						country="c:EGY"
-						levels=4
-						region="STATE_BLUE_NILE"
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_forestry"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:EGY"
-						levels=2
-						region="STATE_BLUE_NILE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" "default_labour_tobacco" "molds" }
 			}
 		}
 	}
 	s:STATE_MARRAKECH={
-		region_state:MOR={
+		region_state:ANL={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:MOR"
-						levels=1
+						country="c:ANL"
+						levels=3
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
+				activate_production_methods={ "pm_vertical_filing_cabinets" "pm_professional_bureaucrats" "pm_secular_bureaucrats" }
 			}
 			create_building={
 				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
-				add_ownership={
-					country={
-						country="c:MOR"
-						levels=1
-					}
-				}
-				reserves=1
-			}
-			create_building={
-				building="building_glassworks"
 				add_ownership={
 					building={
-						type="building_glassworks"
-						country="c:MOR"
-						levels=1
+						type="building_financial_district"
+						country="c:ANL"
+						levels=11
 						region="STATE_MARRAKECH"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_forest_glass" "pm_disabled_ceramics" "pm_manual_glassblowing"  }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
 					building={
-						type="building_fishing_wharf"
-						country="c:MOR"
-						levels=2
-						region="STATE_MARRAKECH"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MOR"
-						levels=1
-						region="STATE_MARRAKECH"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:MOR"
-						levels=10
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
-			}
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:MOR"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_basic_port" }
-			}
-		}
-	}
-	s:STATE_FEZ={
-		region_state:MOR={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:MOR"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:MOR"
-						levels=1
 						region="STATE_FEZ"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms"  }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
 					building={
-						type="building_fishing_wharf"
-						country="c:MOR"
-						levels=1
-						region="STATE_FEZ"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MOR"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=2
-						region="STATE_FEZ"
+						region="STATE_LOWER_ANDALUSIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:MOR"
-						levels=10
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
 			create_building={
 				building="building_port"
 				add_ownership={
-					country={
-						country="c:MOR"
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
+						region="STATE_MARRAKECH"
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_basic_port" }
 			}
 			create_building={
-				building="building_tooling_workshop"
+				building="building_cotton_plantation"
 				add_ownership={
 					building={
-						type="building_tooling_workshop"
-						country="c:MOR"
+						type="building_manor_house"
+						country="c:ANL"
+						levels=3
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
 						region="STATE_FEZ"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled"  }
+				activate_production_methods={ "default_building_cotton_plantation" "pm_road_carts" "slave_exploitation_cotton" }
 			}
-		}
-	}
-	s:STATE_AL_RIF={
-		region_state:MOR={
 			create_building={
-				building="building_livestock_ranch"
+				building="building_sulfur_mine"
 				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:MOR"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
-						region="STATE_AL_RIF"
+						region="STATE_UPPER_ANDALUSIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_picks_and_shovels_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
 			}
 			create_building={
-				building="building_logging_camp"
+				building="building_furniture_manufactory"
 				add_ownership={
 					building={
-						type="building_logging_camp"
-						country="c:MOR"
-						levels=1
-						region="STATE_AL_RIF"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:MOR"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=3
+						region="STATE_MARRAKECH"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
-			}
-		}
-		region_state:SPA={
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:SPA"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
-						region="STATE_NEW_CASTILE"
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_citrus_orchards" }
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_no_luxuries" "pm_automation_disabled" }
 			}
 			create_building={
-				building="building_port"
+				building="building_construction_sector"
 				add_ownership={
 					country={
-						country="c:SPA"
+						country="c:ANL"
 						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_anchorage" }
-			}
-		}
-	}
-	s:STATE_INNER_MOROCCO={
-		region_state:MOR={
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MOR"
-						levels=2
-						region="STATE_INNER_MOROCCO"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_iron_frame_buildings" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
-						type="building_iron_mine"
-						country="c:MOR"
-						levels=2
-						region="STATE_INNER_MOROCCO"
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_iron_mine" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_pig_iron" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=4
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_banana_plantation"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=8
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=7
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=4
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=3
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=3
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_banana_plantation" "pm_road_carts" "slave_exploitation_banana" }
+			}
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_EXTREMADURA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_freedom_of_movement_no_effect" "pm_secular_academia" "pm_philosophy_department" }
+			}
+		}
+	}
+	s:STATE_FEZ={
+		region_state:ANL={
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=7
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_vertical_filing_cabinets" "pm_professional_bureaucrats" "pm_secular_bureaucrats" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=4
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_banana_plantation"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=7
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=3
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=36
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_EXTREMADURA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_banana_plantation" "pm_road_carts" "slave_exploitation_banana" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_traditional_looms" "pm_craftsman_sewing" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_disabled_distillery" "pm_manual_dough_processing" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_steel" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_sugar_plantation"
+				add_ownership={
+					building={
+						type="building_company_basic_colonial_plantations_2"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "pm_road_carts" "slave_exploitation_sugar" }
+			}
+			create_building={
+				building="building_trade_center"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=15
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_rail_transport_building_logging_camp" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_no_luxuries" "pm_lathe" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools" }
+			}
+			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "pm_road_carts" "slave_exploitation_cotton" }
 			}
 			create_building={
 				building="building_barrack"
 				add_ownership={
 					country={
-						country="c:MOR"
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_forest_glass" "pm_disabled_ceramics" "pm_manual_glassblowing" }
+			}
+		}
+	}
+	s:STATE_AL_RIF={
+		region_state:ANL={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_AL_RIF"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_simple_ranch" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=3
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=3
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_sugar_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_sugar_plantation" "ox_driven_rollers_sugar" "default_labour" "pm_steam_rail_transport" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_manual_dough_processing" "pm_disabled_canning" "pm_disabled_distillery" "pm_sweeteners" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_sulfite_pulping" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
+			}
+			create_building={
+				building="building_banana_plantation"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=4
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=8
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=4
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_banana_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_forest_glass" "pm_disabled_ceramics" "pm_manual_glassblowing" }
+			}
+			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_AL_RIF"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+		}
+	}
+	s:STATE_INNER_MOROCCO={
+		region_state:ANL={
+			create_building={
+				building="building_gold_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_gold_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_disabled_distillery" "pm_manual_dough_processing" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_iron_mine" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=4
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_naval_base"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_naval_theory" }
+			}
+			create_building={
+				building="building_munition_plant"
+				add_ownership={
+				}
+				reserves=1
+				activate_production_methods={ "pm_percussion_caps" "pm_automation_disabled" }
+			}
+		}
+		region_state:TEK={
+		}
+	}
+	s:STATE_ALGIERS={
+		region_state:ALD={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:ALD"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:ALD"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+		}
+	}
+	s:STATE_CONSTANTINE={
+		region_state:ALD={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:ALD"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:ALD"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+		}
+	}
+	s:STATE_ORAN={
+		region_state:ALD={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+					country={
+						country="c:ALD"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_forest_glass" "pm_disabled_ceramics" "pm_manual_glassblowing" }
+			}
+		}
+		region_state:ANL={
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_MARRAKECH"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_fishing_wharf"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_fishing_trawlers" }
+			}
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_UPPER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:ANL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=2
+						region="STATE_MARRAKECH"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_LOWER_ANDALUSIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:ANL"
+						levels=1
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=1
+						region="STATE_FEZ"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_shipbuilding" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_UPPER_ANDALUSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:ANL"
+						levels=2
+						region="STATE_ORAN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:ANL"
 						levels=4
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_no_organization" }
 			}
-		}
-	}
-	s:STATE_ALGIERS={
-		region_state:MAS={
 			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:MAS"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_religious_bureaucrats" "pm_professional_bureaucrats" }
-			}
-			create_building={
-				building="building_fishing_wharf"
+				building="building_furniture_manufactory"
 				add_ownership={
 					building={
-						type="building_fishing_wharf"
-						country="c:MAS"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
-						region="STATE_ALGIERS"
+						region="STATE_UPPER_ANDALUSIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={  "pm_unrefrigerated" "pm_fishing_trawlers" }
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_no_luxuries" "pm_automation_disabled" }
 			}
 			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_limited" }
-				add_ownership={
-					country={
-						country="c:MAS"
-						levels=1
-					}
-				}
-				reserves=1
-			}
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:MAS"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_basic_port" }
-			}
-			create_building={
-				building="building_wheat_farm"
+				building="building_paper_mill"
 				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:MAS"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=2
-						region="STATE_ALGIERS"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MAS"
-						levels=1
-						region="STATE_ALGIERS"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:MAS"
-						levels=1
-						region="STATE_ALGIERS"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
-		region_state:FRA={
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:FRA"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_basic_port" }
-			}
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:FRA"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_religious_bureaucrats" "pm_professional_bureaucrats" "pm_simple_organization" }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:FRA"
-						levels=1
-						region="STATE_ILE_DE_FRANCE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:FRA"
-						levels=1
-						region="STATE_ILE_DE_FRANCE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_ranch"  "pm_standard_fences" "pm_unrefrigerated" "pm_open_air_stockyards" }
-			}
-		}
-	}
-	s:STATE_CONSTANTINE={
-		region_state:CON={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:CON"
-						levels=2
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_limited" }
-				add_ownership={
-					country={
-						country="c:CON"
-						levels=1
-					}
-				}
-				reserves=1
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:CON"
-						levels=2
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:CON"
-						levels=1
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:CON"
-						levels=6
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
-			}
-		}
-		region_state:FRA={
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:FRA"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_anchorage" }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:FRA"
-						levels=1
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-		}
-		region_state:AIT={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:AIT"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:AIT"
-						levels=1
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:AIT"
-						levels=2
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:AIT"
-						levels=2
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:AIT"
-						levels=1
-						region="STATE_CONSTANTINE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
-	}
-	s:STATE_ORAN={
-		region_state:MAS={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:MAS"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_organization" "pm_religious_bureaucrats" "pm_professional_bureaucrats" }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MAS"
-						levels=3
 						region="STATE_ORAN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_tooling_workshop"
 				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:MAS"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
 						region="STATE_ORAN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-		}
-		region_state:FRA={
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:FRA"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_anchorage" }
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
 			}
 			create_building={
-				building="building_fishing_wharf"
+				building="building_arms_industry"
 				add_ownership={
 					building={
-						type="building_fishing_wharf"
-						country="c:FRA"
+						type="building_financial_district"
+						country="c:ANL"
 						levels=1
 						region="STATE_ORAN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:FRA"
-						levels=1
-						region="STATE_ORAN"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
 			}
 		}
 	}
@@ -1171,7 +2770,6 @@
 		region_state:TUN={
 			create_building={
 				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_limited" }
 				add_ownership={
 					country={
 						country="c:TUN"
@@ -1179,19 +2777,7 @@
 					}
 				}
 				reserves=1
-			}
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:TUN"
-						levels=1
-						region="STATE_TUNISIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms"  }
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_limited" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -1210,7 +2796,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 			create_building={
 				building="building_wheat_farm"
@@ -1221,9 +2807,13 @@
 						levels=2
 						region="STATE_TUNISIA"
 					}
+					country={
+						country="c:TUN"
+						levels=1
+					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_citrus_orchards" }
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_citrus_orchards" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -1236,18 +2826,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:TUN"
-						levels=13
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_port"
@@ -1260,122 +2839,226 @@
 				reserves=1
 				activate_production_methods={ "pm_basic_port" }
 			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					country={
+						country="c:TUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:TUN"
+						levels=4
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
 		}
 	}
 	s:STATE_TRIPOLI={
-		region_state:TRI={
+		region_state:TUN={
 			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
 					building={
 						type="building_fishing_wharf"
-						country="c:TRI"
+						country="c:TUN"
 						levels=1
 						region="STATE_TRIPOLI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:TRI"
+						country="c:TUN"
 						levels=1
 						region="STATE_TRIPOLI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:TRI"
-						levels=9
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:TRI"
+						country="c:TUN"
 						levels=1
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_anchorage" }
 			}
-		}
-		region_state:FZN={
 			create_building={
-				building="building_wheat_farm"
+				building="building_construction_sector"
 				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:FZN"
+					country={
+						country="c:TUN"
 						levels=1
-						region="STATE_TRIPOLI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_citrus_orchards" }
-			}
-		}
-	}
-	s:STATE_LIBYA={
-		region_state:TRI={
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					building={
-						type="building_fishing_wharf"
-						country="c:TRI"
-						levels=1
-						region="STATE_LIBYA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:TRI"
-						levels=2
-						region="STATE_LIBYA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_citrus_orchards" }
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
 			create_building={
 				building="building_barrack"
 				add_ownership={
 					country={
-						country="c:TRI"
-						levels=6
+						country="c:TUN"
+						levels=4
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_no_organization" }
 			}
+			create_building={
+				building="building_naval_base"
+				add_ownership={
+					country={
+						country="c:TUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_naval_theory" }
+			}
+		}
+		region_state:FZN={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+		}
+		region_state:TBI={
+		}
+	}
+	s:STATE_LIBYA={
+		region_state:CYR={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_fishing_wharf"
+						country="c:CYR"
+						levels=1
+						region="STATE_LIBYA"
+					}
+					country={
+						country="c:CYR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:CYR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+		}
+		region_state:TBI={
 		}
 	}
 	s:STATE_LIBYAN_DESERT={
 		region_state:FZN={
+			create_building={
+				building="building_artillery_foundry"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_cannons" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					country={
+						country="c:FZN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+		}
+		region_state:AJJ={
+		}
+		region_state:TBI={
 		}
 	}
 	s:STATE_SAHARA={
+		region_state:MZB={
+		}
 		region_state:TUA={
+		}
+		region_state:RGB={
+		}
+		region_state:TEK={
+		}
+		region_state:CMB={
 		}
 	}
 	s:STATE_EAST_SAHARA={
@@ -1383,7 +3066,7 @@
 		}
 		region_state:TUG={
 			create_building={
-				building="building_barrack"
+				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:TUG"
@@ -1391,8 +3074,33 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					country={
+						country="c:TUG"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+		}
+		region_state:AJJ={
+		}
+		region_state:CMB={
+		}
+		region_state:ADG={
+		}
+	}
+	s:STATE_WEST_SAHARA={
+		region_state:DLM={
+		}
+		region_state:TEK={
+		}
+		region_state:RGB={
 		}
 	}
 	s:STATE_MAURITANIA={
@@ -1402,24 +3110,41 @@
 		}
 		region_state:FTR={
 			create_building={
-				building="building_barrack"
+				building="building_livestock_ranch"
 				add_ownership={
 					country={
 						country="c:FTR"
-						levels=5
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
-				building= "building_eye_of_sahara"
-				level = 1
+				building="building_iron_mine"
+				add_ownership={
+					country={
+						country="c:FTR"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
 			}
+		}
+		region_state:DLM={
+		}
+		region_state:ADR={
+		}
+		region_state:BRK={
 		}
 	}
 	s:STATE_INNER_MAURITANIA={
 		region_state:OUA={
+		}
+		region_state:RGB={
+		}
+		region_state:ADR={
 		}
 	}
 	s:STATE_EASTERN_MALI={
@@ -1430,12 +3155,12 @@
 					building={
 						type="building_manor_house"
 						country="c:MSN"
-						levels=2
+						levels=1
 						region="STATE_EASTERN_MALI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -1448,14 +3173,36 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:MSN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					country={
+						country="c:MSN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_road_carts" }
 			}
 			create_building={
 				building="building_barrack"
 				add_ownership={
 					country={
 						country="c:MSN"
-						levels=20
+						levels=4
 					}
 				}
 				reserves=1
@@ -1466,28 +3213,39 @@
 	s:STATE_WESTERN_MALI={
 		region_state:SGU={
 			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					country={
+						country="c:SGU"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "default_labour" "pm_road_carts" }
+			}
+			create_building={
 				building="building_millet_farm"
 				add_ownership={
 					building={
-						type="building_manor_house"
+						type="building_millet_farm"
 						country="c:SGU"
 						levels=1
 						region="STATE_WESTERN_MALI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_fig_orchards" }
 			}
 			create_building={
-				building="building_barrack"
+				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:SGU"
-						levels=10
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
 		}
 		region_state:KRT={
@@ -1502,18 +3260,29 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
-				building="building_barrack"
+				building="building_construction_sector"
 				add_ownership={
 					country={
 						country="c:KRT"
-						levels=10
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_cotton_plantation"
+				add_ownership={
+					country={
+						country="c:KRT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_cotton_plantation" "default_labour" "pm_road_carts" }
 			}
 		}
 	}
@@ -1521,10 +3290,35 @@
 		region_state:ADG={
 		}
 		region_state:MSN={
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:MSN"
+						levels=7
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+		}
+		region_state:RGB={
+		}
+		region_state:ADR={
+		}
+		region_state:ATR={
+		}
+		region_state:OUA={
 		}
 	}
 	s:STATE_NIGER={
 		region_state:AIR={
+		}
+		region_state:TBI={
+		}
+		region_state:DIN={
+		}
+		region_state:AJJ={
 		}
 	}
 	s:STATE_CHAD={
@@ -1540,18 +3334,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_barrack"
-				add_ownership={
-					country={
-						country="c:WAD"
-						levels=5
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_no_organization" }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 		region_state:TBI={
@@ -1568,7 +3351,18 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:BOR"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
 			}
 		}
 	}

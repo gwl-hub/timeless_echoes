@@ -1,0 +1,628 @@
+je_ger_1 = {
+
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    #is_shown_in_lobby = {
+    #    c:POR ?= THIS
+    #}
+    is_shown_when_inactive = {
+        country_is_in_europe = yes
+        OR = {
+            country_has_primary_culture = cu:north_german
+            country_has_primary_culture = cu:south_german
+            country_has_primary_culture = cu:rhine
+            country_has_primary_culture = cu:czech
+        }
+        country_rank >= rank_value:major_power
+    }
+
+    possible = {
+        can_form_nation = GER
+        has_technology_researched = nationalism
+    }
+
+    modifiers_while_active = {
+        modifier_divided_germany
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = yes
+    weight = 10000
+
+    immediate = {
+        cu:north_german = {
+            add_tradition_trait = tradition_holy_roma
+        }
+        cu:south_german = {
+            add_tradition_trait = tradition_holy_roma
+        }
+        cu:rhine = {
+            add_tradition_trait = tradition_holy_roma
+        }
+        cu:czech = {
+            add_tradition_trait = tradition_holy_roma
+        }
+        cu:north_german = { save_scope_as = cu_north_german_scope }
+        cu:south_german = { save_scope_as = cu_south_german_scope }
+        cu:rhine = { save_scope_as = cu_rhine_scope }
+        cu:czech = { save_scope_as = cu_czech_scope }
+    }
+    on_monthly_pulse = {
+
+    }
+
+    complete = {
+        custom_tooltip = {
+            OR = {
+                c:GER ?= this
+                was_formed_from = GER
+            }
+            text = je_german_unification_complete_trigger_desc
+        }
+    }
+
+    on_complete = {
+        trigger_event = { id = german_unification.4 popup = yes }
+    }
+
+    event_outcome_completed_desc = {
+        #first_valid = {
+            #triggered_desc = {
+               # desc =
+            #}
+        #}
+    }
+
+    fail = { }
+
+    on_fail = { }
+
+    invalid = {
+        custom_tooltip = {
+            OR = {
+                c:GER ?= this
+                was_formed_from = GER
+            }
+            text = je_german_unification_complete_trigger_desc
+        }
+    }
+
+    on_invalid = {
+    }
+}
+
+je_ger_2 = {
+
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_when_inactive = {
+        country_is_in_europe = yes
+        OR = {
+            country_has_primary_culture = cu:north_german
+            country_has_primary_culture = cu:rhine
+            country_has_primary_culture = cu:south_german
+        }
+        trigger_if = {
+            limit = { country_has_primary_culture = cu:north_german }
+            NOT = { exists = c:NGF }
+        }
+        trigger_if = {
+            limit = { country_has_primary_culture = cu:south_german }
+            NOT = { exists = c:SGF }
+        }
+    }
+
+    possible = {
+        country_rank >= rank_value:major_power
+        has_technology_researched = nationalism
+    }
+
+    modifiers_while_active = {
+
+    }
+
+    scripted_button = merge_the_confederation_button
+    scripted_button = form_the_confederation_button
+    scripted_button = merge_rhine_confederation_button
+    scripted_button = merge_the_confederation2_button
+    scripted_button = form_the_confederation2_button
+
+    should_be_pinned_by_default = yes
+    transferable = yes
+    weight = 90000
+
+    immediate = {
+
+    }
+    on_monthly_pulse = {
+        effect = {
+            if = {
+                limit = {
+                    any_country = {
+                        OR = {
+                            country_has_primary_culture = cu:north_german
+                            country_has_primary_culture = cu:south_german
+                            country_has_primary_culture = cu:rhine
+                            country_has_primary_culture = cu:czech
+                        }
+                        NOT = { has_technology_researched = nationalism }
+                    }
+                }
+                random_country = {
+                    limit = {
+                        OR = {
+                            country_has_primary_culture = cu:north_german
+                            country_has_primary_culture = cu:south_german
+                            country_has_primary_culture = cu:rhine
+                        }
+                        NOT = { has_technology_researched = nationalism }
+                    }
+                    add_technology_progress = { progress = 5000 technology = nationalism }
+                }
+            }
+            if = {
+                limit = {
+                    country_has_primary_culture = cu:north_german
+                }
+                every_subject_or_below = {
+                    limit = { is_player = no }
+                    every_scope_state = {
+                        limit = { state_region = { is_homeland = cu:north_german } }
+                        set_state_owner = root
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    country_has_primary_culture = cu:south_german
+                }
+                every_subject_or_below = {
+                    limit = { is_player = no }
+                    every_scope_state = {
+                        limit = { state_region = { is_homeland = cu:south_german } }
+                        set_state_owner = root
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    country_has_primary_culture = cu:rhine
+                    is_ai = yes
+                }
+                every_country = {
+                    limit = {
+                        NOR = {
+                            country_has_primary_culture = cu:north_german
+                            country_has_primary_culture = cu:south_german
+                            country_has_primary_culture = cu:czech
+                        }
+                    }
+                    every_scope_state = {
+                        limit = {
+                            OR = {
+                                state_region = s:STATE_HESSE
+                                state_region = s:STATE_FLANDERS
+                                state_region = s:STATE_WALLONIA
+                                state_region = s:STATE_GELRE
+                                state_region = s:STATE_ALSACE_LORRAINE
+                                state_region = s:STATE_LORRAINE
+                                state_region = s:STATE_RHINELAND
+                                state_region = s:STATE_NORTH_RHINE
+                                state_region = s:STATE_FRIESLAND
+                                state_region = s:STATE_WESTPHALIA
+                                state_region = s:STATE_RUHR
+                            }
+                        }
+                        set_state_owner = root
+                    }
+                }
+                if = {
+                    limit = { exists = c:AGV }
+                    every_state = {
+                        limit = {
+                            state_region = { is_homeland = cu:french }
+                            owner = {
+                                country_has_primary_culture = cu:rhine
+                            }
+                        }
+                        set_state_owner = c:AGV
+                    }
+                }
+            }
+        }
+    }
+
+    complete = {
+        trigger_if = {
+            limit = { country_has_primary_culture = cu:north_german }
+            OR = {
+                c:NGF ?= this
+                c:GER ?= this
+            }
+        }
+        trigger_if = {
+            limit = { country_has_primary_culture = cu:south_german }
+            OR = {
+                c:SGF ?= this
+                c:GER ?= this
+            }
+        }
+        trigger_if = {
+            limit = {
+                OR = {
+                    country_has_primary_culture = cu:rhine
+                    country_has_primary_culture = cu:czech
+                }
+            }
+            has_technology_researched = pan-nationalism
+        }
+    }
+
+    on_complete = {
+        if = {
+            limit = {
+                country_has_primary_culture = cu:north_german
+            }
+            ruler = { add_modifier = modifier_confederate_coruler }
+            every_state = {
+                limit = {
+                    is_homeland = cu:north_german
+                    is_homeland = cu:south_german
+                    is_homeland = cu:rhine
+                    NOT = {
+                        owner = root
+                    }
+                }
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                country_has_primary_culture = cu:south_german
+            }
+            ruler = { add_modifier = modifier_german_guardian }
+            every_state = {
+                limit = {
+                    is_homeland = cu:north_german
+                    is_homeland = cu:south_german
+                    is_homeland = cu:rhine
+                    NOT = {
+                        owner = root
+                    }
+                }
+                add_claim = root
+            }
+        }
+    }
+
+    event_outcome_completed_desc = {
+        #first_valid = {
+        #triggered_desc = {
+        # desc =
+        #}
+        #}
+    }
+
+    fail = {
+        trigger_if = {
+            limit = {
+                country_has_primary_culture = cu:north_german
+            }
+            OR = {
+                AND = {
+                    exists = c:NGF
+                    NOT = { c:NGF ?= this }
+                }
+                AND = {
+                    exists = c:GER
+                    NOT = { c:GER ?= this }
+                }
+                country_rank < rank_value:major_power
+            }
+        }
+        trigger_if = {
+            limit = {
+                country_has_primary_culture = cu:south_german
+            }
+            OR = {
+                AND = {
+                    exists = c:SGF
+                    NOT = { c:SGF ?= this }
+                }
+                AND = {
+                    exists = c:GER
+                    NOT = { c:GER ?= this }
+                }
+                country_rank < rank_value:major_power
+            }
+        }
+        trigger_if = {
+            limit = {
+                OR = {
+                    country_has_primary_culture = cu:rhine
+                    country_has_primary_culture = cu:czech
+                }
+            }
+            OR = {
+                AND = {
+                    exists = c:GER
+                    NOT = { c:GER ?= this }
+                }
+                country_rank < rank_value:major_power
+            }
+        }
+    }
+
+    on_fail = { }
+
+    invalid = {
+
+    }
+
+    on_invalid = {
+    }
+}
+
+je_ger_3 = {
+
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_when_inactive = {
+        OR = {
+            country_has_primary_culture = cu:north_german
+            country_has_primary_culture = cu:south_german
+            country_has_primary_culture = cu:rhine
+            country_has_primary_culture = cu:czech
+        }
+        is_subject = no
+        hidden_trigger = {
+            NOT = {
+                has_global_variable = journal_has_activate_var
+            }
+        }
+    }
+
+    possible = {
+        OR = {
+            OR = {
+                has_law = law_type:law_presidential_republic
+                has_law = law_type:law_parliamentary_republic
+            }
+            AND = {
+                any_country = {
+                    country_is_in_europe = yes
+                    OR = {
+                        socialist_revolution_ongoing = yes
+                        liberal_revolution_ongoing = yes
+                    }
+                }
+            }
+        }
+    }
+
+    modifiers_while_active = {
+        modifier_vox_populi
+    }
+
+    scripted_button = republican_voice_1_button
+    scripted_button = republican_voice_2_button
+    scripted_button = republican_voice_3_button
+    scripted_button = republican_voice_4_button
+
+    should_be_pinned_by_default = yes
+    transferable = yes
+    weight = 6500
+
+    immediate = {
+        random_scope_state = {
+            limit = {
+                state_region = {
+                    OR = {
+                        is_homeland = cu:north_german
+                        is_homeland = cu:south_german
+                        is_homeland = cu:rhine
+                        is_homeland = cu:czech
+                    }
+                }
+                is_incorporated = yes
+            }
+            save_scope_as = tiec_meeting_place_scope
+        }
+        set_global_variable = journal_has_activate_var
+    }
+    on_monthly_pulse = {
+
+    }
+
+    complete = {
+        weighted_calc_true_if = {
+            amount >= 5
+            3 = { pop_radical_fraction < 0.1 }
+            2 = {
+                any_interest_group = {
+                    law_stance = {
+                        law = law_type:law_presidential_republic
+                        value > neutral
+                    }
+                    ig_approval >0
+                }
+            }
+            2 = {
+                any_interest_group = {
+                    law_stance = {
+                        law = law_type:law_parliamentary_republic
+                        value > neutral
+                    }
+                    ig_approval >0
+                }
+            }
+            1 = {
+                ig:ig_intelligentsia = {
+                    ig_approval >0
+                }
+            }
+            1 = {
+                ig:ig_trade_unions = {
+                    ig_approval >0
+                }
+            }
+            3 = {
+                any_political_movement = {
+                    is_insurrectionary = no
+                    is_being_suppressed = yes
+                    OR = {
+                        is_political_movement_type = movement_liberal
+                        is_political_movement_type = movement_socialist
+                    }
+                    political_movement_support < 0.2
+                }
+            }
+        }
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = tiec_ger_events.1
+            popup = yes
+        }
+        set_global_variable = journal_has_complete_var
+        remove_global_variable = journal_has_activate_var
+    }
+
+    timeout = { 3601 }
+
+    on_timeout = {
+        trigger_event = {
+            id = tiec_ger_events.1
+            popup = yes
+        }
+    }
+
+    event_outcome_completed_desc = {
+        #first_valid = {
+        #triggered_desc = {
+        # desc =
+        #}
+        #}
+    }
+
+    fail = {
+        OR = {
+            any_country = {
+                OR = {
+                    country_has_primary_culture = cu:north_german
+                    country_has_primary_culture = cu:south_german
+                    country_has_primary_culture = cu:rhine
+                    country_has_primary_culture = cu:czech
+                }
+                country_rank >= rank_value:major_power
+                OR = {
+                    has_law = law_type:law_parliamentary_republic
+                    has_law = law_type:law_presidential_republic
+                }
+                count > 3
+            }
+        }
+        hidden_trigger = {
+            always = no
+        }
+    }
+
+    on_fail = {
+        trigger_event = {
+            id = tiec_ger_events.2
+            popup = yes
+        }
+        hidden_effect = {
+            every_country = {
+                limit = {
+                    OR = {
+                        country_has_primary_culture = cu:north_german
+                        country_has_primary_culture = cu:south_german
+                        country_has_primary_culture = cu:rhine
+                        country_has_primary_culture = cu:czech
+                    }
+                    country_is_in_europe = yes
+                    is_subject = no
+                }
+                trigger_event = {
+                    id = tiec_ger_events.3
+                    popup = yes
+                    days = 3
+                }
+            }
+        }
+    }
+
+    invalid = {
+        has_global_variable = journal_has_complete_var
+    }
+
+    on_invalid = {
+    }
+}
+
+je_ger_4 = {
+
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_when_inactive = {
+
+    }
+
+    possible = {
+
+    }
+
+    modifiers_while_active = {
+
+    }
+
+    scripted_button = republican_voice_1_button
+
+    should_be_pinned_by_default = yes
+    transferable = yes
+    weight = 6000
+
+    immediate = {
+
+    }
+    on_monthly_pulse = {
+
+    }
+
+    complete = {
+
+    }
+
+    on_complete = {
+
+    }
+
+    event_outcome_completed_desc = {
+        #first_valid = {
+        #triggered_desc = {
+        # desc =
+        #}
+        #}
+    }
+
+    fail = {
+
+    }
+
+    on_fail = {
+
+    }
+
+    invalid = {
+
+    }
+
+    on_invalid = {
+    }
+}

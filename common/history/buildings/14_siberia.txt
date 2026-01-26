@@ -1,101 +1,385 @@
 ﻿BUILDINGS={
 	s:STATE_URAL={
-		region_state:RUS={
+		region_state:URL={
 			create_building={
-				building="building_iron_mine"
+				building="building_logging_camp"
 				add_ownership={
 					building={
-						type="building_financial_district"
-						country="c:RUS"
-						levels=2
+						type="building_logging_camp"
+						country="c:URL"
+						levels=1
 						region="STATE_URAL"
+					}
+					country={
+						country="c:URL"
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_road_carts" "pm_no_equipment" "pm_hardwood" }
+			}
+		}
+		region_state:XIN={
+		}
+	}
+	s:STATE_TOMSK={
+		region_state:SIB={
+		}
+		region_state:XIN={
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_coal_mine"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOMSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
 			}
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
-						type="building_financial_district"
-						country="c:RUS"
-						levels=2
-						region="STATE_URAL"
+						type="building_logging_camp"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOMSK"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_iron_mine"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOMSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_tooling_workshop"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOMSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_rye_farm"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOMSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_potatoes" }
 			}
 		}
 	}
-	s:STATE_TOMSK={
-		region_state:RUS={
-		}
-	}
 	s:STATE_TUVA={
-		region_state:CHI={
+		region_state:MGL={
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:MGL"
+						levels=1
+						region="STATE_BURYATIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:MGL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
 		}
 	}
 	s:STATE_TOBOLSK={
-		region_state:RUS={
+		region_state:URL={
+		}
+		region_state:XIN={
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_coal_mine"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:XIN"
+						levels=1
+						region="STATE_SYRDARYA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_food_industry"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_disabled_distillery" "pm_manual_dough_processing" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_textile_mill"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_paper_mill"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_tooling_workshop"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_rye_farm"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_iron_mine"
+						country="c:XIN"
+						levels=1
+						region="STATE_TOBOLSK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
 		}
 	}
 	s:STATE_UPPER_YENISEYSK={
-		region_state:RUS={
+		region_state:SIB={
 		}
 	}
 	s:STATE_OB={
-		region_state:RUS={
+		region_state:KNT={
 		}
 	}
 	s:STATE_CHUKOTKA={
-		region_state:RUS={
+		region_state:FER={
 		}
 	}
 	s:STATE_KAMCHATKA={
-		region_state:RUS={
+		region_state:FER={
 		}
 	}
 	s:STATE_OKHOTSK={
-		region_state:RUS={
+		region_state:FER={
+		}
+		region_state:JIN={
 			create_building={
-				building="building_port"
+				building="building_logging_camp"
 				add_ownership={
-					company={
-						type = company_russian_american_company
-						country="c:RUS"
+					country={
+						country="c:JIN"
 						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_anchorage" }
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
 			}
 		}
 	}
 	s:STATE_YAKUTSK={
-		region_state:RUS={
+		region_state:SIB={
 		}
 	}
 	s:STATE_TRANS_BAIKAL={
-		region_state:RUS={
+		region_state:MGL={
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:RUS"
+						country="c:MGL"
 						levels=1
-						region="STATE_INGRIA"
+						region="STATE_TRANS_BAIKAL"
+					}
+					building={
+						type="building_financial_district"
+						country="c:MGL"
+						levels=1
+						region="STATE_JIBEI"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:MGL"
+						levels=1
+						region="STATE_NINGXIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:MGL"
+						levels=2
+						region="STATE_SHANDONG"
+					}
+					building={
+						type="building_financial_district"
+						country="c:MGL"
+						levels=1
+						region="STATE_HINGGAN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:MGL"
+						levels=1
+						region="STATE_SOUTHERN_ANHUI"
+					}
+					building={
+						type="building_manor_house"
+						country="c:MGL"
+						levels=1
+						region="STATE_JIANGSU"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_potatoes" }
+			}
+			create_building={
+				building="building_artillery_foundry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MGL"
+						levels=1
+						region="STATE_SHANDONG"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_cannons" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MGL"
+						levels=1
+						region="STATE_SOUTHERN_ANHUI"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
 			}
 		}
 	}
 	s:STATE_IRKUTSK={
-		region_state:RUS={
+		region_state:SIB={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					country={
+						country="c:SIB"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
 		}
 	}
 }

@@ -1,0 +1,22 @@
+﻿l_simp_chinese:
+ modifier_centralization_power: "集权化的努力"
+ modifier_control_everything: "权力之路"
+ modifier_great_ideals: "伟大理想的继承人"
+
+
+
+ je_centralization_of_power: "[ROOT.GetCountry.GetName]集权"
+ je_centralization_of_power_reason: "秩序已然崩溃，纷争即将来临。在此风云诡谲的大陆上，谁在操纵这一切，谁能成为执棋者？"
+ vassal_state_button: "整合领地"
+ vassal_state_button_desc: "尽管我们所掌控的德意志诸邦对我们的态度相对和善，但是为了德意志统一大势中夺得一席之地，还是得尽快将邦国统合起来"
+
+
+
+
+
+
+
+
+
+
+

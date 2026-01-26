@@ -1,0 +1,24 @@
+modifier_four_class_system = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    country_acceptance_culture_base_add = -20
+    country_acceptance_religion_base_add = -20
+    country_disallow_government_work_violent_hostility_bool = yes
+    country_disallow_government_work_open_prejudice_bool = yes
+    country_disallow_government_work_cultural_erasure_bool = yes
+    country_disallow_government_work_second_rate_citizen_bool = yes
+}
+
+modifier_celestial_empire = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    country_prestige_add = 500
+    country_authority_add = 500
+    country_infamy_generation_mult = -0.25
+    country_diplomatic_play_maneuvers_add = 100
+    state_building_barracks_max_level_add = 200
+}
+
+modifier_han_suppression = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    state_lower_strata_standard_of_living_add = -2
+    state_upper_strata_standard_of_living_add = 2
+}

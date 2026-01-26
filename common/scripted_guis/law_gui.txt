@@ -1,0 +1,55 @@
+gov_form_decentralisation_gui = {#虚权元首，政府首脑掌权
+    scope = country
+    is_shown = {
+    	NOT = { var:gov_head = ruler }
+		OR = {
+			has_law = law_type:law_monarchy
+			has_law = law_type:law_theocracy
+			has_law = law_type:law_theocratic_feudalism
+		}
+		OR = {
+			has_law = law_type:law_landed_voting
+			has_law = law_type:law_wealth_voting
+			has_law = law_type:law_census_voting
+			has_law = law_type:law_universal_suffrage
+		}
+	    has_variable = gov_head
+		exists = var:gov_head
+    }
+}
+
+gov_form_symbolic_gui = {#与政府首脑平分权力
+    scope = country
+    is_shown = {
+    	NOT = { var:gov_head = ruler }
+    	OR = {
+			has_law = law_type:law_presidential_republic
+			has_law = law_type:law_economic_republic
+			has_law = law_type:law_parliamentary_republic
+			has_law = law_type:law_council_republic
+			has_law = law_type:law_corporate_state
+			AND = {
+				OR = {
+					has_law = law_type:law_monarchy
+					has_law = law_type:law_theocracy
+					has_law = law_type:law_theocratic_feudalism
+				}
+				NOR = {
+					has_law = law_type:law_landed_voting
+					has_law = law_type:law_wealth_voting
+					has_law = law_type:law_census_voting
+					has_law = law_type:law_universal_suffrage
+				}
+			}
+		}
+        has_variable = gov_head
+        exists = var:gov_head
+    }
+}
+
+gov_form_monopoly_gui = {#元首兼任政府首脑
+    scope = country
+    is_shown = {
+		NOT = { exists = var:gov_head }
+    }
+}

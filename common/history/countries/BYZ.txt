@@ -1,0 +1,31 @@
+﻿COUNTRIES = {
+	c:BYZ ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = law_enforcement
+		add_technology_researched = currency_standards
+		
+		effect_starting_politics_conservative = yes
+
+		ig:ig_landowners = {
+			add_ruling_interest_group = yes
+		}
+		add_journal_entry = {
+			type = je_eternity_phoenix
+		}
+		add_journal_entry = {
+			type = je_former_glory
+		}
+		add_journal_entry = {
+			type = je_control_egypt
+		}
+
+		add_modifier = {
+			name = modifier_Decaying_Empire
+		}
+		add_modifier = {
+			name = modifier_Enlightenment
+		}
+		add_modifier = modifier_business_monopoly
+	}
+}

@@ -1,0 +1,70 @@
+﻿l_simp_chinese:
+ modifier_divided_germany: "分裂的德意志"
+ modifier_confederate_coruler: "易北邦联共主"
+ modifier_german_guardian: "南德意志保护者"
+ modifier_vox_populi: "德意志人民之声"
+ modifier_seal_up_political_activities: "查封政治活动"
+ modifier_military_suppression: "军队镇压动乱"
+ modifier_economic_concessions: "福利金"
+ modifier_sturdy_crown: "合法稳固的王冠"
+ modifier_never_compromise: "决不妥协"
+
+ je_ger_1: "统一德意志"
+ je_ger_1_reason: "自我们脱离法国统治独立后，德意志的土地再次四分五裂，各德意志公国和王国对统一的呼声越来越高，我们应该在统一的潮流中为自己争取一席之地\n$TOOLTIP_DELIMITER$\n当前文化热情：\n[SCOPE.sCulture('cu_north_german_scope').GetName][concept_culture]的[concept_fervor]（[SCOPE.sCulture('cu_north_german_scope').GetCurrentFervor|v2]）\n[SCOPE.sCulture('cu_south_german_scope').GetName][concept_culture]的[concept_fervor]（[SCOPE.sCulture('cu_south_german_scope').GetCurrentFervor|v2]）\n[SCOPE.sCulture('cu_rhine_scope').GetName][concept_culture]的[concept_fervor]（[SCOPE.sCulture('cu_rhine_scope').GetCurrentFervor|v2]）\n[SCOPE.sCulture('cu_czech_scope').GetName][concept_culture]的[concept_fervor]（[SCOPE.sCulture('cu_czech_scope').GetCurrentFervor|v2]）"
+
+ je_ger_2: "德意志邦联"
+ je_ger_2_reason: "作为德意志国家，我们必须在德意志成为最重要的政权之一，我们可以通过和平手段使周围是德意志小国合并到我们的领土中"
+ merge_the_confederation_button: "合并易北邦联成员国"
+ merge_the_confederation_button_desc: "通过外交手段，我们可以说服一些北德意志小国合并到我们的领土里"
+ form_the_confederation_button: "成立#v 易北#!邦联"
+ form_the_confederation_button_desc: "我们已经赢得了足够北德意志国家的支持，我们将更加紧密的联系在一起"
+ merge_rhine_confederation_button: "联合莱茵邦国"
+ merge_rhine_confederation_button_desc: "我们已经赢得了足够莱茵国家的支持，我们将更加紧密的联系在一起"
+ merge_the_confederation2_button: "合并南德意志邦联成员国"
+ merge_the_confederation2_button_desc: "通过外交手段，我们可以说服一些南德意志小国合并到我们的领土里"
+ form_the_confederation2_button: "成立#v 南德意志#!邦联"
+ form_the_confederation2_button_desc: "我们已经赢得了足够南德意志国家的支持，我们将更加紧密的联系在一起"
+
+ je_ger_3: "共和派的呼声"
+ je_ger_3_reason: "对后拿破仑时代的反动秩序和分裂的不满在德国彻底爆发，激进主义思想的滔天巨浪，席卷整个德国大地，德意志自由主义者高举统一大旗，高呼自由、民主、团结"
+ republican_voice_1_button: "颁布高压法令"
+ republican_voice_1_button_desc: "当下的政治风波已经严重威胁了君主统治，必须出重拳！"
+ republican_voice_2_button: "查封政治活动"
+ republican_voice_2_button_desc: "我们可以立刻宣布这些活动是不爱国的非法活动，并立即查封"
+ republican_voice_3_button: "动用军队镇压"
+ republican_voice_3_button_desc: "鉴于日益危急的统治形式，必须不择手段维护秩序"
+ republican_voice_4_button: "给予经济让步"
+ republican_voice_4_button_desc: "通过一些不痛不痒的蝇头小利，可以安抚一些激进分子的情绪"
+
+ tiec_ger_events.1.t: "合法且稳固的皇冠"
+ tiec_ger_events.1.d: "在政府的强力打压和人民热情的日益衰减下，激进主义者们不得不放弃当下的激进观点，转而支持和平的宪政改革"
+ tiec_ger_events.1.f: ""
+ tiec_ger_events.1.a: "是时候恢复原先的和平秩序了"
+ tiec_ger_events.1.b: "我们不能掉以轻心！"
+ tiec_ger_events.2.t: "破碎的皇冠"
+ tiec_ger_events.2.d: "我们不得不承认，尽管现任政府已经拼尽全力维护秩序，仍然无法压制住人民的革命巨浪，如果我们不立刻开展谈判，就必然被淹死在革命的海洋中"
+ tiec_ger_events.2.f: ""
+ tiec_ger_events.2.a: "在[SCOPE.sState('tiec_meeting_place_scope').GetStateRegion.GetCityHubName]与革命者展开谈判"
+ tiec_ger_events.2.b: "绝不与这群反贼妥协！"
+ tiec_ger_events.3.t: "[SCOPE.sState('tiec_meeting_place_scope').GetStateRegion.GetCityHubName]会议"
+ tiec_ger_events.3.d: "由于德意志各国日益失控的政治运动，君主制的根基风雨飘摇，为了挽救贵族的地位，各国在法兰克福召开会议进行妥协谈判"
+ tiec_ger_events.3.f: ""
+ tiec_ger_events.3.a: ""
+ tiec_ger_events.3.b: ""
+
+ je_ger_4: "[SCOPE.sState('tiec_meeting_place_scope').GetStateRegion.GetCityHubName]会议"
+ je_ger_4_reason: "本次会议主要商讨德意志未来的走向，容克贵族、教会代表、温和立宪派、共和派和政治运动家们被邀至会场。然而，工人阶级、小资产阶级和农民阶级被排除在外，会议又将走向何处？"
+
+
+
+
+
+
+
+
+
+
+
+
+
+

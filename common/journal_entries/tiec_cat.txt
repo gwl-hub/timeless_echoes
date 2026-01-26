@@ -1,0 +1,80 @@
+je_crown_crisis = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    is_shown_in_lobby = {
+        c:CAT ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 10000
+
+    scripted_button = reconciliation_with_nobility_button
+    scripted_button = carry_the_revolution_end_button
+
+    on_dayly_pulse = {
+        effect = {
+           if = {
+               limit = {
+                   je:je_crown_crisis = {
+                       has_modifier = modifier_reconciliation_with_nobility
+                   }
+               }
+               add_civil_war_progress = -0.1
+           }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = political_movement_low_tt
+            any_political_movement = {
+                political_movement_radicalism <= 0.2
+            }
+            NOT = { has_variable = carry_the_revolution_end_var }
+            any_revolution_ongoing = no
+        }
+        game_date = 1841.1.1
+    }
+
+    on_complete = {
+        hidden_effect = {
+            random_political_movement = {
+                limit = {
+                    is_political_movement_type = movement_land_reform
+                }
+                remove_modifier = modifier_peasant_riots
+            }
+        }
+    }
+
+    timeout = 3650
+    fail = {
+        has_law = law_type:law_presidential_republic
+    }
+
+    on_timeout = {
+        activate_law = law_type:law_presidential_republic
+        hidden_effect = {
+            random_political_movement = {
+                limit = {
+                    is_political_movement_type = movement_land_reform
+                }
+                remove_modifier = modifier_peasant_riots
+            }
+        }
+    }
+    on_fail = {
+        activate_law = law_type:law_presidential_republic
+        hidden_effect = {
+            random_political_movement = {
+                limit = {
+                    is_political_movement_type = movement_land_reform
+                }
+                remove_modifier = modifier_peasant_riots
+            }
+        }
+    }
+
+}

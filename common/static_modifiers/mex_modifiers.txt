@@ -1,0 +1,5 @@
+return_of_spain = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_return_of_spain.dds
+    country_legitimacy_govt_leader_clout_add = 10
+    interest_group_in_government_approval_add = 5
+}

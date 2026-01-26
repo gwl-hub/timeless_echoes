@@ -1,0 +1,624 @@
+je_chinese_order = {
+    icon = "gfx/interface/icons/invention_icons/democracy.dds"
+    group = je_group_internal_affairs
+    is_shown_when_inactive = {
+        exists = c:MIN
+        exists = c:MGL
+        exists = c:PXK
+        OR = {
+            THIS = c:MIN
+            THIS = c:MGL
+            THIS = c:PXK
+        }
+    }
+    possible = {
+        scope:journal_entry = {
+            NOT = { has_modifier = modifer_chinese_order_1 }
+        }
+    }
+    immediate = {
+        c:GBR = {
+            save_scope_as = gbr_scope
+        }
+        c:POR = {
+            save_scope_as = por_scope
+        }
+        c:MIN = {
+            save_scope_as = min_scope
+        }
+        c:MGL = {
+            save_scope_as = mgl_scope
+        }
+        c:PXK = {
+            save_scope_as = pxk_scope
+        }
+    }
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_chinese_order_tt
+            }
+        }
+    }
+    scripted_button = je_chinese_order_button
+    scripted_button = pap_pxk_union_button
+    modifiers_while_active = {
+        modifer_chinese_order_1
+    }
+    weight = 1500
+    should_be_pinned_by_default = yes
+    progress_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_chinese_order_desc
+                trigger = {
+                    always = yes
+                }
+            }
+        }
+    }
+    complete = {
+
+    }
+    fail = {
+        OR = {
+            infamy > 50
+            c:GBR = { relations:root < -30 }
+            c:POR = { relations:root < -30 }
+        }
+    }
+    on_fail = {
+        add_modifier = {
+            name = modifer_chinese_order_2
+            months = 360
+        }
+        custom_tooltip = {
+            text = te_min_set_up_var_tt
+            change_variable = {
+                name = min_set_up_var
+                add = 1
+            }
+        }
+        custom_tooltip = {
+            text = order_passive_abolition_tt
+            change_infamy = 90
+            set_global_variable = cn_order_fail_var
+            if = {
+                limit = {
+                    THIS = c:MGL
+                }
+                c:MGL = {
+                    create_bidirectional_truce = {
+                        country = c:MIN
+                        months = 60
+                    }
+                    create_bidirectional_truce = {
+                        country = c:PXK
+                        months = 60
+                    }
+                    set_secret_goal = {
+                        country = c:PXK
+                        secret_goal = antagonize
+                    }
+                    set_secret_goal = {
+                        country = c:MIN
+                        secret_goal = antagonize
+                    }
+                    change_relations = {
+                        country = c:PXK
+                        value = -50
+                    }
+                    change_relations = {
+                        country = c:MIN
+                        value = -50
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    THIS = c:MIN
+                }
+                c:MIN = {
+                    create_bidirectional_truce = {
+                        country = c:PXK
+                        months = 60
+                    }
+                    create_bidirectional_truce = {
+                        country = c:PXK
+                        months = 60
+                    }
+                    every_scope_treaty = {
+                        limit = {
+                            binds = c:PXK
+                            any_scope_article = {
+                                has_type = defensive_pact
+                            }
+                        }
+                        withdraw = {
+                            country = root
+                        }
+                    }
+                    set_secret_goal = {
+                        country = c:PXK
+                        secret_goal = antagonize
+                    }
+                    set_secret_goal = {
+                        country = c:MGL
+                        secret_goal = antagonize
+                    }
+                    change_relations = {
+                        country = c:MIN
+                        value = -100
+                    }
+                    change_relations = {
+                        country = c:PXK
+                        value = -30
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    THIS = c:PXK
+                }
+                c:PRU = {
+                    create_bidirectional_truce = {
+                        country = c:MIN
+                        months = 60
+                    }
+                    create_bidirectional_truce = {
+                        country = c:MIN
+                        months = 60
+                    }
+                    set_secret_goal = {
+                        country = c:MIN
+                        secret_goal = conquer
+                    }
+                    set_secret_goal = {
+                        country = c:MGL
+                        secret_goal = conquer
+                    }
+                    every_scope_treaty = {
+                        limit = {
+                            binds = c:MIN
+                            any_scope_article = {
+                                has_type = defensive_pact
+                            }
+                        }
+                        withdraw = {
+                            country = root
+                        }
+                    }
+                    change_relations = {
+                        country = c:MIN
+                        value = -50
+                    }
+                    change_relations = {
+                        country = c:MGL
+                        value = -50
+                    }
+                }
+            }
+        }
+    }
+    invalid = {
+        OR = {
+            has_global_variable = cn_order_fail_var
+            has_variable = tiec_remove_order
+            has_variable = pxk_union_var
+            NAND = {
+                exists = c:MIN
+                exists = c:MGL
+                exists = c:PXK
+            }
+            exists = c:MANE
+        }
+    }
+    on_invalid = {
+        if = {
+            limit = {
+                has_journal_entry = TE_je_Heavenly_destiny
+            }
+            custom_tooltip = {
+                text = te_min_set_up_var_tt
+                change_variable = {
+                    name = min_set_up_var
+                    add = 2
+                }
+            }
+        }
+    }
+    on_weekly_pulse = {
+        effect = {
+            if = {
+                limit ={
+                    je:je_chinese_order = {
+                        NOT = { has_modifier = modifer_chinese_order_1 }
+                    }
+                    NOT = { has_variable = tiec_remove_order }
+                }
+                set_variable = tiec_remove_order
+            }
+        }
+    }
+}
+
+TE_je_Heavenly_destiny = {#再造乾坤
+    icon = "gfx/interface/icons/event_icons/tutorial_icon.dds"
+    group = je_group_historical_content
+
+    is_shown_when_inactive = {
+        c:MIN ?= this
+    }
+
+    possible  = {
+
+    }
+
+    immediate = {
+        set_variable = {
+            name = min_set_up_var
+            value = 0
+        }
+    }
+
+    modifiers_while_active = {
+        modifier_min_1
+        modifier_min_2
+    }
+
+    complete = {
+        scope:journal_entry = {
+            is_goal_complete = yes
+        }
+        OR = {
+            root.average_sol > 10
+            any_scope_pop = {
+                standard_of_living > 16
+            }
+        }
+        country_rank = rank_value:great_power
+    }
+    on_complete = {
+        custom_tooltip = {
+            text= gain_china_claim_tt
+            every_state = {
+                limit = {
+                    is_homeland_of_country_cultures = root
+                }
+                state_region = {
+                    add_claim = root
+                }
+            }
+        }
+        add_modifier = {
+            name = modifier_min_3
+            years = 30
+        }
+        add_modifier = {
+            name = modifier_min_4
+        }
+    }
+    fail = {
+        is_subject = yes
+    }
+    on_fail = {
+        add_modifier = {
+            name = modifier_lose_Heavenly_destiny
+            months = 120
+            is_decaying = yes
+        }
+    }
+
+    current_value = {
+        value = root.var:min_set_up_var
+    }
+    goal_add_value = {
+        value = 4
+    }
+
+    progressbar = yes
+    weight = 1000
+
+    should_be_pinned_by_default = yes
+}
+
+TE_je_unification = {
+    icon = "gfx/interface/icons/event_icons/event_scales.dds"
+    group = je_group_historical_content
+
+    modifiers_while_active = {
+
+    }
+
+    is_shown_when_inactive = {
+        c:MIN ?=this
+    }
+
+    possible  = {
+
+    }
+
+    immediate = {
+        add_journal_entry = {
+            type = TE_republicans_monarchists
+        }
+    }
+
+    complete = {
+        any_scope_state = {
+            is_incorporated = yes
+            turmoil < 0.15
+        }
+        country_rank >= rank_value:major_power
+        NOT = { has_journal_entry = je_chinese_order }
+    }
+
+    on_complete = {
+        change_variable = {
+            name = min_set_up_var
+            add = 1
+        }
+        trigger_event = {
+            id = min_events.1
+        }
+    }
+
+    weight = 500
+    should_be_pinned_by_default = yes
+}
+
+TE_republicans_monarchists = { #共和派与君主派之争
+    icon = "gfx/interface/icons/event_icons/event_map.dds"
+
+    group = je_group_historical_content
+
+    immediate = {
+        set_variable = { name = republicans_progress_from_characters value = 0 }
+        set_variable = { name = republicans_progress_from_igs value = 0 }
+        set_variable = { name = republicans_progress_from_factories value = 0 }
+        set_variable = { name = republicans_progress_from_legitimacy value = 0 }
+        set_variable = { name = republicans_progress_from_effects value = 0 }
+
+        set_variable = { name = monarchists_progress_from_characters value = 0 }
+        set_variable = { name = monarchists_progress_from_igs value = 0 }
+        set_variable = { name = monarchists_progress_from_factories value = 0 }
+        set_variable = { name = monarchists_progress_from_legitimacy value = 0 }
+        set_variable = { name = monarchists_progress_from_effects value = 0 }
+
+        set_variable = { name = te_ig_weight value = 0 }
+    }
+
+    scripted_progress_bar = divided_republicans_progress_bar
+    scripted_progress_bar = divided_monarchists_progress_bar
+
+    complete = {
+        custom_tooltip = {
+            text = te_republicans_monarchists_tt
+            scope:journal_entry = {
+                OR = {
+                    "scripted_bar_progress(divided_republicans_progress_bar)" >= 360
+                    "scripted_bar_progress(divided_monarchists_progress_bar)" >= 360
+                }
+            }
+        }
+        NOT = {
+            any_civil_war = {
+                civil_war_progress > 0.10
+            }
+        }
+    }
+
+    on_complete = {
+        custom_tooltip = {
+            text = te_min_set_up_var_tt
+        }
+        change_variable = {
+            name = min_set_up_var
+            add = 2
+        }
+        custom_tooltip = {
+            text = te_scripted_bar_progress_tt
+            if = {
+                limit = {
+                    scope:journal_entry = { "scripted_bar_progress(divided_republicans_progress_bar)" >= 360 }
+                }
+                activate_law = law_type:law_presidential_republic
+                activate_law = law_type:law_census_voting
+                activate_law = law_type:law_elected_bureaucrats
+            }
+            else_if = {
+                limit = {
+                    scope:journal_entry = { "scripted_bar_progress(divided_monarchists_progress_bar)" >= 360 }
+                }
+                activate_law = law_type:law_monarchy
+                activate_law = law_type:law_local_police
+                activate_law = law_type:law_homesteading
+                activate_law = law_type:law_secret_police
+            }
+        }
+    }
+
+    scripted_button = support_republicans_button
+    scripted_button = support_monarchists_button
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = status_republicans_min
+                trigger = {
+                    scope:journal_entry = {
+                        "scripted_bar_progress(divided_republicans_progress_bar)" > "scripted_bar_progress(divided_monarchists_progress_bar)"
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = status_monarchists_min
+                trigger = {
+                    scope:journal_entry = {
+                        "scripted_bar_progress(divided_monarchists_progress_bar)" > "scripted_bar_progress(divided_republicans_progress_bar)"
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = status_no_fction_min
+                trigger = {
+                    always = yes
+                }
+            }
+        }
+    }
+
+    modifiers_while_active = {
+    }
+
+    on_weekly_pulse = {
+        effect = {
+            if = {
+                limit = {
+                    NOT = {
+                        has_variable = te_min_progress_finish
+                    }
+                }
+                te_min_weekly_pulse_republicans_progress = yes
+                te_min_weekly_pulse_monarchists_progress = yes
+            }
+        }
+    }
+
+    on_monthly_pulse = {
+        events = {
+            min_events.2
+        }
+        effect = {
+            if = {
+                limit = {
+                    has_law = law_type:law_monarchy
+                    scope:journal_entry = {
+                        OR = {
+                            "scripted_bar_progress(divided_republicans_progress_bar)" >= 360
+                            "scripted_bar_progress(divided_monarchists_progress_bar)" >= 360
+                        }
+                    }
+                    NOT = {
+                        has_variable = te_min_progress_finish
+                    }
+                }
+                set_variable = te_min_progress_finish
+            }
+        }
+    }
+
+    fail = {
+        OR = {
+            any_interest_group = {
+                is_marginal = no
+                law_stance = {
+                    law = law_type:law_theocracy
+                    value > neutral
+                }
+            }
+            any_interest_group = {
+                is_marginal = no
+                law_stance = {
+                    law = law_type:law_council_republic
+                    value > neutral
+                }
+            }
+        }
+        capital = {
+            turmoil > 0.25
+        }
+        OR = {
+            radical_fraction = {
+                value > 0.25
+            }
+            any_civil_war = {
+                civil_war_progress > 0.5
+            }
+        }
+    }
+
+    on_fail = {
+        activate_law = law_type:law_theocracy
+        if = {
+            limit = {
+                has_variable = te_min_progress_finish
+            }
+            remove_variable = te_min_progress_finish
+        }
+        remove_variable = republicans_progress_from_characters
+        remove_variable = republicans_progress_from_igs
+        remove_variable = republicans_progress_from_factories
+        remove_variable = republicans_progress_from_legitimacy
+        remove_variable = republicans_progress_from_effects
+        remove_variable = monarchists_progress_from_characters
+        remove_variable = monarchists_progress_from_igs
+        remove_variable = monarchists_progress_from_factories
+        remove_variable = monarchists_progress_from_legitimacy
+        remove_variable = monarchists_progress_from_effects
+        remove_variable = te_ig_weight
+    }
+
+    invalid = {
+        NOT = { has_law = law_type:law_monarchy }
+        NOT = { has_law = law_type:law_presidential_republic }
+        NOT = { has_law = law_type:law_parliamentary_republic }
+    }
+
+    on_invalid = {
+
+    }
+
+    weight = 800
+
+    should_be_pinned_by_default = yes
+}
+
+TE_je_general_union = {#重整旗鼓
+    icon = "gfx/interface/icons/event_icons/event_fire.dds"
+    group = je_group_historical_content
+
+    modifiers_while_active = {
+        modifier_min_6
+    }
+
+    is_shown_when_inactive = {
+        exists = c:MIN
+        c:MIN ?= this
+    }
+
+    possible  = {
+        c:MIN ?= this
+    }
+
+    immediate = {
+
+    }
+
+    complete = {
+        is_country_type =recognized
+        army_power_projection > 1000
+        has_technology_researched = napoleonic_warfare
+        has_technology_researched = rifling
+    }
+
+    on_complete = {
+        custom_tooltip = {
+            text = te_min_set_up_var_tt
+        }
+        change_variable = {
+            name = min_set_up_var
+            add = 1
+        }
+        add_technology_progress = {
+            progress = 10000
+            technology = logistics
+        }
+        add_technology_progress = {
+            progress = 40000
+            technology = enlistment_offices
+        }
+    }
+    should_be_pinned_by_default = yes
+    weight = 450
+}

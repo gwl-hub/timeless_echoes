@@ -1,0 +1,6 @@
+modifier_jihad = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds"
+    state_conversion_mult = 1
+    tax_heathen_add = 1
+    state_conscription_rate_add = 0.25
+}

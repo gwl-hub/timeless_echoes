@@ -1,0 +1,344 @@
+﻿DIPLOMACY = {
+	c:CSA ?= {
+		create_diplomatic_pact = {
+			country = c:CUB
+			type = colony
+		}
+		create_diplomatic_pact = {
+			country = c:PCO
+			type = colony
+		}
+	}
+	c:ANL ?= {
+		create_diplomatic_pact = {
+			country = c:ALD
+			type = puppet
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+	c:POR ?= {
+		create_diplomatic_pact = {
+			country = c:BRZ
+			type = personal_union
+		}
+		create_diplomatic_pact = {
+			country = c:LEO
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:DEI
+			type = dominion
+		}
+		create_diplomatic_pact = {
+			country = c:BIC
+			type = chartered_company
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+	c:CSA ?= {
+		create_diplomatic_pact = {
+			country = c:SML
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:HAI
+			type = puppet
+		}
+	}
+	c:RUS ?= {
+		create_diplomatic_pact = {
+			country = c:NOV
+			type = personal_union
+		}
+	}
+	c:MEX ?= {
+		create_diplomatic_pact = {
+			country = c:ALK
+			type = chartered_company
+		}
+	}
+	c:POL ?= {
+		create_diplomatic_pact = {
+			country = c:LIT
+			type = personal_union
+		}
+		create_diplomatic_pact = {
+			country = c:PRU
+			type = puppet
+		}
+	}
+	c:MIN ?= {
+		create_diplomatic_pact = {
+			country = c:JPS
+			type = vassal
+		}
+	}
+	c:USA ?= {
+		create_diplomatic_pact = {
+			country = c:LIB
+			type = protectorate
+		}
+		create_diplomatic_pact = {
+			country = c:ONT
+			type = colony
+		}
+		create_diplomatic_pact = {
+			country = c:QUE
+			type = colony
+		}
+		create_diplomatic_pact = {
+			country = c:NBS
+			type = colony
+		}
+		create_diplomatic_pact = {
+			country = c:NVS
+			type = colony
+		}
+	}
+	c:DAI ?= {
+		create_diplomatic_pact = {
+			country = c:CAM
+			type = vassal
+		}
+	}
+	c:SIA ?= {
+		create_diplomatic_pact = {
+			country = c:CHP
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:CMI
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:LUA
+			type = tributary
+		}
+	}
+	c:EGY ?= {
+		create_diplomatic_pact = {
+			country = c:BEJ
+			type = vassal
+		}
+	}
+	c:DEI ?= {
+		create_diplomatic_pact = {
+			country = c:TID
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:BNJ
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:KTI
+			type = puppet
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+
+	c:NET ?= {
+		create_diplomatic_pact = {
+			country = c:SAF
+			type = colony
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+
+	c:BOL ?= {
+		create_diplomatic_pact = {
+			country = c:SPU
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:NPU
+			type = puppet
+		}
+		create_diplomatic_pact = {
+			country = c:IQU
+			type = puppet
+		}
+	}
+
+	c:PER ?= {
+		create_diplomatic_pact = {
+			country = c:ARB
+			type = vassal
+		}
+	}
+
+	c:BGM ?= {
+		create_diplomatic_pact = {
+			country = c:TGR
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:QWR
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:GJM
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:WLG
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:KFA
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:SHW
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:HDY
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:ARS
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:WLT
+			type = vassal
+		}
+		create_diplomatic_pact = {
+			country = c:SDM
+			type = vassal
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+
+	c:ARN = {
+		create_diplomatic_pact = {
+			country = c:NAV
+			type = personal_union
+		}
+		every_subject_or_below = {
+			add_liberty_desire = -30
+		}
+	}
+
+	c:BIC ?= {
+		add_liberty_desire = -30
+	}
+
+	c:DEI ?= {
+		add_liberty_desire = -30
+	}
+
+	c:SAF ?= {
+		add_liberty_desire = -30
+	}
+
+	c:NSW ?= {
+		add_liberty_desire = -30
+	}
+
+	c:WAS ?= {
+		add_liberty_desire = -30
+	}
+
+	c:SAS ?= {
+		add_liberty_desire = -30
+	}
+
+	c:TAS ?= {
+		add_liberty_desire = -30
+	}
+
+	c:UNT ?= {
+		add_liberty_desire = 10
+	}
+
+	c:FIN ?= {
+		add_liberty_desire = 10
+	}
+
+	c:OZH ?= {
+		add_liberty_desire = 10
+	}
+
+	c:KZH ?= {
+		add_liberty_desire = 10
+	}
+
+	c:UZH ?= {
+		add_liberty_desire = 10
+	}
+
+	c:SEQ ?= {
+		add_liberty_desire = 10
+	}
+
+	c:SER ?= {
+		add_liberty_desire = 20
+	}
+
+	c:MOL ?= {
+		add_liberty_desire = 20
+	}
+
+	c:WAL ?= {
+		add_liberty_desire = 20
+	}
+
+	c:EGY ?= {
+		add_liberty_desire = 45
+	}
+
+	c:CAM ?= {
+		add_liberty_desire = 20
+	}
+
+	c:NPU ?= {
+		add_liberty_desire = 30
+	}
+
+	c:IQU ?= {
+		add_liberty_desire = -10
+	}
+
+	c:BIC ?= {
+		every_subject_or_below = {
+			add_liberty_desire = -20
+			prev = {
+				create_diplomatic_pact = {
+					country = prev
+					type = exempt_from_service
+				}
+			}
+		}
+	}
+	c:PAN ?= {
+		create_diplomatic_pact = {
+			country = c:KAS
+			type = vassal
+		}
+	}
+	c:BUR ?= {
+		create_diplomatic_pact = {
+			country = c:SHS
+			type = vassal
+		}
+	}
+
+	c:OMA ?= {
+		create_diplomatic_pact = {
+			country = c:MBS
+			type = tributary
+		}
+	}
+}

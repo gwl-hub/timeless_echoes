@@ -1951,7 +1951,7 @@ FZN = {
 }
 
 CYR = {
-	color = { 30 55 80 } # Plain black looks really bad so we will do with this
+	color = rgb { 69 83 97 } # Plain black looks really bad so we will do with this
 
 	country_type = unrecognized
 

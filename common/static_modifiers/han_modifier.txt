@@ -1,0 +1,21 @@
+modifier_centralization_power = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds
+    country_liberty_desire_of_subjects_add = 0.2
+    country_improve_relations_speed_mult = 0.15
+    country_authority_per_subject_add = 20
+}
+
+modifier_control_everything = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds
+    country_prestige_mult = 0.05
+    country_legitimacy_headofstate_add = 5
+}
+
+modifier_great_ideals = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds
+    country_prestige_add = 75
+    country_aristocrats_voting_power_add = 150
+    country_legitimacy_govt_total_votes_add = 80
+    country_bureaucracy_investment_cost_factor_mult = -0.88
+    country_minting_add = 50000
+}

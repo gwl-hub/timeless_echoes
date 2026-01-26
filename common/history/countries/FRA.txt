@@ -1,0 +1,64 @@
+﻿COUNTRIES = {
+	c:FRA ?= {
+		
+		effect_starting_technology_tier_2_tech = yes
+
+		set_tax_level = medium
+		
+		add_taxed_goods = g:wine
+		add_taxed_goods = g:liquor
+		
+		# Laws
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_no_womens_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_combination_acts
+		activate_law = law_type:law_colonial_slavery
+
+		active_law:lawgroup_distribution_of_power ?= { # Wealth Voting
+			add_amendment = {
+				type = amendment_200_franc_suffrage
+				sponsor = PREV.ig:ig_industrialists
+				cooldown = 48
+			}
+		}
+
+		ig:ig_intelligentsia ?= {
+			add_ruling_interest_group = yes
+		}
+
+		set_variable = one_true_french_dynasty
+
+		add_modifier = {
+			name = modifier_haitian_independence_payments_4
+		}
+		
+		add_company = company_type:company_dmc
+		company:company_dmc = {
+			set_company_establishment_date = 1746.1.1
+			set_company_state_region = s:STATE_MAINE_ANJOU
+		}
+		
+		set_variable = free_elections_var
+		active_law:lawgroup_distribution_of_power ?= {
+			add_amendment = {
+				type = amendment_tradition_of_free_elections
+				sponsor = PREV.ig:ig_intelligentsia
+			}
+		}
+	}
+}

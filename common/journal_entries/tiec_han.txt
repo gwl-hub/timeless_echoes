@@ -1,0 +1,55 @@
+je_centralization_of_power = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 10000
+
+    modifiers_while_active = { modifier_centralization_power }
+
+    scripted_button = vassal_state_button
+
+    complete = {
+        game_date > 1848.1.1
+        owns_entire_state_region = STATE_BRUNSWICK
+        owns_entire_state_region = STATE_ELBE
+        owns_entire_state_region = STATE_MECKLENBURG
+        owns_entire_state_region = STATE_SCHLESWIG_HOLSTEIN
+    }
+
+    on_complete = {
+        if = {
+            limit = { s:STATE_BRUNSWICK = { is_incorporated = no } }
+            s:STATE_BRUNSWICK = { set_state_type = incorporated }
+        }
+        if = {
+            limit = { s:STATE_ELBE = { is_incorporated = no } }
+            s:STATE_ELBE = { set_state_type = incorporated }
+        }
+        if = {
+            limit = { s:STATE_MECKLENBURG = { is_incorporated = no } }
+            s:STATE_MECKLENBURG = { set_state_type = incorporated }
+        }
+        if = {
+            limit = { s:STATE_SCHLESWIG_HOLSTEIN = { is_incorporated = no } }
+            s:STATE_SCHLESWIG_HOLSTEIN = { set_state_type = incorporated }
+        }
+        add_modifier = modifier_control_everything
+    }
+
+    fail = {
+        NAND = {
+            has_law = law_type:law_monarchy
+            is_subject = no
+        }
+    }
+
+    on_timeout = {
+
+    }
+    on_fail = {
+
+    }
+
+}

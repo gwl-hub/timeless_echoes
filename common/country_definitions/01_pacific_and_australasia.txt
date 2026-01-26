@@ -273,9 +273,9 @@ GML = { # Gamilaraay
 }
 
 AST = {
-	color = { 77  139  106 }
+	color = rgb{ 77  139  106 }
 
-	country_type = colonial
+	country_type = recognized
 
 	tier = kingdom
 

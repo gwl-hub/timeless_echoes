@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ #modifiers
+ modifier_four_class_system: "四等人制"
+ modifier_celestial_empire: "天朝上国"
+ modifier_han_suppression: "打压汉人"
+
+ #text
+ FOUR_TIER_SYSTEM_OF_OPPRESSION: "四等人制压制"

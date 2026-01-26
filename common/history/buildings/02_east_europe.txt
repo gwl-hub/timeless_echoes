@@ -1,765 +1,2400 @@
 ﻿BUILDINGS={
 	s:STATE_MAZOVIA={
-		region_state:RUS={
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:RUS"
-						levels=2
-						region="STATE_MAZOVIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools_disabled"  }
-			}
+		region_state:POL={
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
-						type="building_financial_district"
-						country="c:RUS"
-						levels=3
-						region="STATE_MAZOVIA"
-					}
-				}
-				activate_production_methods={ "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
-	}
-	s:STATE_BREST={
-		region_state:RUS={
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:RUS"
-						levels=4
-						region="STATE_BREST"
-					}
-					building={
-						type="building_financial_district"
-						country="c:RUS"
+						type="building_company_basic_forestry"
+						country="c:USA"
 						levels=1
-						region="STATE_BREST"
-					}
-				}
-				activate_production_methods={ "pm_saw_mills" "pm_increased_hardwood" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
-	}
-	s:STATE_LOWER_SILESIA={
-		region_state:PRU={
-			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
-				add_ownership={
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=1
-						region="STATE_LOWER_SILESIA"
+						region="STATE_PENNSYLVANIA"
 					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_rail_transport_building_logging_camp" }
 			}
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:PRU"
-						levels=1
-						region="STATE_LOWER_SILESIA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=5
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_dye_workshops" "pm_no_luxury_clothes" "pm_traditional_looms"  }
-			}
-			create_building={
-				building="building_construction_sector"
-				add_ownership={
-					country={
-						country="c:PRU"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_iron_frame_buildings" }
-			}
-			create_building={
-				building="building_coal_mine"
-				add_ownership={
-					building={
-						type="building_coal_mine"
-						country="c:PRU"
-						levels=1
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_lead_mine"
-				add_ownership={
-					building={
-						type="building_lead_mine"
-						country="c:PRU"
-						levels=1
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_iron_mine"
-				add_ownership={
-					building={
-						type="building_iron_mine"
-						country="c:PRU"
-						levels=1
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=3
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_slaughterhouses" "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=2
-						region="STATE_LOWER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_potatoes" }
-			}
-		}
-	}
-	s:STATE_UPPER_SILESIA={
-		region_state:PRU={
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:PRU"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_dye_workshops" "pm_no_luxury_clothes" "pm_traditional_looms"  }
-			}
-			create_building={
-				building="building_construction_sector"
-				add_ownership={
-					country={
-						country="c:PRU"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_iron_frame_buildings" }
-			}
-			create_building={
-				building="building_coal_mine"
-				add_ownership={
-					building={
-						type="building_coal_mine"
-						country="c:PRU"
-						levels=2
-						region="STATE_UPPER_SILESIA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=4
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_lead_mine"
-				add_ownership={
-					building={
-						type="building_lead_mine"
-						country="c:PRU"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=2
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_iron_mine"
-				add_ownership={
-					building={
-						type="building_iron_mine"
-						country="c:PRU"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:PRU"
-						levels=2
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_slaughterhouses" "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={ # Kunern sugar beet factory
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=2
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_sugar_beets" "pm_tools"  }
-			}
-		}
-		region_state:AUS={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:AUS"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_coal_mine"
-				add_ownership={
-					building={
-						type="building_coal_mine"
-						country="c:AUS"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_iron_mine"
-				add_ownership={
-					building={
-						type="building_iron_mine"
-						country="c:AUS"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_rye_farm"
-						country="c:AUS"
-						levels=1
-						region="STATE_UPPER_SILESIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_potatoes" }
-			}
-		}
-	}
-	s:STATE_GREATER_POLAND={
-		region_state:RUS={
-			create_building={
-				building="building_textile_mill"
-				add_ownership={
-					building={
-						type="building_textile_mill"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handsewn_clothes"  "pm_traditional_looms" "pm_craftsman_sewing" }
-			}
-			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
-				add_ownership={
-					building={
-						type="building_financial_district"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-				}
-				reserves=1
-			}
-			create_building={
-				building="building_furniture_manufactory"
-				add_ownership={
-					building={
-						type="building_furniture_manufactory"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handcrafted_furniture"  "pm_automation_disabled" "pm_luxury_furniture" }
-			}
-			create_building={
-				building="building_paper_mill"
-				add_ownership={
-					building={
-						type="building_paper_mill"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-					building={
-						type="building_financial_district"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-					country={
-						country="c:RUS"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled"  }
-			}
-			create_building={
-				building="building_tooling_workshop"
-				add_ownership={
-					building={
-						type="building_tooling_workshop"
-						country="c:RUS"
-						levels=1
-						region="STATE_GREATER_POLAND"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled"  }
-			}
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:RUS"
+						country="c:POL"
 						levels=3
-						region="STATE_GREATER_POLAND"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_religious_bureaucrats" "pm_professional_bureaucrats" "pm_vertical_filing_cabinets" }
 			}
-		}
-	}
-	s:STATE_LESSER_POLAND={
-		region_state:RUS={
 			create_building={
-				building="building_paper_mill"
+				building="building_construction_sector"
 				add_ownership={
 					country={
-						country="c:RUS"
-						levels=1
+						country="c:POL"
+						levels=3
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled"  }
+				activate_production_methods={ "pm_iron_frame_buildings" }
 			}
 			create_building={
-				building="building_livestock_ranch"
+				building="building_university"
 				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:RUS"
-						levels=3
-						region="STATE_LESSER_POLAND"
+					country={
+						country="c:POL"
+						levels=7
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_secular_academia" "pm_freedom_of_movement_no_effect" "pm_philosophy_department" }
 			}
 			create_building={
 				building="building_glassworks"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:RUS"
+						country="c:MIN"
 						levels=1
-						region="STATE_LESSER_POLAND"
+						region="STATE_FORMOSA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+					country={
+						country="c:LIT"
+						levels=1
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_forest_glass" "pm_ceramics" "pm_manual_glassblowing"  }
+				activate_production_methods={ "pm_forest_glass" "pm_manual_glassblowing" "pm_ceramics" }
 			}
-		}
-	}
-	s:STATE_WEST_PRUSSIA={
-		region_state:PRU={
 			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=11
+					}
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_sheep_farms" "pm_unrefrigerated" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_railway"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:PRU"
-						levels=3
-						region="STATE_WEST_PRUSSIA"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_PRUSSIA"
 					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
 			}
 			create_building={
-				building="building_fishing_wharf"
+				building="building_motor_industry"
 				add_ownership={
 					building={
-						type="building_fishing_wharf"
-						country="c:PRU"
+						type="building_financial_district"
+						country="c:POL"
 						levels=1
-						region="STATE_WEST_PRUSSIA"
+						region="STATE_MAZOVIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+		}
+	}
+	s:STATE_LOWER_SILESIA={
+		region_state:HRE={
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_FRANCONIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steel" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_sulfur_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ISARIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CARNIOLA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_picks_and_shovels_building_sulfur_mine" }
 			}
 			create_building={
 				building="building_rye_farm"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:PRU"
+						country="c:HRE"
+						levels=8
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=4
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
 						levels=3
-						region="STATE_WEST_PRUSSIA"
+						region="STATE_BOHEMIA"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_soil_enriching_farming" "pm_potatoes" "pm_tools"  }
-			}
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:PRU"
+					building={
+						type="building_manor_house"
+						country="c:HRE"
 						levels=1
+						region="STATE_SLOVAKIA"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_basic_port" }
-			}
-		}
-	}
-	s:STATE_EAST_PRUSSIA={
-		region_state:PRU={
-			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
-				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=7
+						region="STATE_UPPER_SILESIA"
+					}
 					building={
 						type="building_financial_district"
-						country="c:PRU"
-						levels=2
-						region="STATE_EAST_PRUSSIA"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_LAUSITZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_CARINTHIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
 					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools" }
 			}
 			create_building={
 				building="building_textile_mill"
 				add_ownership={
 					building={
-						type="building_textile_mill"
-						country="c:PRU"
-						levels=1
-						region="STATE_EAST_PRUSSIA"
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_BOHEMIA"
+					}
+					country={
+						country="c:HRE"
+						levels=10
 					}
 					building={
 						type="building_financial_district"
-						country="c:PRU"
+						country="c:HRE"
+						levels=3
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
 						levels=1
-						region="STATE_EAST_PRUSSIA"
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ENGERN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WESTPHALIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_dye_workshops" "pm_no_luxury_clothes" "pm_traditional_looms"  }
+				activate_production_methods={ "pm_traditional_looms" "pm_no_luxury_clothes" "pm_handsewn_clothes" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ISTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=4
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=13
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CARINTHIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WARTHELAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=4
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ISARIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_SCHWAB"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CROATIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WEST_FRANKEN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_handcrafted_furniture" "pm_automation_disabled" "pm_no_luxuries" }
+			}
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:HRE"
+						levels=6
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_secular_bureaucrats" "pm_hereditary_bureaucrats" "pm_horizontal_drawer_cabinets" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:HRE"
+						levels=10
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_sweeteners" "pm_manual_dough_processing" "pm_disabled_distillery" "pm_disabled_canning" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BAVARIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_VENETIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_FRANCONIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_picks_and_shovels_building_iron_mine" "pm_no_steam_automation" "pm_no_explosives" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
 			}
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:PRU"
-						levels=4
-						region="STATE_EAST_PRUSSIA"
+						country="c:HRE"
+						levels=2
+						region="STATE_UPPER_SILESIA"
 					}
 					building={
-						type="building_logging_camp"
-						country="c:PRU"
+						type="building_financial_district"
+						country="c:HRE"
 						levels=1
-						region="STATE_EAST_PRUSSIA"
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WESTPHALIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_WEST_FRANKEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_VENETIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_rail_transport_building_logging_camp" }
 			}
 			create_building={
-				building="building_rye_farm"
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_picks_and_shovels_building_coal_mine" }
+			}
+			create_building={
+				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:PRU"
+						country="c:HRE"
 						levels=2
-						region="STATE_EAST_PRUSSIA"
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=5
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_WARTHELAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_FRANCONIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=4
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_VENETIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_soil_enriching_farming" "pm_potatoes" "pm_tools"  }
+				activate_production_methods={ "pm_slaughterhouses" "pm_unrefrigerated" "pm_standard_fences" "pm_simple_ranch" }
+			}
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CARNIOLA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_picks_and_shovels_building_lead_mine" }
 			}
 		}
 	}
-	s:STATE_POSEN={
-		region_state:PRU={
+	s:STATE_UPPER_SILESIA={
+		region_state:HRE={
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=7
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_HOLSTEIN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ELBE"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ISTRIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_picks_and_shovels_building_lead_mine" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=8
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_HOLSTEIN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MORAVIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_picks_and_shovels_building_iron_mine" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_VENETIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=8
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WARTHELAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WESTPHALIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_FRANCONIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CARINTHIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_NORDGAU"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_SCHWAB"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=5
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WEST_FRANKEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ELBE"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WARTHELAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_VENETIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BILLUNGER"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_NORDGAU"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steel" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=5
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_manual_glassblowing" "pm_disabled_ceramics" "pm_leaded_glass" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_HOLSTEIN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=6
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_artillery_foundry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_UPPER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_cannons" "pm_automation_disabled" }
+			}
 			create_building={
 				building="building_food_industry"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:PRU"
-						levels=5
-						region="STATE_POSEN"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing"  }
-			}
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=2
-						region="STATE_POSEN"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_soil_enriching_farming"  "pm_tools" "pm_apple_orchards" }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:PRU"
-						levels=3
-						region="STATE_POSEN"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_slaughterhouses" "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-		}
-	}
-	s:STATE_WEST_GALICIA={
-		region_state:AUS={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:AUS"
-						levels=5
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_rye_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:AUS"
-						levels=2
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:AUS"
+						country="c:HRE"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_OSTFALEN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_sweeteners" "pm_manual_dough_processing" "pm_disabled_canning" "pm_disabled_distillery" }
 			}
-		}
-		region_state:KRA={
 			create_building={
-				building="building_trade_center"
-				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
+				building="building_railway"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KRA"
+						country="c:HRE"
+						levels=7
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
 						levels=2
-						region="STATE_WEST_GALICIA"
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_CROATIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
 					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" }
 			}
 			create_building={
-				building="building_university"
+				building="building_trade_center"
 				add_ownership={
-					country={
-						country="c:KRA"
-						levels=2
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_scholastic_education" "pm_secular_academia" }
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_UPPER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_rail_transport_building_logging_camp" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=4
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_slaughterhouses" "pm_unrefrigerated" "pm_standard_fences" "pm_simple_ranch" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_TYROL"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_tools" "pm_potatoes" "pm_simple_farming" }
 			}
 			create_building={
 				building="building_textile_mill"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KRA"
-						levels=2
-						region="STATE_WEST_GALICIA"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms"  }
+				activate_production_methods={ "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_sulfur_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=5
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_AUSTRIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_picks_and_shovels_building_sulfur_mine" "pm_no_steam_automation" "pm_no_explosives" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_UPPER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_sulfite_pulping" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_handcrafted_furniture" "pm_no_luxuries" }
+			}
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:HRE"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_secular_bureaucrats" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+		}
+	}
+	s:STATE_GREATER_POLAND={
+		region_state:POL={
+			create_building={
+				building="building_trade_center"
+				add_ownership={
+					building={
+						type="building_company_basic_forestry"
+						country="c:USA"
+						levels=3
+						region="STATE_PENNSYLVANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=2
+						region="STATE_BREST"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					country={
+						country="c:LIT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
 			create_building={
 				building="building_rye_farm"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:KRA"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:USA"
+						levels=1
+					}
+					country={
+						country="c:POL"
+						levels=21
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
 						levels=1
 						region="STATE_WEST_GALICIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_potatoes" }
-			}
-		}
-	}
-	s:STATE_EAST_GALICIA={
-		region_state:AUS={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:AUS"
-						levels=3
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:AUS"
-						levels=2
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_sugar_beets" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools" }
 			}
 			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
 						levels=2
-						region="STATE_AUSTRIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=5
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					country={
+						country="c:POL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=12
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_freedom_of_movement_no_effect" "pm_secular_academia" "pm_philosophy_department" }
+			}
+			create_building={
+				building="building_lead_mine"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=6
+					}
+					country={
+						country="c:LIT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=4
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_POSEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=7
+						region="STATE_GREATER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=2
+						region="STATE_MAZOVIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:USA"
+						levels=1
+						region="STATE_MASSACHUSETTS"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=4
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_religious_bureaucrats" "pm_professional_bureaucrats" "pm_horizontal_drawer_cabinets" }
+			}
+		}
+	}
+	s:STATE_SANDOMIRENSIS={
+		region_state:POL={
+		}
+	}
+	s:STATE_LESSER_POLAND={
+		region_state:POL={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=5
+					}
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_MOGILEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_sheep_farms" "pm_unrefrigerated" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_VOLHYNIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_forest_glass" "pm_ceramics" "pm_manual_glassblowing" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_POSEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=7
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:USA"
+						levels=1
+						region="STATE_INDIANA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					country={
+						country="c:MIN"
+						levels=1
+					}
+					country={
+						country="c:USA"
+						levels=1
+					}
+					country={
+						country="c:POL"
+						levels=16
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+					country={
+						country="c:USA"
+						levels=1
+					}
+					country={
+						country="c:POL"
+						levels=5
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_sulfur_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+					country={
+						country="c:LIT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+		}
+	}
+	s:STATE_WEST_PRUSSIA={
+		region_state:POL={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_fishing_wharf"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_PRUSSIA"
+					}
+					country={
+						country="c:POL"
+						levels=5
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+					country={
+						country="c:LIT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_PRUSSIA"
+					}
+					country={
+						country="c:MIN"
+						levels=1
+					}
+					country={
+						country="c:POL"
+						levels=10
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=8
+						region="STATE_GREATER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=6
+						region="STATE_EAST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=3
+						region="STATE_POSEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=2
+						region="STATE_MAZOVIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_PRUSSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=5
+						region="STATE_WEST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_sulfur_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_naval_base"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_power_of_the_purse" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_company_william_cramp"
+						country="c:USA"
+						levels=1
+						region="STATE_PENNSYLVANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					country={
+						country="c:POL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_PRUSSIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=5
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_shipyard"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_complex_shipbuilding" }
+			}
+		}
+		region_state:PRU={
+		}
+	}
+	s:STATE_EAST_PRUSSIA={
+		region_state:PRU={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:PRU"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					country={
+						country="c:PRU"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+		}
+		region_state:POL={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=7
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					country={
+						country="c:POL"
+						levels=10
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_rye_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_potatoes" "pm_tools" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_basic_port" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_PRUSSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_disabled_distillery" "pm_manual_dough_processing" }
+			}
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_PRUSSIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_muskets" }
+			}
+		}
+	}
+	s:STATE_POSEN={
+		region_state:POL={
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_POSEN"
+					}
+					country={
+						country="c:POL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_manual_dough_processing" "pm_pot_stills" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_POSEN"
+					}
+					country={
+						country="c:POL"
+						levels=13
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_simple_ranch" "pm_standard_fences" "pm_butchering_tools" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+		}
+	}
+	s:STATE_WEST_GALICIA={
+		region_state:POL={
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=7
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_vertical_filing_cabinets" "pm_professional_bureaucrats" "pm_religious_bureaucrats" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					country={
+						country="c:POL"
+						levels=10
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_sheep_farms" "pm_unrefrigerated" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=18
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_secular_academia" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=9
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=4
+						region="STATE_EAST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=2
+						region="STATE_WEST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
+			}
+			create_building={
+				building="building_paper_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_automation_disabled" "pm_sulfite_pulping" }
+			}
+		}
+	}
+	s:STATE_EAST_GALICIA={
+		region_state:POL={
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_religious_bureaucrats" "pm_professional_bureaucrats" "pm_simple_organization" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+					country={
+						country="c:MIN"
+						levels=1
+					}
+					country={
+						country="c:POL"
+						levels=8
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_sheep_farms" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:POL"
+						levels=9
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_manual_dough_processing" "pm_sweeteners" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_GALICIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_company_basic_forestry"
+						country="c:USA"
+						levels=1
+						region="STATE_PENNSYLVANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_building_logging_camp" "pm_no_hardwood" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=3
+						region="STATE_GREATER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:USA"
+						levels=1
+						region="STATE_NEW_YORK"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=2
+						region="STATE_EAST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_WEST_GALICIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_LESSER_POLAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_EAST_PRUSSIA"
+					}
+					country={
+						country="c:POL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_no_passenger_trains" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:POL"
+						levels=1
+						region="STATE_GREATER_POLAND"
+					}
+					country={
+						country="c:POL"
+						levels=1
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_BREST"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
 			}
 		}
 	}
@@ -788,16 +2423,110 @@
 				activate_production_methods={ "pm_wooden_buildings" }
 			}
 			create_building={
-				building="building_trade_center"
+				building="building_iron_mine"
 				add_ownership={
 					building={
-						type="building_financial_district"
+						type="building_iron_mine"
 						country="c:HUN"
-						levels=3
+						levels=1
 						region="STATE_CENTRAL_HUNGARY"
 					}
 				}
 				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_food_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_manual_dough_processing" "pm_pot_stills" }
+			}
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=10
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=2
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_BEKES"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=2
+						region="STATE_CENTRAL_HUNGARY"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=5
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_tooling_workshop"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_crude_tools" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
 			}
 			create_building={
 				building="building_university"
@@ -808,96 +2537,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" }
-			}
-			create_building={
-				building="building_iron_mine"
-				add_ownership={
-					building={
-						type="building_iron_mine"
-						country="c:HUN"
-						levels=1
-						region="STATE_CENTRAL_HUNGARY"
-					}
-					building={
-						type="building_financial_district"
-						country="c:HUN"
-						levels=1
-						region="STATE_CENTRAL_HUNGARY"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_food_industry"
-				add_ownership={
-					building={
-						type="building_food_industry"
-						country="c:HUN"
-						levels=2
-						region="STATE_CENTRAL_HUNGARY"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_pot_stills" "pm_manual_dough_processing"  }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=2
-						region="STATE_CENTRAL_HUNGARY"
-					}
-					building={
-						type="building_manor_house"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_vineyard"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=1
-						region="STATE_CENTRAL_HUNGARY"
-					}
-					building={
-						type="building_vineyard"
-						country="c:HUN"
-						levels=2
-						region="STATE_CENTRAL_HUNGARY"
-					}
-					building={
-						type="building_manor_house"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=3
-						region="STATE_CENTRAL_HUNGARY"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
 	}
@@ -909,12 +2549,42 @@
 					building={
 						type="building_manor_house"
 						country="c:HUN"
-						levels=2
+						levels=6
+						region="STATE_BEKES"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=3
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_RUTHENIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_BANAT"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
 						region="STATE_BEKES"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -925,83 +2595,91 @@
 						levels=2
 						region="STATE_BEKES"
 					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_DELVIDEK"
+					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
 	}
 	s:STATE_TRANSDANUBIA={
 		region_state:HUN={
 			create_building={
-				building="building_food_industry"
-				add_ownership={
-					building={
-						type="building_food_industry"
-						country="c:HUN"
-						levels=2
-						region="STATE_TRANSDANUBIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_pot_stills" "pm_manual_dough_processing"  }
-			}
-			create_building={
-				building="building_vineyard"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=1
-						region="STATE_TRANSDANUBIA"
-					}
-					building={
-						type="building_vineyard"
-						country="c:HUN"
-						levels=1
-						region="STATE_TRANSDANUBIA"
-					}
-					building={
-						type="building_manor_house"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=1
-						region="STATE_TRANSDANUBIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
-			}
-			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
 						country="c:HUN"
-						levels=1
+						levels=3
 						region="STATE_TRANSDANUBIA"
 					}
 					building={
-						type="building_manor_house"
-						country="c:AUS"
+						type="building_financial_district"
+						country="c:HUN"
 						levels=2
-						region="STATE_AUSTRIA"
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_unrefrigerated" "pm_simple_ranch" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_TRANSDANUBIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
 			}
 		}
 	}
@@ -1012,13 +2690,31 @@
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
+						country="c:HUN"
+						levels=3
+						region="STATE_DELVIDEK"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=2
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=3
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=2
+						region="STATE_DELVIDEK"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -1029,9 +2725,45 @@
 						levels=3
 						region="STATE_DELVIDEK"
 					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_DELVIDEK"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_BEKES"
+					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_saw_mills" "pm_no_equipment" "pm_hardwood" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
 			}
 		}
 	}
@@ -1042,16 +2774,41 @@
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
-						levels=3
-						region="STATE_AUSTRIA"
+						country="c:HUN"
+						levels=5
+						region="STATE_BANAT"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_SLOVAKIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=6
+						region="STATE_BANAT"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_vineyard"
 				add_ownership={
 					building={
 						type="building_manor_house"
@@ -1061,13 +2818,47 @@
 					}
 					building={
 						type="building_manor_house"
-						country="c:AUS"
-						levels=3
-						region="STATE_AUSTRIA"
+						country="c:HUN"
+						levels=2
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=2
+						region="STATE_TRANSDANUBIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
 			}
 		}
 	}
@@ -1078,71 +2869,407 @@
 				add_ownership={
 					country={
 						country="c:HUN"
-						levels=3
+						levels=1
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
 			}
 			create_building={
-				building="building_vineyard"
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+		}
+		region_state:HRE={
+			create_building={
+				building="building_wheat_farm"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:HUN"
+						country="c:HRE"
 						levels=1
-						region="STATE_CENTRAL_HUNGARY"
+						region="STATE_BAVARIA"
 					}
-				}
-			}
-			create_building={
-				building="building_furniture_manufactory"
-				add_ownership={
 					building={
-						type="building_furniture_manufactory"
-						country="c:HUN"
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
 						levels=1
 						region="STATE_SLOVAKIA"
 					}
 					building={
-						type="building_financial_district"
-						country="c:AUS"
+						type="building_manor_house"
+						country="c:HRE"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_TYROL"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_lathe" "pm_luxury_furniture" "pm_automation_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:AUS"
+						country="c:HRE"
+						levels=1
+						region="STATE_MORAVIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_road_carts" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_iron_mine" }
+			}
+			create_building={
+				building="building_arms_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LETHANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_muskets" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_textile_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					country={
+						country="c:HRE"
+						levels=16
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ALPS"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_looms" "pm_no_luxury_clothes" "pm_handsewn_clothes" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=4
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_MISNIENSKA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_SCHWAB"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=2
+						region="STATE_LAUSITZ"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_TYROL"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
+			}
+			create_building={
+				building="building_furniture_manufactory"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_SLOVAKIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_OSTFALEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=4
+						region="STATE_SCHWAB"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_UPPER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_NORDGAU"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_HOLSTEIN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=2
+						region="STATE_MORAVIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_WEST_FRANKEN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_ENGERN"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=3
+						region="STATE_WARTHELAND"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_WESTPHALIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LAUSITZ"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_NORDMARK"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
 						levels=1
 						region="STATE_AUSTRIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "pm_automation_disabled" "pm_no_luxuries" "pm_handcrafted_furniture" }
 			}
 			create_building={
-				building="building_wheat_farm"
+				building="building_food_industry"
 				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:HUN"
-						levels=2
-						region="STATE_TRANSDANUBIA"
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_POMERANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_sweeteners" "pm_manual_dough_processing" "pm_disabled_canning" "pm_disabled_distillery" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_MISNIENSKA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_rail_transport_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_atmospheric_engine_pump_building_coal_mine" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_LOWER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_artillery_foundry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_SLOVAKIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_cannons" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_BOHEMIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_glassworks"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HRE"
+						levels=1
+						region="STATE_UPPER_SILESIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_manual_glassblowing" "pm_forest_glass" "pm_disabled_ceramics" }
 			}
 		}
 	}
 	s:STATE_RUTHENIA={
+		region_state:HUN={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+		}
+	}
+	s:STATE_SOUTHERN_TRANSYLVANIA={
 		region_state:HUN={
 			create_building={
 				building="building_wheat_farm"
@@ -1150,116 +3277,180 @@
 					building={
 						type="building_manor_house"
 						country="c:HUN"
+						levels=2
+						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
 						levels=1
 						region="STATE_TRANSDANUBIA"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:HUN"
-						levels=3
-						region="STATE_RUTHENIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_hardwood" "pm_simple_forestry" "pm_no_equipment" "pm_road_carts"  }
-			}
-		}
-	}
-	s:STATE_SOUTHERN_TRANSYLVANIA={
-		region_state:TRS={
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:TRS"
+						country="c:HUN"
 						levels=1
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=2
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=2
 						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_BANAT"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
 			}
 			create_building={
 				building="building_silk_plantation"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
+						country="c:HUN"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_SOUTHERN_TRANSYLVANIA"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "default_building_silk_plantation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_vineyard"
-				add_ownership={
 					building={
-						type="building_manor_house"
-						country="c:TRS"
+						type="building_financial_district"
+						country="c:HUN"
 						levels=1
+						region="STATE_BANAT"
+					}
+					building={
+						type="building_company_basic_silk_and_dye"
+						country="c:HUN"
+						levels=5
 						region="STATE_SOUTHERN_TRANSYLVANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
+				activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" }
 			}
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
-						type="building_logging_camp"
-						country="c:TRS"
-						levels=3
-						region="STATE_SOUTHERN_TRANSYLVANIA"
-					}
-					building={
 						type="building_financial_district"
-						country="c:TRS"
-						levels=2
+						country="c:HUN"
+						levels=1
 						region="STATE_SOUTHERN_TRANSYLVANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_saw_mills"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
+				activate_production_methods={ "pm_saw_mills" "pm_road_carts" "pm_no_equipment" "pm_no_hardwood" }
 			}
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_iron_mine"
-						country="c:TRS"
+						country="c:HUN"
 						levels=1
+						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=2
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_NORTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=4
 						region="STATE_SOUTHERN_TRANSYLVANIA"
 					}
 					building={
 						type="building_financial_district"
-						country="c:AUS"
+						country="c:HUN"
+						levels=2
+						region="STATE_CENTRAL_HUNGARY"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_SOUTHERN_TRANSYLVANIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_RUTHENIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_BEKES"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_SLOVAKIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
 			}
-		}
-	}
-	s:STATE_NORTHERN_TRANSYLVANIA={
-		region_state:TRS={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:TRS"
+						country="c:HUN"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
+			}
+		}
+	}
+	s:STATE_NORTHERN_TRANSYLVANIA={
+		region_state:HUN={
+			create_building={
+				building="building_government_administration"
+				add_ownership={
+					country={
+						country="c:HUN"
 						levels=2
 					}
 				}
@@ -1267,111 +3458,85 @@
 				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" }
 			}
 			create_building={
-				building="building_furniture_manufactory"
-				add_ownership={
-					building={
-						type="building_financial_district"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_handcrafted_furniture"  "pm_automation_disabled" "pm_no_luxuries" }
-			}
-			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
 						type="building_logging_camp"
-						country="c:TRS"
+						country="c:HUN"
 						levels=1
 						region="STATE_NORTHERN_TRANSYLVANIA"
 					}
 					building={
 						type="building_financial_district"
-						country="c:AUS"
-						levels=2
-						region="STATE_AUSTRIA"
+						country="c:HUN"
+						levels=1
+						region="STATE_NORTHERN_TRANSYLVANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_hardwood" "pm_simple_forestry" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_road_carts" "pm_hardwood" "pm_no_equipment" "pm_simple_forestry" }
 			}
 			create_building={
 				building="building_wheat_farm"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
+						country="c:HUN"
+						levels=7
+						region="STATE_NORTHERN_TRANSYLVANIA"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=3
+						region="STATE_CENTRAL_HUNGARY"
+					}
 					building={
 						type="building_manor_house"
-						country="c:AUS"
+						country="c:HUN"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_BANAT"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-		}
-	}
-	s:STATE_BUKOVINA={
-		region_state:AUS={
-			create_building={
-				building="building_wheat_farm"
-				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:AUS"
+						country="c:HUN"
 						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_BEKES"
 					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:HUN"
+						levels=1
+						region="STATE_NORTHERN_TRANSYLVANIA"
+					}
 					building={
 						type="building_manor_house"
-						country="c:AUS"
+						country="c:HUN"
 						levels=2
-						region="STATE_AUSTRIA"
+						region="STATE_TRANSDANUBIA"
+					}
+					building={
+						type="building_manor_house"
+						country="c:HUN"
+						levels=1
+						region="STATE_CENTRAL_HUNGARY"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_simple_farming" "pm_citrus_orchards" "pm_tools_disabled" }
 			}
 			create_building={
-				building="building_logging_camp"
+				building="building_livestock_ranch"
 				add_ownership={
 					building={
-						type="building_financial_district"
-						country="c:AUS"
+						type="building_manor_house"
+						country="c:HUN"
 						levels=1
-						region="STATE_BUKOVINA"
-					}
-					building={
-						type="building_financial_district"
-						country="c:AUS"
-						levels=1
-						region="STATE_AUSTRIA"
+						region="STATE_NORTHERN_TRANSYLVANIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 	}
@@ -1388,26 +3553,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
-			}
-			create_building={
-				building="building_vineyard"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MOL"
-						levels=1
-						region="STATE_MOLDAVIA"
-					}
-					building={
-						type="building_vineyard"
-						country="c:MOL"
-						levels=1
-						region="STATE_MOLDAVIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_citrus_orchards" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -1420,7 +3566,7 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_logging_camp"
@@ -1433,175 +3579,479 @@
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_hardwood" "pm_road_carts" "pm_no_equipment" "pm_saw_mills" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=3
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
+			}
+		}
+	}
+	s:STATE_BUKOVINA={
+		region_state:MOL={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
 			}
 		}
 	}
 	s:STATE_WALLACHIA={
-		region_state:WAL={
+		region_state:BUL={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_forestry" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+		}
+	}
+	s:STATE_BESSARABIA={
+		region_state:MOL={
+			create_building={
+				building="building_fishing_wharf"
+				add_ownership={
+					building={
+						type="building_fishing_wharf"
+						country="c:MOL"
+						levels=1
+						region="STATE_BESSARABIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated" }
+			}
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_port"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_anchorage" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
+			}
+			create_building={
+				building="building_university"
+				add_ownership={
+					country={
+						country="c:MOL"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
+			}
+		}
+	}
+	s:STATE_PODLASKIE={
+		region_state:LIT={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:LIT"
+						levels=2
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_wooden_buildings" }
+			}
+			create_building={
+				building="building_motor_industry"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_PODLASKIE"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_BREST"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_art_academy"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
+			}
+			create_building={
+				building="building_coal_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_VOLHYNIA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_iron_mine"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=2
+						region="STATE_MOGILEV"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_PODLASKIE"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_PODLASKIE"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_BREST"
+					}
+					building={
+						type="building_company_basic_wine_and_fruit"
+						country="c:LIT"
+						levels=2
+						region="STATE_KALVARIJA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_steam_rail_transport" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KAUNAS"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" }
+			}
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:WAL"
-						levels=1
+						country="c:LIT"
+						levels=2
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_religious_bureaucrats" "pm_hereditary_bureaucrats" "pm_horizontal_drawer_cabinets" }
+				activate_production_methods={ "pm_religious_bureaucrats" "pm_professional_bureaucrats" "pm_horizontal_drawer_cabinets" }
 			}
 			create_building={
-				building="building_food_industry"
+				building="building_university"
 				add_ownership={
-					building={
-						type="building_food_industry"
-						country="c:WAL"
+					country={
+						country="c:LIT"
 						levels=1
-						region="STATE_WALLACHIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_bakery" "pm_disabled_canning" "pm_disabled_distillery" "pm_manual_dough_processing"  }
+				activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" "pm_freedom_of_movement_no_effect" }
+			}
+		}
+	}
+	s:STATE_KALVARIJA={
+		region_state:LIT={
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:LIT"
+						levels=1
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_KAUNAS"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_unrefrigerated" "pm_simple_ranch" "pm_standard_fences" "pm_slaughterhouses" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=2
+						region="STATE_KIEV"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_BREST"
+					}
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=2
+						region="STATE_KAUNAS"
+					}
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=1
+						region="STATE_VOLHYNIA"
+					}
+					building={
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KALVARIJA"
+					}
+					building={
+						type="building_company_basic_wine_and_fruit"
+						country="c:LIT"
+						levels=5
+						region="STATE_KALVARIJA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts" }
 			}
 			create_building={
 				building="building_wheat_farm"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:WAL"
-						levels=14
-						region="STATE_WALLACHIA"
+						country="c:LIT"
+						levels=1
+						region="STATE_MOGILEV"
+					}
+					building={
+						type="building_manor_house"
+						country="c:LIT"
+						levels=3
+						region="STATE_KIEV"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_farming" "pm_no_secondary" "pm_tools_disabled"  }
+				activate_production_methods={ "pm_citrus_orchards" "pm_tools" "pm_soil_enriching_farming" }
 			}
 			create_building={
-				building="building_silk_plantation"
+				building="building_iron_mine"
 				add_ownership={
 					building={
-						type="building_silk_plantation"
-						country="c:WAL"
-						levels=2
-						region="STATE_WALLACHIA"
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_silk_plantation" "pm_road_carts"  }
+				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
 			}
 			create_building={
-				building="building_vineyard"
+				building="building_art_academy"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:WAL"
-						levels=2
-						region="STATE_WALLACHIA"
-					}
-					building={
-						type="building_vineyard"
-						country="c:WAL"
+						country="c:LIT"
 						levels=1
-						region="STATE_WALLACHIA"
+						region="STATE_VOLHYNIA"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
+				activate_production_methods={ "pm_traditional_art" "pm_traditional_patronage" "pm_freedom_of_movement_no_effect" }
 			}
 			create_building={
 				building="building_coal_mine"
 				add_ownership={
 					building={
-						type="building_coal_mine"
-						country="c:WAL"
-						levels=3
-						region="STATE_WALLACHIA"
+						type="building_financial_district"
+						country="c:LIT"
+						levels=1
+						region="STATE_KAUNAS"
 					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_rail_transport_mine" }
+			}
+			create_building={
+				building="building_railway"
+				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:WAL"
+						country="c:LIT"
 						levels=1
-						region="STATE_WALLACHIA"
+						region="STATE_KIEV"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
+				activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" }
 			}
 			create_building={
-				building="building_sulfur_mine"
+				building="building_steel_mill"
 				add_ownership={
-					building={
-						type="building_sulfur_mine"
-						country="c:WAL"
-						levels=1
-						region="STATE_WALLACHIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_picks_and_shovels_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:WAL"
-						levels=9
-						region="STATE_WALLACHIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:WAL"
-						levels=3
-						region="STATE_WALLACHIA"
-					}
 					building={
 						type="building_financial_district"
-						country="c:WAL"
-						levels=2
-						region="STATE_WALLACHIA"
+						country="c:LIT"
+						levels=1
+						region="STATE_KIEV"
 					}
 				}
 				reserves=1
-				activate_production_methods={ "pm_simple_forestry" "pm_hardwood" "pm_no_equipment" "pm_road_carts"  }
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_barrack"
+				add_ownership={
+				}
+				reserves=1
+				activate_production_methods={ "pm_no_organization" }
 			}
 		}
 	}
-	s:STATE_BESSARABIA={
-		region_state:RUS={
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					building={
-						type="building_fishing_wharf"
-						country="c:RUS"
-						levels=1
-						region="STATE_BESSARABIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_simple_fishing" "pm_unrefrigerated"  }
-			}
-			create_building={
-				building="building_vineyard"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:RUS"
-						levels=1
-						region="STATE_BESSARABIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
-			}
+	s:STATE_CHELM={
+		region_state:POL={
+		}
+	}
+	s:STATE_WRATISLAVIA={
+		region_state:POL={
 		}
 	}
 }

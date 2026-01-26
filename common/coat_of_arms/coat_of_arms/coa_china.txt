@@ -1,0 +1,740 @@
+#华夏帝国
+MANE = {
+    pattern = "MANE01.dds"
+    color1 = "red"
+    color2 = "burgundy_burgundy"
+    color3 = "white"
+
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        instance = { scale = { @[4/5] @[4/5] } position = { @[1/2] @[1/2] } }
+        color1 = "white"
+        color2 = "white"
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        instance = { scale = { @[3/5] @[3/5] } position = { 0.45 @[1/2] } }
+        color1 = "red"
+        color2 = "white"
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        instance = { scale = { @[1/2] @[1/2] } position = { 0.45 @[1/2] } }
+        color1 = "yellow"
+        color2 = "white"
+    }
+}
+MANE_2 = {
+    pattern = "MANE01.dds"
+    color1 = "red_dark"
+    color2 = "red_dark"
+    color3 = "red_dark"
+
+    colored_emblem = {
+        texture = "ce_ch_star_moon.dds"
+        instance = { scale = { @[4/5] @[4/5] } position = { @[1/2] @[1/2] } }
+        color1 = "yellow"
+        color2 = "yellow"
+    }
+}
+MANE_4 = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "test1.dds"
+        color1 = "yellow"
+        color2 = "red"
+        instance = { position = { 0.50 0.53 } scale = { 1 1 } }
+    }
+}
+MANE_han = {
+    pattern = "pattern_solid.tga"
+    color1 = "grey"
+    color2 = "grey"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "tokugawa_green"
+        color2 = "tokugawa_green"
+        instance = { scale = {1 1} position = {0.45 0.5}  }
+    }
+    colored_emblem = {
+        texture = "ce_laurel_circled.dds"
+        color1 = "white"
+        instance = { scale = {0.85 0.86} position = {0.225 0.5}  }
+    }
+    colored_emblem = {
+        texture = "ce_star_05_pinwheeled.dds"
+        color1 = "white"
+        instance = { scale = {0.45 0.45} position = {0.225 0.5}  }
+    }
+    colored_emblem = {
+        texture = "ce_toungoo_bird.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = {1 1} position = {0.7 0.5}  }
+    }
+}
+MANE_han_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_stripes_02_center.dds"
+        color1 = "tokugawa_green"
+        color2 = "tokugawa_green"
+        instance = { rotation = 0 scale = {1 1}   }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { rotation = 0 scale = {0.5 0.5}   }
+    }
+    colored_emblem = {
+        texture = "ce_star_05_morocco.dds"
+        color1 = "tokugawa_green"
+        instance = { scale = {0.5 0.5} }
+    }
+}
+MANE_han_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = "yellow_dark"
+    color2 = "yellow_dark"
+
+    colored_emblem = {
+        texture = "ce_tricolor_thick.dds"
+        color1 = "white"
+        color2 = "yellow_dark"
+        instance = { rotation = 0 scale = {1 1}   }
+    }
+    colored_emblem = {
+        texture = "ce_christian_cross_1.dds"
+        color1 = "yellow_dark"
+        color2 = "yellow_dark"
+        instance = { rotation = 0 scale = {1 1}   }
+    }
+}
+MANE_han_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_bicolor_right.dds"
+        color1 = "white"
+        color2 = "yellow_dark"
+        instance = { rotation = 0 scale = {1 1} }
+    }
+    colored_emblem = {
+        texture = "ce_cp_2.dds"
+        color1 = "black"
+        color2 = "black"
+        instance = { rotation = 0 scale = {@[1/2] 0.75} position = {0.25 0.5} }
+    }
+}
+MANE_han_fascist = {
+    pattern = "pattern_solid.tga"
+    color1 = "grey"
+    color2 = "grey"
+
+    colored_emblem = {
+        texture = "ce_saltire_fimbriated_02.dds"
+        color1 = "white"
+        color2 = "yellow_dark"
+        color3 = "yellow_dark"
+        instance = { rotation = 0 scale = {1 1} }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "white"
+        instance = { rotation = 0 scale = {0.75 0.75} }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle_outline.dds"
+        color1 = "yellow_dark"
+        instance = { rotation = 0 scale = {0.75 0.75} }
+    }
+    colored_emblem = {
+        texture = "ce_eagle_02.dds"
+        color1 = "black"
+        instance = { rotation = 0 scale = {0.7 0.7} position = {0.5 0.52} }
+    }
+}
+MANE_min = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{115 136 193}
+    color2 = rgb{115 136 193}
+
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "red_dark"
+        color2 = "red_dark"
+        instance = { scale = {1 1} position = {0.35 0.5}  }
+    }
+    colored_emblem = {
+        texture = "ce_cross_chi_1.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = {1 1} position = {0.35 0.45}  }
+    }
+    colored_emblem = {
+        texture = "pb_center_06.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = {0.5 0.75} position = {0.8 0.7} }
+    }
+}
+MANE_min_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{115 136 193}
+    color2 = rgb{115 136 193}
+
+    colored_emblem = {
+        texture = "ce_flower_british_columbia.dds"
+        color1 = "white"
+        color2 = "yellow"
+        instance = { rotation = 0 scale = {1 1} position = {0.5 0.4} }
+    }
+}
+MANE_min_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = "yellow"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_korea_pc.dds"
+        color1 = "blue_light"
+        color2 = "blue_light"
+        instance = { rotation = 0 scale = {1 1}   }
+    }
+    colored_emblem = {
+        texture = "ce_rujia.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { rotation = 0 scale = {0.5 0.5} position = {0.41 0.5} }
+    }
+}
+MANE_min_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_hammer_sickle_star_wreath.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { rotation = 0 scale = {0.6 0.6} position = {0.25 0.5} }
+    }
+    colored_emblem = {
+        texture = "ce_canton.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { scale = {1 1} position = {1 0.5} }
+    }
+    colored_emblem = {
+        texture = "ce_canton.dds"
+        color1 = "blue_light"
+        color2 = "blue_light"
+        instance = { scale = {1 1} position = {1 1} }
+    }
+}
+MANE_min_fascist = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_cross_england_fimbriated.dds"
+        color1 = "european_blue"
+        color2 = "white"
+        instance = { rotation = 0 scale = {1 1} }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { rotation = 0 scale = {0.75 0.75} }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle_outline.dds"
+        color1 = "european_blue"
+        color2 = "european_blue"
+        instance = { rotation = 0 scale = {0.75 0.75} }
+    }
+    colored_emblem = {
+        texture = "ce_arrow_cross.dds"
+        color1 = "black"
+        color2 = "black"
+        instance = { rotation = 0 scale = {0.75 0.75} }
+    }
+}
+MANE_mgl = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{115 136 193}
+    color2 = rgb{115 136 193}
+
+    colored_emblem = {
+        texture = "ce_mane.dds"
+        color1 = "yellow_dark"
+        color2 = "white"
+        color3 = "red"
+        instance = { scale = {1 1} position = {0.5 0.5}  }
+    }
+    textured_emblem = {
+        texture = "noname_1.dds"
+        instance = { scale = {1 1} position = {0.5 0.5}  }
+    }
+}
+MANE_mgl_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_hun_stripes.dds"
+        color1 = "red"
+        instance = { rotation = 180 scale = {1 1} position = {0.5 0.5} }
+    }
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "blue_light"
+        instance = { rotation = 0 scale = {1 1} position = {0.5 0.5} }
+    }
+    colored_emblem = {
+        texture = "chi_min_1.dds"
+        color1 = "yellow_dark"
+        instance = { rotation = 0 scale = {1.2 1.2} position = {0.25 0.5} }
+    }
+}
+MANE_mgl_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{148 83 5}
+    color2 = rgb{148 83 5}
+
+    colored_emblem = {
+        texture = "ce_sun_chuvash.dds"
+        color1 = rgb{0 103 107}
+        color2 = rgb{0 103 107}
+        instance = { rotation = 0 scale = {0.85 0.85} position = {0.5 0.5} }
+    }
+}
+MANE_mgl_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_stripes_02_bottom_karelia.dds"
+        color1 = "white"
+        color2 = "white"
+        color3 = "yellow"
+        instance = { rotation = 0 position = {0.5 0.5} }
+    }
+    colored_emblem = {
+        texture = "ce_hammer_hoe.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { scale = {0.75 0.75} position = {0.5 0.35} }
+    }
+}
+MANE_mgl_fascist = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{16 54 106}
+    color2 = rgb{16 54 106}
+
+    colored_emblem = {
+        texture = "ce_stars_chi_2.dds"
+        color1 = "yellow_dark"
+        color2 = "white"
+        color3 = "yellow_light"
+        instance = { rotation = 0 scale = {1 1} }
+    }
+}
+
+#玄苍帝国（蒙古）
+MGL = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+
+    textured_emblem = {
+        texture = "MGL_1.dds"
+    }
+}
+MGL_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{128 128 168}
+
+    colored_emblem = {
+        texture = "ce_frame_circle_per_fess.dds"
+        color1 = "white"
+        color2 = "yellow_dark"
+        color3 = "blue_light"
+        instance = { rotation = 90 scale = { 0.6 1.2 } position = { 0.5 0.5 } }
+    }
+
+    colored_emblem = {
+        texture = "pb_center_07.dds"
+        color1 = "white"
+        instance = { scale = { @[2/3] 1 } position = { 0.5 0.5 } }
+    }
+}
+MGL_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    textured_emblem = {
+        texture = "MGL_3.dds"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+MGL_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{30 10 0}
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = rgb{200 200 0}
+        instance = { scale = { 1 1 } position = { 1 0.5 }  }
+    }
+    colored_emblem = {
+        texture = "ce_hammer_12.dds"
+        color1 = rgb{65 153 139 }
+        instance = { scale = { 0.75 0.75 } position = { 0.5 0.5 }  }
+    }
+}
+MGL_fascist = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "red"
+        instance = { scale = { 1 1 } position = { 0.375 0.5 }  }
+    }
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "DDR_green"
+        instance = { scale = { 1 1 } position = { 1.125 0.5 }  }
+    }
+    colored_emblem = {
+        texture = "ce_three_arrows_square.dds"
+        color1 = "black"
+        instance = { scale = { 0.75 0.75 } position = { 0.5 0.5 }  }
+    }
+}
+
+#汉川共和国（陈汉）
+PXK = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "yellow"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_bicolor_bottom.dds"
+        color1 = "yellow"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_bicolor_top.dds"
+        color1 = "red_dark"
+        instance = { scale = { 1 1 } position = { 0.5 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_dragon_chi.dds"
+        color1 = "white"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_border_thin.dds"
+        color1 = "black"
+        instance = { scale = { 1.5 1 } position = { 0.6 0.67 } }
+        instance = { scale = { 1.5 1 } position = { 0.6 0.33 } }
+    }
+}
+PXK_republic = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "yellow"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "white"
+        instance = { scale = { 1 1.0 } position = { 0.5 0.5 }  }
+    }
+
+    colored_emblem = {
+        texture = "ce_cross_sp_1.dds"
+        color1 = "red_dark"
+        instance = { scale = { 1 1.0 } position = { 0.5 0.5 }  }
+    }
+}
+PXK_theocracy = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = rgb{0 128 128}
+    color2 = rgb{0 128 128}
+
+    colored_emblem = {
+        texture = "ce_dirt_stains.dds"
+        color1 = "red"
+        color2 = "yellow_dark"
+        instance = { scale = { 1 1.0 } position = { 0.5 0.5 }  }
+    }
+
+    colored_emblem = {
+        texture = "ce_crosslet_fitchy.dds"
+        color1 = rgb{ 192 192 192 }
+        instance = { scale = { 0.8 0.9 } position = { 0.5 0.5 }  }
+        #mask = {2}
+    }
+}
+PXK_communist = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "red_dark"
+    color2 = "red_dark"
+
+    colored_emblem = {
+        texture = "ce_cross_germany_war_ensign.dds"
+        color1 = "blue"
+        color2 = "white"
+        instance = { scale = { 1 1.0 } position = { @[2/3] 0.5 }  }
+        instance = { scale = { 1 1.0 } position = { @[-0.2] 0.5 }  }
+    }
+
+    colored_emblem = {
+        texture = "ce_hammer_compass_ddr.dds"
+        color1 = "red_dark"
+        instance = { scale = { 0.5 0.5 } position = { 0.5 0.5 }  }
+        #mask = {2}
+    }
+}
+PXK_fascist = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = rgb{128 128 128}
+    color2 = rgb{128 128 128}
+
+    colored_emblem = {
+        texture = "ce_triangle.dds"
+        color1 = "black"
+        instance = { scale = { @[2/3] @[2/2] } position = { @[1/2] @[5/12] }  }
+    }
+    colored_emblem = {
+        texture = "ce_triangle.dds"
+        color1 = "white"
+        instance = { rotation = 180 scale = { @[2/3] @[2/2] } position = { @[1/2] @[7/12] }  }
+    }
+
+    colored_emblem = {
+        texture = "ce_dragon_chi.dds"
+        color1 = "black"
+        instance = { scale = { 0.95 0.95 } position = { 0.5 0.5 }  }
+        #mask = {2}
+    }
+}
+
+
+#东溟帝国（朱吴）
+MIN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left.dds"
+        color1 = "blue"
+        instance = { position = { 0.5 0.5 } }
+    }
+
+    colored_emblem = {
+        texture = "chi_min_1.dds"
+        color1 = "yellow_dark"
+        instance = { position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "chi_min_2.dds"
+        color1 = "white"
+        instance = { position = { 0.25 0.26 } }
+    }
+    colored_emblem = {
+        texture = "chi_min_3.dds"
+        color1 = "blue"
+        instance = { position = { 0.75 0.74 } }
+    }
+}
+MIN_republic = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = rgb{2 128 168}
+    color2 = rgb{2 128 168}
+
+    colored_emblem = {
+        texture = "ce_bicolor_top.dds"
+        color1 = "european_blue"
+        instance = { scale = {1 1} position = {-0.1 0.4}  }
+        instance = { scale = {1 1} position = {1.1 1.1}  }
+    }
+
+    colored_emblem = {
+        texture = "ce_cross_england.dds"
+        color1 = "red_dark"
+        instance = { position = {0.5 0.5}  }
+    }
+
+    colored_emblem = {
+        texture = "ce_cross_couped_voided.dds"
+        color1 = "white"
+        instance = { scale = {2 2} position = {0.5 0.5}  }
+    }
+    colored_emblem = {
+        texture = "chi_min_1.dds"
+        color1 = "yellow"
+        instance = { scale = {1.5 1.5} position = {0.5 0.5} }
+    }
+}
+MIN_theocracy = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "yellow_dark"
+    color2 = "yellow_dark"
+
+    colored_emblem = {
+        texture = "ce_rujia.dds"
+        color1 = "black"
+        instance = { scale = {0.69 0.71} position = {0.5 0.5}  }
+    }
+
+    colored_emblem = {
+        texture = "ce_rujia.dds"
+        color1 = "white"
+        instance = { scale = {0.68 0.7} position = {0.5 0.5}  }
+    }
+}
+MIN_communist = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "red_dark"
+    color2 = "red_dark"
+
+    colored_emblem = {
+        texture = "ce_hammer_ddr.dds"
+        color1 = "white"
+        instance = { rotation = 315 scale = {1 0.75} position = {0.48 0.5}  }
+    }
+
+    colored_emblem = {
+        texture = "ce_corn_sickle.dds"
+        color1 = "white"
+        instance = { scale = {1 1} position = {0.5 0.5}  }
+    }
+}
+MIN_fascist = {
+    pattern = "pattern_per_saltire.dds"
+    color1 = "blue_light"
+    color2 = "blue_light"
+
+    colored_emblem = {
+        texture = "ce_cross_111.dds"
+        color1 = "black"
+        color2 = "white"
+        instance = { scale = {1 1} position = {0.5 0.5}  }
+    }
+}
+
+#日本南朝
+JPS = {
+    pattern = "pattern_two_stripes_fimbriated.dds"
+    color1 = "white"
+    color2 = "black"
+    color3 = "blue_light"
+
+    colored_emblem = {
+        texture = "ce_chrysanthemum_japan.dds"
+        color1 = "yellow"
+        color2 = "red"
+        instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+    }
+}
+JPS_republic = {
+    pattern = "pattern_vertical_split_01.tga"
+    color1 = "red"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left_third.dds"
+        instance = { position = { @[5/6] @[1/2] } }
+        color1 = "yellow"
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        instance = { scale = { 1.2 1.2 } position = { 0.5 @[1/2] } }
+        color1 = "yellow"
+    }
+    textured_emblem = {
+        texture = "coa_jps_1.dds"
+        instance = { scale = { 0.75 0.75 } position = { 0.5 @[1/2] } }
+    }
+}
+JPS_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    textured_emblem = {
+        texture = "te_jap_com.dds"
+        instance = { scale = { @[4/5] @[4/5] } position = { @[1/2] @[1/2] } }
+    }
+}
+
+#日本北朝
+JPN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = "red"
+        color2 = "red"
+    }
+}
+JPN_monarchy = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_chrysanthemum_japan.dds"
+        color1 = "white"
+        color2 = "black"
+        instance = { scale = { 0.9 0.9 } position = { 0.5 0.5 } }
+    }
+}
+JPN_shogunate = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    colored_emblem = {
+        texture = "ce_tricolor_thick.dds"
+        color1 = "black"
+        color2 = "white"
+    }
+    textured_emblem = {
+        texture = "coa_jpn_1.dds"
+        instance = { scale = { @[3/5] @[3/5] } position = { @[1/2] @[1/2] } }
+    }
+}
+JPN_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    textured_emblem = {
+        texture = "JPN_3.dds"
+    }
+}
+JPN_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    textured_emblem = {
+        texture = "JPN.dds"
+    }
+}

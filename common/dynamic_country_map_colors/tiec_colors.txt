@@ -1,0 +1,17 @@
+SPA_MEX = {
+    color = hsv360{ 38  97  83 }
+    possible = {
+        exists = c:MEX
+        THIS = c:MEX
+        has_modifier = return_of_spain
+    }
+}
+mexican_empire = {
+    color = "mexican_empire_green"
+    possible = {
+        exists = c:MEX
+        THIS = c:MEX
+        has_law = law_type:law_monarchy
+        NOT = { has_modifier = return_of_spain }
+    }
+}

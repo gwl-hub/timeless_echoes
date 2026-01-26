@@ -1,0 +1,818 @@
+﻿ANL = {
+    pattern = "pattern_solid.tga"
+    color1 = "green"
+    color2 = "white"
+    color3 = "yellow"
+
+    textured_emblem = {
+        texture = "ANL.dds"
+    }
+}
+
+CAS = { # Castile
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "white"
+    color3 = "yellow"
+    color4 = "purple"
+    color5 = "blue"
+
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = color3
+        color2 = color5
+        instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+    }
+}
+CAS_theocracy = {
+    pattern = "pattern_vertical_split_01.tga"
+    color1 = "yellow"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_durrani_1.dds"
+        color1 = "green"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_santiago.dds"
+        color1 = "red"
+        color2 = "black"
+        mask = { 1 }
+        instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_santiago.dds"
+        color1 = "black"
+        mask = { 2 }
+        instance = { scale = { 0.8 0.8 } position = { 0.5 0.5 } }
+    }
+}
+
+CAT = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_stripes_9.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+    }
+}
+CAT_coa = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_stripes_9.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { rotation = 90 }
+    }
+}
+CAT_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+    color3 = "blue"
+    color4 = "white"
+
+    colored_emblem = {
+        texture = "ce_stripes_9.dds"
+        color1 = color2
+        color2 = color2
+    }
+    colored_emblem = {
+        texture = "ce_rhombus.dds"
+        color1 = color3
+        color2 = color3
+        instance = { position = { 0 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_star_05.dds"
+        color1 = color4
+        color2 = color4
+        instance = { position = { 0.175 0.5 } scale = { 0.4 0.4 } }
+    }
+}
+CAT_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+    color3 = "yellow"
+    color4 = "red"
+
+    colored_emblem = {
+        texture = "ce_stripes_9.dds"
+        color1 = color2
+        color2 = color2
+    }
+    colored_emblem = {
+        texture = "ce_rhombus.dds"
+        color1 = color3
+        color2 = color3
+        instance = { position = { 0 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_star_05.dds"
+        color1 = color4
+        color2 = color4
+        instance = { position = { 0.175 0.5 } scale = { 0.4 0.4 } }
+    }
+}
+
+DEN = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_lion_singa.dds"
+        color1 = yellow
+        color2 = red
+        color3 = black
+        instance = { position = { 0.7 0.65 } }
+    }
+
+    colored_emblem = {
+        texture = "ce_zions_half_sun.dds"
+        color1 = yellow
+        instance = { scale = { 0.5 0.74 } position = { 0.25 0.3 } }
+    }
+
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = yellow
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.3 } }
+    }
+}
+
+EGY = {
+    pattern = "pattern_solid.tga"
+    color1 = "purple"
+    color2 = "purple"
+
+    colored_emblem = {
+        texture = "ce_egypt_aten_sun.dds"
+        color1 = "yellow"
+        color2 = "white"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+EGY_islam = { # Egypt
+    # 1923-58
+
+    pattern = "pattern_solid.tga"
+    color1 = "green"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_crescent.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.8 0.8 } position = { 0.45 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_star_05.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.14 0.3 } rotation = -270 position = { 0.70 0.5 } }
+        instance = { scale = { 0.2 0.2 } position = { 0.55 0.38 } }
+        instance = { scale = { 0.2 -0.2 } position = { 0.55 0.62 } }
+    }
+}
+EGY_absolute_monarchy = {
+    # Late 19th c. design - Starting flag
+
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_crescent.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.45 0.45 } position = { 0.2 0.28 } }
+        instance = { scale = { 0.45 0.45 } position = { 0.2 0.72 } }
+        instance = { scale = { 0.45 0.45 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_star_06.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.22 0.22 } position = { 0.3 0.28 } }
+        instance = { scale = { 0.22 0.22 } position = { 0.3 0.72 } }
+        instance = { scale = { 0.22 0.22 } position = { 0.6 0.5 } }
+    }
+}
+EGY_republic = {
+
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_tricolor_horizontal.dds"
+        color1 = "white"
+        color2 = "black"
+    }
+}
+EGY_dictatorship = {
+    # 1958 revolution
+
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+
+    colored_emblem = {
+        texture = "ce_tricolor_horizontal.dds"
+        color1 = "white"
+        color2 = "black"
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = "grey"
+        color2 = "grey"
+        instance = { scale = { 0.24 0.24 } position = { 0.395 0.73 } }
+        instance = { scale = { 0.24 0.24 } position = { 0.605 0.73 } }
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.2 0.2 } position = { 0.39 0.725 } }
+        instance = { scale = { 0.2 0.2 } position = { 0.60 0.725 } }
+    }
+    colored_emblem = {
+        texture = "ce_eagle.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        color3 = "red"
+        instance = { scale = { 0.9 0.9 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = "green"
+        color2 = "green"
+        instance = { scale = { 0.35 0.35 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_crescent.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.14 0.30 } rotation = 270 position = { 0.5 0.52 } }
+    }
+    colored_emblem = {
+        texture = "ce_star_05.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.06 0.06 } position = { 0.5 0.44 } }
+        instance = { scale = { 0.06 0.06 } position = { 0.48 0.49 } }
+        instance = { scale = { 0.06 0.06 } position = { 0.52 0.49 } }
+    }
+}
+EGY_subject = {
+    pattern = "pattern_solid.tga"
+    color1 = "green"
+    color2 = "white"
+
+    sub = {
+        parent = "sub_EGY"
+        instance = { scale = { 0.5 0.5 } offset = { 0.5 0.25 }  }
+    }
+}
+EGY_subject_GBR = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.5 } }
+    }
+    sub = {
+        parent = "sub_EGY_early"
+        instance = { scale = { 0.45 0.45 } offset = { 0.525 0.275 }  }
+        color1 = "blue"
+        color2 = "red"
+    }
+}
+
+FIN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "blue"
+
+    colored_emblem = {
+        texture = "ce_waves_latvia.dds"
+        color1 = blue
+        color2 = blue_light
+    }
+    colored_emblem = {
+        texture = "ce_viking_raven_01.dds"
+        color1 = black
+        instance = { scale = { 0.66 0.7 } position = { 0.35 0.35 } }
+    }
+}
+
+GBR = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue_light"
+    colored_emblem = {
+        texture = "ce_bicolor_right.dds"
+        color1 = "black_light"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_england_fimbriated.dds"
+        color1 = "white"
+        color2 = "yellow_dark"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_saltire.dds"
+        color1 = "white"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "green"
+        instance = { scale = { 0.55 0.55 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_frame_circle_outline.dds"
+        color1 = "white"
+        instance = { scale = { 0.6 0.6 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_harp_ireland.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { scale = { 0.5 0.5 } position = { 0.5 0.5 } }
+    }
+}
+GBR_absolute_monarchy = {
+    pattern = "pattern_solid.tga"
+    color1 = "yellow"
+    colored_emblem = {
+        texture = "ce_double_tressure.dds"
+        color1 = "red"
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.25 } }
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_lion_rampant.dds"
+        color1 = "red"
+        color2 = "blue"
+        color3 = "white"
+        instance = { scale = { 0.35 0.35 } position = { 0.25 0.25 } }
+        instance = { scale = { 0.35 0.35 } position = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_per_cross.dds"
+        color1 = "green"
+        instance = {position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_bicolor_bottom.dds"
+        color1 = "white"
+        instance = {position = { 0 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_stripes_04.dds"
+        color1 = "green"
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_dragon_wales.dds"
+        color1 = "red"
+        color2 = "red"
+        color3 = "white"
+        instance = { scale = { 0.625 0.6 } position = { 0.25 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_harp_ireland.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.25 } }
+    }
+}
+GBR_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    colored_emblem = {
+        texture = "ce_cross_england_fimbriated.dds"
+        color1 = "yellow_dark"
+        color2 = "yellow_dark"
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.25 } }
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_eng_cross_thinnest.dds"
+        color1 = "red"
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.25 } }
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_per_cross.dds"
+        color1 = "blue"
+        instance = { position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_saltire_fimbriated_02.dds"
+        color1 = "red"
+        color2 = "white"
+        color3 = "white"
+        instance = { scale = { 0.5 0.5 } position = { 0.25 0.75 } }
+        instance = { scale = { 0.5 0.5 } position = { 0.75 0.25 } }
+    }
+}
+
+GRE = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_cross_england.dds"
+        color1 = color2
+        color2 = color2
+    }
+}
+GRE_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "blue"
+
+    colored_emblem = {
+        texture = "ce_byz_gre.dds"
+        color1 = red_dark
+        color2 = blue
+        color3 = purple
+    }
+    colored_emblem = {
+        texture = "ce_cross_chi_rho_crude_2.dds"
+        color1 = white
+        instance = { scale = { @[4/15] @[2/5] } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_letter_beta.dds"
+        color1 = white
+
+        instance = { position = { @[canton_scale_cross_x/2-0.06] @[canton_scale_cross_y/2-0.05] } scale = { @[-0.3] @[0.3] } } # top left
+        instance = { position = { @[1.06-(canton_scale_cross_x/2)] @[canton_scale_cross_y/2-0.05] } scale = { @[0.3] @[0.3] } } # top right
+        instance = { position = { @[canton_scale_cross_x/2-0.06] @[1.05-(canton_scale_cross_y/2)] } scale = { @[-0.3] @[0.3] } } # bottom left
+        instance = { position = { @[1.06-(canton_scale_cross_x/2)] @[1.05-(canton_scale_cross_y/2)] } scale = { @[0.3] @[0.3] } } # bottom right
+    }
+}
+GRE_absolute_monarchy = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+    color2 = "white"
+    color3 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_cross_england.dds"
+        color1 = color2
+        color2 = color2
+    }
+    colored_emblem = {
+        texture = "ce_crown_simple.dds"
+        color1 = "yellow"
+        color2 = "azure"
+        color3 = "white"
+        instance = { scale = { 0.4 0.4 } position = { 0.5 0.5 } }
+    }
+}
+GRE_fascist = {
+    # EON flag, without the crown in canton
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+
+    colored_emblem = {
+        texture = "ce_cross_england.dds"
+        color1 = "white"
+        color2 = "white"
+    }
+    colored_emblem = {
+        texture = "ce_wreath.dds"
+        color1 = "yellow_dark"
+        color2 = "green"
+        instance = { scale = { 0.66 0.66 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_labrys.dds"
+        color1 = "yellow_dark"
+        color2 = "yellow_dark"
+        instance = { scale = { 0.45 0.45 } position = { 0.5 0.52 } }
+    }
+}
+
+HUN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    colored_emblem = {
+        texture = "ce_hun_stripes.dds"
+        color1 = "red"
+    }
+    colored_emblem = {
+        texture = "ce_hun_1.dds"
+        instance = { scale = { 0.5 1 } position = { 0.75 0.5 } }
+        color1 = "white"
+        color2 = "green_light"
+    }
+}
+
+MEX_SPA_monarchy =  {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    color2 = "red"
+
+    colored_emblem = {
+        texture = "ce_cross_burgundy.dds"
+        color1 = color2
+        color2 = color2
+    }
+}
+
+NOV={
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    textured_emblem = {
+        texture = "NOV.dds"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+NOV_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue_light"
+
+    colored_emblem = {
+        texture = "ce_bicolor_bottom.dds"
+        color1 = "red_dark"
+    }
+    colored_emblem = {
+        texture = "ce_cross_germany_war_ensign.dds"
+        color1 = "white"
+        color2 = "korean_empire_purple"
+    }
+    colored_emblem = {
+        texture = "ce_walknut.dds"
+        color1 = "white"
+
+        instance = { scale = { @[1/2] @[1/2] } position = { @[1/3] @[1/2] } }
+    }
+}
+
+OCC = { # Occitania
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left_third.dds"
+        color1 = "white"
+        instance = { scale = { 1.0 1.0 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_occitan.dds"
+        color1 = "yellow"
+        color2 = "red"
+        color3 = "yellow"
+        instance = { scale = { @[2/3] 1.0 } position = { @[2/3] 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_england.dds"
+        color1 = "blue"
+        color2 = "yellow"
+        instance = { scale = { @[1/3] 1 } position = { @[1/6] 0.5 } rotation = 90 }
+    }
+}
+OCC_subject = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_cross_occitan.dds"
+        color1 = "yellow"
+        color2 = "red"
+        color3 = "yellow"
+        instance = { scale = { 0.75 0.75 } position = { 0.75 0.5 } }
+    }
+}
+
+POL = { # Poland
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    textured_emblem = {
+        texture = "POL.dds"
+    }
+}
+
+POR_union = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "green_light"
+        instance = { scale = { @[2/3] @[1/2] } position = { @[1/6] 0.25 } }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "european_blue"
+        instance = { scale = { @[2/3] @[1/2] } position = { @[5/6] 0.75 } }
+    }
+    textured_emblem = {
+        texture = "te_crown.dds"
+        instance = { scale = { 0.68 0.75 } position = { @[1/3] 0.28 } }
+    }
+    textured_emblem = {
+        texture = "te_coa_portugal.dds"
+        instance = { scale = { 1.0 1.0 } position = { @[1/3] 0.67 } }
+    }
+
+    textured_emblem = {
+        texture = "te_crown_imperial_brazil.dds"
+        instance = { scale = { 0.32 0.32 } position = { @[2/3] 0.25 } }
+    }
+    textured_emblem = {
+        texture = "te_coa_brazil.dds"
+        instance = { scale = { 0.55 0.55 } position = { @[2/3] 0.57 } }
+    }
+    colored_emblem = {
+        texture = "ce_laurel.dds"
+        instance = { scale = { 0.72 0.72 } position = { @[2/3] 0.64 } }
+        color1 = "green"
+        color2 = "red"
+    }
+    colored_emblem = {
+        texture = "ce_laurel_knot.dds"
+        instance = { scale = { 0.20 0.20 } position = { @[2/3] 0.835 } }
+        color1 = "red"
+        color2 = "red"
+    }
+}
+POR = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "red"
+        instance = { scale = { @[2/3] @[1/2] } position = { @[5/6] 0.25 } }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "european_blue"
+        instance = { scale = { @[2/3] @[1/2] } position = { @[1/6] 0.75 } }
+    }
+    textured_emblem = {
+        texture = "ce_fleur_three.dds"
+        instance = { position = { 0.25 0.75 } scale = { @[1/2] @[1/2] } }
+    }
+    colored_emblem = {
+        texture = "ce_shield_portugal.dds"
+        color1 = "blue"
+        color2 = "white"
+        instance = { rotation = 0 scale = { @[1/4] @[1/4] } position = { 0.25 0.25 } }
+        instance = { rotation = 270 scale = { @[1/4] @[1/4] } position = { 0.13 0.25 } }
+        instance = { rotation = 90 scale = { @[1/4] @[1/4] } position = { 0.37 0.25 } }
+        instance = { rotation = 0 scale = { @[1/4] @[1/4] } position = { 0.25 0.1 } }
+        instance = { rotation = 0 scale = { @[1/4] @[1/4] } position = { 0.25 0.4 } }
+    }
+    colored_emblem = {
+        texture = "ce_castle_hamburg.dds"
+        color1 = "yellow"
+        color2 = "blue"
+        color3 = "blue"
+        instance = { scale = { @[1/2] @[1/2] } position = { @[3/4] 0.25 } }
+    }
+    textured_emblem = {
+        texture = "leaon.dds"
+        instance = { scale = { 0.35 0.45 } position = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_asturies.dds"
+        color1 = "yellow"
+        instance = { scale = { @[2/3] @[5/9] } position = { 0.5 0.55 } }
+    }
+}
+POR_republic = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{174 135 107}
+
+    colored_emblem = {
+        texture = "ce_per_cross.dds"
+        color1 = white
+        instance = { position = { 0.5 0.5 } }
+    }
+
+    textured_emblem = {
+        texture = "POR_2.dds"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+POR_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = rgb{174 135 107}
+
+    textured_emblem = {
+        texture = "POR_3.png"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+POR_communist = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+    color3 = "green"
+
+    colored_emblem = {
+        texture = "ce_bicolor_bottom.dds"
+        color1 = "green"
+        color2 = "green"
+    }
+    colored_emblem = {
+        texture = "ce_frame_star.dds"
+        color1 = blue_light
+        color2 = white
+        instance = { position = { 0.5 0.45 } scale = { 0.75 0.75 } }
+    }
+    colored_emblem = {
+        texture = "ce_hammer_and_sickle_round.dds"
+        color1 = white
+        instance = { position = { 0.5 0.5 } scale = { 0.4 0.4 } }
+    }
+}
+POR_fascist = {
+    # MNS flag
+    pattern = "pattern_solid.tga"
+    color1 = "blue"
+
+    colored_emblem = {
+        texture = "ce_frame_circle.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = { scale = { 0.75 0.75 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_order_christ.dds"
+        color1 = "red"
+        color2 = "red"
+        instance = { scale = { 0.75 0.75 } position = { 0.5 0.5 } }
+    }
+}
+
+SAX = {
+    pattern = "pattern_solid.tga"
+    color1 = "black"
+    color2 = "black"
+
+    colored_emblem = {
+        texture = "ce_stripes_10.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+    }
+
+    colored_emblem = {
+        texture = "ce_crancelin.dds"
+        color1 = "green"
+        color2 = "black"
+        color3 = "green"
+    }
+}
+
+SCA = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue_light"
+    color2 = "blue_light"
+
+    colored_emblem = {
+        texture = "ce_bicolor_left_third.dds"
+        color1 = "white"
+        color2 = "white"
+    }
+
+    colored_emblem = {
+        texture = "ce_cross_denmark.dds"
+        color1 = "black"
+        color2 = "black"
+        instance = { scale = { 1.6 1.6 } position = { 0.6 0.5 } }
+    }
+
+    colored_emblem = {
+        texture = "ce_cross_denmark.dds"
+        color1 = "yellow_light"
+        color2 = "yellow_light"
+        instance = { scale = { 1.4 1.4 } position = { 0.565 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_cross_denmark.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = { scale = { 1.0 1.0 } position = { 0.5 0.5 } }
+    }
+}

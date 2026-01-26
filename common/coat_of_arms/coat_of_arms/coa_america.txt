@@ -1,0 +1,19 @@
+#赛里斯
+FRC = {
+    color1 = "purple"
+    color2 = "black"
+    color3 = "yellow"
+    textured_emblem = {
+        texture = "FRC.dds"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}
+FRC_republic = {
+    color1 = "purple"
+    color2 = "black"
+    color3 = "yellow"
+    textured_emblem = {
+        texture = "FRC01.png"
+        instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+    }
+}

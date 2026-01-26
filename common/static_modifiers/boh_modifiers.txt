@@ -1,0 +1,6 @@
+modifier_germanic_dominant = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds"
+    country_prestige_mult = 0.25
+    country_loyalists_from_legitimacy_mult = 0.15
+    building_barracks_throughput_add = 0.25
+}

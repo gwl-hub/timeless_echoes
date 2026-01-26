@@ -1,0 +1,66 @@
+modifier_divided_germany = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_capitulate_negative.dds
+    state_pop_support_movement_german_national_mult = 0.35
+    state_radicals_from_political_movements_mult = 0.25
+    country_fervor_target_north_german_add = 0.2
+    country_fervor_target_south_german_add = 0.2
+    country_fervor_target_rhine_add = 0.2
+    country_fervor_target_czech_add = 0.2
+}
+
+modifier_confederate_coruler = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_map_positive.dds
+    character_popularity_add = 50
+    country_prestige_mult = 0.15
+}
+
+modifier_german_guardian = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_officer_positive.dds
+    character_popularity_add = 50
+    country_prestige_mult = 0.15
+}
+
+modifier_vox_populi = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds
+    country_law_enactment_time_mult = -0.3
+    political_movement_radicalism_add = 0.4
+    state_pop_support_movement_liberal_mult = 0.25
+    state_pop_support_movement_radical_mult = 0.25
+    state_pop_support_movement_socialist_mult = 0.25
+    state_pop_support_movement_german_national_mult = 0.35
+}
+
+modifier_seal_up_political_activities = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bureaucrat_negative.dds
+    state_radicals_from_political_movements_mult = -0.25
+    political_movement_radicalism_add = -0.1
+    interest_group_ig_intelligentsia_approval_add = -5
+    interest_group_ig_trade_unions_approval_add = -5
+}
+
+modifier_military_suppression = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_soldier_positive.dds
+    state_mortality_turmoil_mult = 0.05
+    state_turmoil_effects_mult = -0.5
+    political_movement_radicalism_add = -0.25
+}
+
+modifier_economic_concessions = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_currency_positive.dds
+    state_radicals_from_political_movements_mult = -0.1
+    political_movement_radicalism_add = -0.1
+}
+
+modifier_sturdy_crown = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_clergy_positive.dds
+    country_legitimacy_base_add = 10
+}
+
+modifier_never_compromise = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_negative.dds
+    political_movement_radicalism_add = 0.55
+    state_pop_support_movement_liberal_mult = 0.75
+    state_pop_support_movement_radical_mult = 0.75
+    state_pop_support_movement_socialist_mult = 0.75
+    state_pop_support_movement_german_national_mult = 0.55
+}

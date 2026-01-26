@@ -1,0 +1,15 @@
+modifer_cross_union = {#十字同盟
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_ecclesiastical_district.dds
+    country_higher_diplomatic_acceptance_same_religion_bool = yes
+    state_conversion_mult = 0.25
+    state_catholic_standard_of_living_add = 5
+}
+
+
+modifer_fire_rise = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_negative.dds
+    building_group_bg_heavy_industry_throughput_add = -0.9
+    building_group_bg_light_industry_throughput_add = -0.9
+    building_group_bg_manufacturing_throughput_add = -0.9
+    state_turmoil_effects_mult = 0.85
+}

@@ -1,0 +1,88 @@
+modifier_Decaying_Empire = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_democracy_negative.dds
+    country_law_enactment_stall_mult = 0.5
+    country_private_construction_allocation_mult = 1
+    country_legitimacy_ideological_incoherence_mult = 0.5
+    country_tech_research_speed_mult = -0.6
+}
+
+modifier_business_monopoly = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_convoy_negative.dds
+    country_force_privatization_bool = yes
+    country_disable_nationalization_bool = yes
+    state_capitalists_investment_pool_efficiency_mult = 0.75
+    country_capitalists_pol_str_mult = 0.75
+}
+
+modifier_Enlightenment = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_book2_positive.dds
+    interest_group_ig_intelligentsia_pol_str_mult = 0.1
+    country_tech_research_speed_mult = 0.15
+    country_law_enactment_imposition_success_add = 0.05
+}
+
+modifier_phoenix_reborn = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds
+    country_prestige_mult = 0.1
+    country_initiator_war_goal_maneuver_cost_mult = -0.8
+    power_bloc_target_sway_cost_mult =-0.1
+    country_infamy_generation_mult = -0.8
+    state_construction_mult = 0.25
+    unit_army_offense_add = 30
+}
+
+modifier_politics = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_diplomacy_positive.dds"
+    country_minting_mult = 0.25
+    country_authority_add = 500
+    country_law_enactment_time_mult = -0.25
+    country_law_enactment_success_add = 0.05
+}
+
+modifier_inevitable_fate = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_negative.dds"
+    country_law_enactment_time_mult = 0.25
+    country_legitimacy_ideological_incoherence_mult = 0.2
+}
+
+modifier_fall_abyss = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_skull_negative.dds"
+    interest_group_approval_add = -5
+    country_legitimacy_base_add = -10
+    country_authority_mult = -0.2
+}
+
+modifier_building_home = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_prospecting_positive.dds"
+    state_construction_mult = 0.5
+    state_contiguous_incorporation_speed_mult = 1
+    building_group_bg_government_throughput_add = 1
+}
+
+modifier_military_enthusiasm = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_mobilization_positive.dds"
+    building_mobilization_cost_mult = -0.05
+    military_formation_mobilization_speed_mult = 0.15
+}
+
+modifier_bitter_failure = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_letter_negative.dds"
+    country_war_exhaustion_casualties_mult = 0.5
+    military_formation_mobilization_speed_mult = -0.25
+}
+
+modifier_reclaim_eternalcity = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_influence_positive.dds"
+    interest_group_in_government_approval_add = 5
+    country_weekly_innovation_mult = 0.5
+    state_loyalists_from_political_movements_mult = 0.2
+    state_infrastructure_from_population_mult = 0.2
+    state_construction_mult = 0.15
+}
+
+modifier_unbearable_pain = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_influence_positive.dds"
+    unit_offense_add = 5
+    country_infamy_generation_mult = -0.05
+}
+

@@ -1,0 +1,122 @@
+je_East-West_Church = {
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+    group = je_group_historical_content
+
+    is_shown_when_inactive = {
+        OR = {
+            country_has_state_religion = rel:orthodox
+            country_has_state_religion = rel:catholic
+        }
+        OR = {
+            country_has_primary_culture = cu:north_italian
+            country_has_primary_culture = cu:south_italian
+            country_has_primary_culture = cu:greek
+            country_has_primary_culture = cu:pwun
+        }
+        year < 1870
+    }
+    possible = {
+        aggressive_diplomatic_plays_permitted = yes
+        any_country = {
+            OR = {
+                country_has_state_religion = rel:orthodox
+                country_has_state_religion = rel:catholic
+            }
+        }
+    }
+    modifiers_while_active = {}
+    immediate = {}
+    complete = {
+        aggressive_diplomatic_plays_permitted = yes
+        trigger_if = {
+            limit = {
+                OR = {
+                    country_has_primary_culture = cu:north_italian
+                    country_has_primary_culture = cu:south_italian
+                }
+            }
+            OR = {
+                country_or_subject_owns_entire_state_region = STATE_EASTERN_THRACE
+                owns_entire_state_region = STATE_LAZIO
+            }
+            calc_true_if = {
+                amount >=2
+                country_or_subject_owns_entire_state_region = STATE_LOWER_EGYPT
+                country_or_subject_owns_entire_state_region = STATE_PALESTINE
+                country_or_subject_owns_entire_state_region = STATE_ALEPPO
+            }
+        }
+        trigger_else = {
+            calc_true_if = {
+                amount = 2
+                owns_entire_state_region = STATE_EASTERN_THRACE
+                owns_entire_state_region = STATE_LAZIO
+            }
+            calc_true_if = {
+                amount >=2
+                country_or_subject_owns_entire_state_region = STATE_LOWER_EGYPT
+                country_or_subject_owns_entire_state_region = STATE_PALESTINE
+                country_or_subject_owns_entire_state_region = STATE_ALEPPO
+            }
+        }
+    }
+    on_complete = {
+        root = {
+            save_scope_as = FINISH_SCOPE
+        }
+        add_modifier = modifier_religion_gap
+        set_global_variable = tiec_ewc_finished_var
+        hidden_effect = {
+            if = {
+                limit = { has_journal_entry = je_former_glory }
+                change_variable = { name = byz_light add =1 }
+            }
+            every_country = {
+                limit = {
+                    OR = {
+                        country_has_state_religion = rel:orthodox
+                        country_has_state_religion = rel:catholic
+                    }
+                }
+                set_state_religion = rel:christianity
+                custom_tooltip = {
+                    text = tiec_chr_gap_tt
+                    every_scope_pop = {
+                        limit = {
+                            OR = {
+                                has_pop_religion = catholic
+                                has_pop_religion = orthodox
+                            }
+                        }
+                        change_pop_religion = {
+                            target = rel:christianity
+                            value = 1
+                        }
+                    }
+                    every_scope_character = {
+                        change_character_religion = rel:christianity
+                    }
+                }
+            }
+        }
+    }
+
+    invalid = {
+        OR = {
+            hidden_trigger = { has_variable = tiec_ewc_finished_var }
+            AND = {
+                has_law = law_type:law_monarchy
+                NOT = { has_law = law_type:law_state_atheism }
+            }
+        }
+    }
+
+    on_monthly_pulse = {
+
+    }
+
+    weight = 900
+    transferable = yes
+    progressbar = no
+    should_be_pinned_by_default = yes
+}

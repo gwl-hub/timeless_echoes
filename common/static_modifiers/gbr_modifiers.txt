@@ -1,0 +1,5 @@
+modifier_yamian_order = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_convoy_negative.dds
+    building_barracks_throughput_add = -0.5
+    building_naval_base_throughput_add = -0.75
+}

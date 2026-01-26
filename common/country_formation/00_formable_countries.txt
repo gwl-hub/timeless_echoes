@@ -151,9 +151,14 @@ PLC = {
 		STATE_MINSK
 		STATE_VITEBSK
 		STATE_MOGILEV
+		STATE_EAST_PRUSSIA
 	}
 
 	required_states_fraction = 1
+
+	possible = {
+		game_date > 1856.1.1
+	}
 
 	ai_will_do = { always = yes }
 }

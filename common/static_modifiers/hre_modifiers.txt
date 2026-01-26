@@ -1,0 +1,12 @@
+modifier_german_confederation = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_diplomacy_positive.dds
+    country_influence_mult = 0.1
+    country_prestige_mult = -0.8
+    building_throughput_add = -0.55
+}
+
+modifier_unstable_confederation = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_democracy_negative.dds
+    state_bureaucracy_population_base_cost_factor_mult = -08
+
+}

@@ -462,7 +462,7 @@
 	}
 
 	s:STATE_CANARY_ISLANDS = {
-		region_state:SPA = {
+		region_state:POR = {
 			create_pop = {
 				culture = spanish
 				size = 231268

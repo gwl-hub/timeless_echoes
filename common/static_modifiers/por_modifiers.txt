@@ -1,0 +1,67 @@
+modifier_integrate_the_crown = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+    country_authority_mult = -0.1
+}
+
+modifier_braganza_family_rule = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    country_must_have_movement_to_enact_laws_bool = yes
+    country_authority_add = 1200
+}
+
+modifier_edict_of_santiago = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    country_legitimacy_base_add = 15
+    country_acceptance_shared_religious_trait_group_add = 15
+    interest_group_ig_devout_approval_add = 10
+}
+
+modifier_historic_reconciliation = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    state_trade_advantage_mult = 0.2
+    building_group_bg_infrastructure_construction_efficiency_add = 0.5
+}
+
+modifier_acute_pain = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+    state_radicals_from_political_movements_mult = 0.5
+    state_radicals_and_loyalists_from_sol_change_mult = 0.5
+    interest_group_approval_add = -5
+}
+
+modifier_dawn_of_iberia = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+    state_education_access_add = 0.5
+    country_institution_size_change_speed_institution_schools_mult = 0.5
+    country_law_enactment_time_mult = -0.2
+    country_improve_relations_speed_mult = 0.5
+}
+
+modifier_lusitanian_crusade = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+    unit_army_offense_add = 25
+    unit_supply_consumption_mult = -0.25
+    country_infamy_decay_mult = 0.75
+}
+
+modifier_spear_of_god = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_protestant_positive.dds
+    unit_army_offense_add = 10
+    state_conversion_mult = 1
+    country_infamy_decay_mult = 0.8
+}
+
+modifier_struggle_or_submission = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_positive.dds
+    state_disallow_incorporation_bool = yes
+    country_improve_relations_speed_mult = 0.5
+    military_formation_mobilization_speed_mult = 0.5
+}
+
+modifier_recovering_lost_territories = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_positive.dds
+    state_incorporation_speed_mult = 0.75
+    state_infrastructure_from_population_mult = 0.8
+    country_construction_add = 1500
+    country_construction_goods_cost_mult = -0.5
+}

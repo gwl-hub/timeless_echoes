@@ -1,0 +1,78 @@
+﻿l_simp_chinese:
+ #modifiers
+ modifier_Decaying_Empire: "腐朽的帝国"
+ modifier_Enlightenment: "启蒙思想传入"
+ modifier_business_monopoly: "商人垄断"
+ modifier_phoenix_reborn: "凤凰涅槃"
+ modifier_inevitable_fate: "不可改变的命运"
+ modifier_fall_abyss: "堕入深渊"
+ modifier_politics: "政治改革"
+ modifier_building_home: "建设家园"
+ modifier_military_enthusiasm: "军事热情"
+ modifier_bitter_failure: "苦涩的失败"
+ modifier_reclaim_eternalcity: "回到永恒之城"
+ modifier_unbearable_pain: "难以抚平的痛"
+
+
+ #journal_entries
+ je_eternity_phoenix: "永恒的紫凤凰"
+ je_eternity_phoenix_reason: "1453，一个令每个罗马人心惊胆战的数字，以至于成了每个罗马人民的禁忌。正是在1453年，那种千年不倒的古都君士坦丁堡崩溃了，随后是长达数月被异教徒践踏蹂躏，这是何等的屈辱，帝国差点走向了覆灭的深渊。\n也正是此时，听闻君士坦丁堡陷落的局势，我们尊敬的教皇冕下毅然号召十字军发动了一场史无前例的东征。好在上帝的护佑下，我们成功驱逐了异教徒，尽管代价是帝国到处是断壁残垣。好在，结局依然是好的，毁灭亦是新生，帝国成功收复了巴尔干的部分领土。后来，随着奥斯曼人的威胁减弱，帝国也不可避免的如世界上大多数王朝一样走向腐朽。\n随着航海时代到来，我们还有机会实现那伟大理想吗？"
+ eternity_phoenix_tt: "凤凰涅槃中"
+ corruption_progress_bar: "腐败度"
+ corruption_progress_bar_desc: "进度：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#!（[JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100）""
+ reform_progress_bar: "改革度"
+ reform_progress_bar_desc: "进度：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#!（[JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100）""
+ byz_law_enacting_tt: "正在进行法律改革"
+ byz_university_tt: "任意一个地区拥有5座大学"
+ byz_average_sol_tt: "平均生活水平大于11"
+ byz_corruption_improve_tt: "自然腐败度增长"
+ byz_finish_tt: "完成改革"
+ reform_progress_complete_tt: "改革进度达到100%"
+
+ je_former_glory: "昔日荣光"
+ je_former_glory_reason: "罗马，一个熟悉又陌生的名字。尽管已经失去她很久，但我们无时无刻不思念她辉煌的过去。那时，从意大利到阿飞利加，从罗马到迦太基，周遭的蛮子绝不敢与我们正眼相视。苟延残喘不是一个罗马人该做的，曾经遭受的屈辱烙印在心中的痛从没有因岁月减少，相反，正愈加刻骨铭心。\n让那些蛮子体味下千年帝国的怒火，笑吧，或许用不了多时，那些土地便不属于你们了。向奥斯曼人了结这场仇怨，届时安纳托利亚、埃及和阿非利加都将回归。涅槃之时将至，罗马重临地中海！"
+ te_complete_byz_light_tt: "发起一次圣战"
+ je_byz_complete_tt: "复兴进度100%"
+ je_byz_glory_constantine_status: "#bold 从希斯帕里亚到叙利亚，整个地中海无一不是我们的领土#!"
+
+ je_control_egypt: "掌控埃及"
+ je_control_egypt_status: "收复埃及进行中"
+ egypt_occupied_by_other_powers_tt: "整个埃及被其他大国完全占领"
+ je_control_egypt_reason: "#grey 埃及与我们唇齿相依，他们离开太久太久了，以至于被异端腐化，沦为恶魔的傀儡，以至于手足向残，这是何等的悲痛啊！#。 \n\n#bold 数次军事上的失利，奥斯曼人已经彻底失去了对埃及的掌控，收回埃及的时机到了 #。"
+ own_entire_egypt_tt: "#tooltippable #tooltip:egypt_region_tt #bold 埃及地区#!#!#!由[SCOPE.GetRootScope.GetCountry.GetName]或其附属国拥有。"
+ egypt_region_tt: "需要[Concept('concept_state_region','$concept_state_regions$')]：\n$STATE_UPPER_EGYPT$\n$STATE_MIDDLE_EGYPT$\n$STATE_LOWER_EGYPT$\n$STATE_EGYPTIAN_DESERT$\n$STATE_MATRUH$\n$STATE_LIBYA$\n$STATE_SINAI$"
+
+ je_eternal_city: "永恒之城的回归"
+ je_eternal_city_reason: "坐落于意大利地区的那座永恒之城，于罗马人眼中就如耶路撒冷一样神圣令人期许。曾经的多次尝试收复结局或许是那么不堪，几代人的努力在一代人的决策下顷刻烟消云散，现在不同，与以往任何时代都不同。\n我确信有机会也有实力，原上帝护佑罗马士兵们将“罗马”带回来。"
+ owns_north_italian_state_tt: "拥有全部#tooltippable #tooltip:north_italy_region_tt #bold 北意大利地区#!#!#!"
+ owns_south_italian_state_tt: "拥有全部#tooltippable #tooltip:south_italy_region_tt #bold 南意大利地区#!#!#!"
+ north_italy_region_tt: "需要[Concept('concept_state_region','$concept_state_regions$')]：\n$STATE_PIEDMONT$\n$STATE_LOMBARDY$\n$STATE_EMILIA$\n$STATE_VENETIA$\n$STATE_TUSCANY$\n$STATE_ROMAGNA$\n$STATE_UMBRIA$\n$STATE_LAZIO$\n$STATE_CORSICA$"
+ south_italy_region_tt: "需要[Concept('concept_state_region','$concept_state_regions$')]：\n$STATE_ABRUZZO$\n$STATE_CAMPANIA$\n$STATE_APULIA$\n$STATE_CALABRIA$\n$STATE_SICILY$\n$STATE_MALTA$\n$STATE_SARDINIA$"
+
+
+ #events
+ byz_events.1.t: "涅槃！重生"
+ byz_events.1.d: "虽然迎来了新生，但是我们仍需要警惕，否则还是会走向灭亡，我们的路还很长"
+ byz_events.1.f: "尽管我们的身体内流淌着高贵的罗马血脉，但那些一贯被我们睥睨的西欧异教徒却能尖锐地嘲笑我们是“东欧病夫”。我们不会忘记祖先的荣光，更不会忘记数个世纪的蹒跚与耻辱。\n\n但是今天，所有欧洲人都必须清楚地明白，[ROOT.GetCountry.GetName]从来没有离开过历史的长河。元老院的议事厅将再次响起，但这次讨论的将是一个千年古国的复兴！"
+ byz_events.1.a: "国家体制还需调整改革"
+ byz_events.1.b: "百废待兴，首要是经济建设"
+
+ byz_events.2.t: "湮灭之梦"
+ byz_events.2.d: "[ROOT.GetCountry.GetName]的复兴之梦破碎了，也许属于我们的时代早已谢幕"
+ byz_events.2.f: "元老院从来没有如此安静过，曾经[SCOPE.sCharacter('byz_leader').GetPrimaryRoleTitle][SCOPE.sCharacter('byz_leader').GetFullName]在这里激情澎湃的演讲还历历在目，不过它大概很快就要成为全欧洲流行的笑谈了。或许，我们早已不是那个睥睨天下的罗马了……"
+ byz_events.2.a: "接受失败吧。"
+
+ byz_events.3.t: "回到亚历山大"
+ byz_events.3.d: "自埃及被征服后，长期以来，这都是帝国重要的粮食产区。为了实现理想的第一步，必须要为我们寻找一个北非立足点，毫无疑问埃及是最佳选择"
+ byz_events.3.f: "古罗马的文明没有死去，最后的文明化作沙漠里的一颗种子，等待重新生长的机会。那颗种子被尼罗河水滋养千年，正待合适的机会破土而出。而今，是该唤醒这些沉睡的记忆，令那颗种子蓬勃生长"
+ byz_events.3.a: "这片富饶的土地本来就是我们的一部分"
+
+ byz_events.4.t: "必将永恒"
+ byz_events.4.d: "回应人民所期盼的，埃及回归了我们的怀抱，真是个普天同庆的日啊！"
+ byz_events.4.f: "接下来就让埃及的人民真正的接受我们吧，尽管存在些许矛盾，为了团结并非不能做出一些让步，令他们保持一些地位"
+ byz_events.4.a: "欢迎回来！"
+
+ byz_events.5.t: "繁华之下"
+ byz_events.5.d: "是的，孩子，这就是那座传说中的罗马城，罗马的发源地。罗慕路斯兄弟建造了罗马城，我们的使命就是让“罗马”之名享誉世界"
+ byz_events.5.f: "繁华不代表永恒，孤寂不代表没落。数千年蛮族的侵扰并不能打破繁荣的永恒，数年的腐朽却能使得整个帝国崩塌，既为不朽之国，当万世不腐，莫要让后人提起“罗马”只有惋惜和怀念。"
+ byz_events.5.a: "守护永恒"

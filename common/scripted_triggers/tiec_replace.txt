@@ -1,0 +1,14 @@
+REPLACE:chinese_manchu_queue_hairstyle_pops_trigger = {
+	exists = scope:pop
+	scope:pop = {
+		has_culture = cu:manchu
+	}
+}
+
+chinese_manchu_queue_hairstyle_character_trigger = {
+	exists = scope:character
+	scope:character = {
+		exists = home_country
+		has_culture = cu:manchu
+	}
+}

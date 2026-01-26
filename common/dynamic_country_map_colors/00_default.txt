@@ -117,7 +117,7 @@ turkish_republic = {
 }
 
 purple_naples = {
-	color = "naples_purple"
+	color = rgb { 66 54 145 }
 	possible = {
 		exists = c:SIC
 		c:SIC ?= THIS
@@ -136,14 +136,14 @@ united_netherlands = {
 	}
 }
 
-mexican_empire = {
-	color = "mexican_empire_green"
-	possible = {
-		exists = c:MEX
-		c:MEX ?= THIS
-		has_law = law_type:law_monarchy
-	}
-}
+#mexican_empire = {
+#	color = "mexican_empire_green"
+#	possible = {
+#		exists = c:MEX
+#		c:MEX ?= THIS
+#		has_law = law_type:law_monarchy
+#	}
+#}
 
 dark_khmer = {
 	color = "khmer_green"
@@ -474,16 +474,38 @@ republican_hindustan = {
 	}
 }
 
+rus_origin = {
+	color = rgb{ 49 71 55 }
+	possible = {
+		exists = c:RUS
+		THIS = c:RUS
+		OR = {
+			has_law = law_type:law_monarchy
+			has_law = law_type:law_theocracy
+		}
+	}
+}
+
+rus_2 = {
+	color = rgb{ 56 105 69 }
+	possible = {
+		exists = c:RUS
+		THIS = c:RUS
+		OR = {
+			has_law = law_type:law_presidential_republic
+			has_law = law_type:law_parliamentary_republic
+		}
+	}
+}
+
 nihilist_russia = {
 	color = "nihilist_russia_color"
 
 	possible = {
 		exists = c:RUS
 		c:RUS ?= THIS
-		has_law_or_variant = law_type:law_state_atheism
-		ruler = {
-			has_ideology = ideology:ideology_nihilist
-		}
+		#has_law_or_variant = law_type:law_state_atheism
+		has_law = law_type:law_corporate_state
 	}
 }
 

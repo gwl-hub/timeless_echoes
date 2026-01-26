@@ -1,0 +1,246 @@
+je_braganca_dynasty = {
+
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_in_lobby = {
+        c:POR ?= THIS
+    }
+
+    modifiers_while_active = {
+        modifier_braganza_family_rule
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 10000
+
+    scripted_button = consolidation_of_the_spanish_crown_button
+    scripted_button = issue_edict_of_santiago_button
+
+    immediate = {
+        cu:spanish = {
+            save_scope_as = spanish_culture_scope
+        }
+        cu:maghrebi = {
+            save_scope_as = maghrebi_culture_scope
+        }
+        cu:berber = {
+            save_scope_as = berber_culture_scope
+        }
+        cu:bidan = {
+            save_scope_as = bidan_culture_scope
+        }
+        c:ANL = {
+            save_scope_as = anl_scope
+        }
+        springtime_save_conservative_laws = yes
+    }
+    on_monthly_pulse = {
+        random_events = {
+            #	1 = 0
+            1 = hungary_events.2 # Serbian Revolt
+            1 = hungary_events.3 # Slovak Revolt
+            1 = hungary_events.8 # Romanian Revolt
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = owns_minimum_spanish_homelands_tt
+            any_scope_state = {
+                region = sr:region_iberia
+                state_region ={ is_homeland = cu:spanish }
+                count >= 3
+            }
+        }
+        country_has_voting_franchise = yes
+        NOR = {
+            has_law_or_variant = law_type:law_land_based_taxation
+            has_law_or_variant = law_type:law_traditionalism
+        }
+        root.gdp > 12000000
+    }
+
+    on_complete = {
+        trigger_event = { id = por_events.1 popup = yes }
+    }
+
+    event_outcome_completed_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = event_effects_por_events.1_tt
+            }
+        }
+    }
+
+    fail = {
+        custom_tooltip = {
+            text = por_not_has_monarchy_tt
+            NOT={ has_law_or_variant = law_type:law_monarchy }
+        }
+    }
+
+    on_fail = {
+        custom_tooltip = {
+            text = lose_spanish_approve_tt
+            add_culture_acceptance_modifier = {
+                culture = cu:spanish
+                multiplier = -60
+            }
+            remove_primary_culture = cu:spanish
+            add_radicals = {
+                culture = cu:spanish
+                value = medium_radicals
+            }
+        }
+    }
+
+    #timeout = 3650
+
+
+    on_timeout = {
+        custom_tooltip = {
+            text = start_land_restoration_movement
+            scope:anl_scope = {
+                every_scope_state = {
+                    limit = { region = sr:region_iberia }
+                    state_region = {
+                        add_claim = root
+                    }
+                }
+            }
+        }
+        hidden_effect = {
+            add_modifier = {
+                name = modifier_acute_pain
+                days = long_modifier_time
+            }
+            add_radicals = {
+                strata = upper
+                value = very_large_radicals
+            }
+        }
+    }
+
+    invalid = {
+
+    }
+
+    on_invalid = {
+    }
+}
+
+je_collaboration_of_iberia = {
+    group = je_group_crises
+    icon = "gfx/interface/icons/alert_icons/active_peace_deal.dds"
+
+    scripted_progress_bar = control_eastern_crisis_bar
+
+    modifiers_while_active = {
+        modifier_struggle_or_submission
+    }
+
+    immediate = {
+        c:ANL ?= {
+            save_scope_as = anl_scope
+        }
+        c:CAS ?= {
+            save_scope_as = cas_scope
+        }
+        c:PAP = {
+            save_scope_as = pap_scope
+        }
+        c:CAT = {
+            save_scope_as = cat_scope
+        }
+        cu:catalan = {
+            save_scope_as = catalan_culture_scope
+        }
+        ROOT = {
+            save_scope_as = root_scope
+        }
+    }
+
+    scripted_button = collaboration_of_iberia_1_button
+    scripted_button = collaboration_of_iberia_2_button
+
+    complete = {
+        trigger_if = {
+            limit = { exists = c:CAS }
+            custom_tooltip = {
+                text = cas_already_secularized_tt
+                c:CAS = {
+                    NOT = { has_law = law_type:law_theocracy }
+                }
+                c:CAS = {
+                    is_subject_of = root
+                }
+            }
+        }
+        trigger_else = {
+            owns_entire_state_region = STATE_CASTILE
+        }
+        custom_tooltip = {
+            text = cat_ensure_independence_tt
+            exists = c:CAT
+            c:CAT = { is_subject = no }
+            c:CAT ={
+                relations:root >= 30
+            }
+            any_state = {
+                OR = {
+                    state_region = s:STATE_ARAGON
+                    state_region = s:STATE_CATALONIA
+                    state_region = s:STATE_BALEARES
+                    state_region = s:STATE_VALENCIA
+                }
+                owner = c:CAT
+            }
+        }
+    }
+
+    on_complete = {
+        add_modifier = {
+            name = modifier_recovering_lost_territories
+            years = 10
+            is_decaying = yes
+        }
+    }
+
+    event_outcome_completed_desc = {
+        first_valid = {
+            triggered_desc = {
+                #desc =
+            }
+        }
+    }
+
+    #timeout = 3650 # 10 years
+
+    fail = {
+        custom_tooltip = {
+            text = has_war_iberia_tt
+            any_country = {
+                country_is_in_iberia = yes
+                is_diplomatic_play_enemy_of = prev
+                has_war_with = prev
+            }
+        }
+    }
+    on_fail = {
+        custom_tooltip = {
+            text = change_relation_anl_tt
+            remove_variable = collaboration_of_iberia_1_button_var
+            change_relations = {
+                country = c:ANL
+                value = 10
+            }
+        }
+    }
+
+    should_be_pinned_by_default = yes
+    weight = 900
+    transferable = no
+
+}

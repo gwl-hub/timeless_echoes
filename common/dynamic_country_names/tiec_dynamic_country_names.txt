@@ -1,0 +1,285 @@
+BRZ = { # 修改
+    dynamic_country_name = {
+        name = dyn_c_sacred_territory
+        adjective = BRZ_ADJ
+
+        is_main_tag_only = yes
+        priority = 0
+
+        trigger = {
+            scope:actor ?= {
+                is_subject_of = c:POR
+            }
+        }
+    }
+}
+
+BYZ = {
+    dynamic_country_name = {
+        name = dyn_c_byz_empire
+        adjective = dyn_c_byz_empire_adj
+        use_overlord_prefix = yes
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            coa_def_monarchy_flag_trigger = yes
+        }
+    }
+}
+
+CAS = {
+    dynamic_country_name = {
+        name = dyn_c_cas_theocracy
+        adjective = dyn_c_cas_theocracy_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            scope:actor ?= {
+                has_law = law_type:law_knightage
+            }
+        }
+    }
+}
+
+MANE = {#中华
+    dynamic_country_name = {
+        name = dyn_c_mane_common
+        adjective = dyn_c_mane_common_adj
+
+        is_main_tag_only = yes
+        priority = 1
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_1
+        adjective = dyn_c_mane_1_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = MIN
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_2
+        adjective = dyn_c_mane_2_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = PXK
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_3
+        adjective = dyn_c_mane_3_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = MGL
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_4
+        adjective = dyn_c_mane_4_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = UOS
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_5
+        adjective = dyn_c_mane_5_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = XIN
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_6
+        adjective = dyn_c_mane_6_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                was_formed_from = JIN
+                has_law = law_type:law_monarchy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_republic
+        adjective = dyn_c_mane_republic_adj
+
+        is_main_tag_only = yes
+        priority = 20
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                OR = {
+                    has_law = law_type:law_presidential_republic
+                    has_law = law_type:law_parliamentary_republic
+                }
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_theocracy
+        adjective = dyn_c_mane_theocracy_adj
+
+        is_main_tag_only = yes
+        priority = 20
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                has_law = law_type:law_theocracy
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_council
+        adjective = dyn_c_mane_council_adj
+
+        is_main_tag_only = yes
+        priority = 20
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                has_law = law_type:law_council_republic
+            }
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_mane_corporation
+        adjective = dyn_c_mane_corporation_adj
+
+        is_main_tag_only = yes
+        priority = 20
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                has_law = law_type:law_corporate_state
+            }
+        }
+    }
+}
+
+MIN = {
+    dynamic_country_name = {
+        name = dyn_c_min_republic
+        adjective = dyn_c_min_republic_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            coa_def_republic_flag_trigger = yes
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_min_theocracy
+        adjective = dyn_c_min_theocracy_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            coa_def_theocracy_flag_trigger = yes
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_min_communist
+        adjective = dyn_c_min_communist_adj
+
+        is_main_tag_only = yes
+        priority = 20
+
+        trigger = {
+            coa_def_communist_flag_trigger = yes
+        }
+    }
+}
+
+PXK = {
+    dynamic_country_name = {
+        name = dyn_c_pxk_republic_state
+        adjective = dyn_c_pxk_republic_state_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            coa_def_republic_flag_trigger = yes
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_pxk_theocracy_state
+        adjective = dyn_c_pxk_theocracy_state_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            coa_def_theocracy_flag_trigger = yes
+        }
+    }
+    dynamic_country_name = {
+        name = dyn_c_pxk_communist_state
+        adjective = dyn_c_pxk_communist_state_adj
+
+        is_main_tag_only = yes
+        priority = 2000
+
+        trigger = {
+            coa_def_communist_flag_trigger = yes
+        }
+    }
+}
+

@@ -127,7 +127,7 @@
 		region_state:MIN = {
 			create_pop = {
 				culture = han
-				size = 581992
+				size = 981992
 			}
 			create_pop = {
 				culture = hakka
@@ -153,7 +153,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = mongol
-				size = 923002
+				size = 1123002
 			}
 			create_pop = {
 				culture = han
@@ -194,7 +194,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1597600
+				size = 1897600
 			}
 			create_pop = {
 				culture = mongol # nanfaren
@@ -490,7 +490,7 @@
 			}
 			create_pop = {
 				culture = han
-				size = 369024
+				size = 669024
 			}
 			create_pop = {
 				culture = hakka
@@ -517,7 +517,7 @@
 		region_state:MIN = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1064400
+				size = 1364400
 			}
 			create_pop = {
 				culture = han # nanfaren
@@ -544,7 +544,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 798594
+				size = 1498594
 			}
 			create_pop = {
 				culture = han # nanfaren
@@ -562,7 +562,7 @@
 		region_state:MIN = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 808192
+				size = 1608192
 			}
 			create_pop = {
 				culture = han # nanfaren
@@ -580,7 +580,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1038400
+				size = 1938400
 			}
 			create_pop = {
 				culture = mongol
@@ -603,7 +603,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1000040
+				size = 1900040
 			}
 			create_pop = {
 				culture = mongol # nanfaren
@@ -635,7 +635,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1073408
+				size = 1573408
 			}
 			create_pop = {
 				culture = mongol
@@ -648,7 +648,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1031200
+				size = 1631200
 			}
 			create_pop = {
 				culture = mongol
@@ -774,7 +774,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1388000
+				size = 1888000
 			}
 		}
 	}
@@ -783,7 +783,7 @@
 		region_state:MIN = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1083604
+				size = 1583604
 			}
 		}
 	}
@@ -1607,7 +1607,7 @@
 			}
 			create_pop = {
 				culture = han
-				size = 186886
+				size = 486886
 			}
 		}
 	}
@@ -1643,11 +1643,11 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = korean
-				size = 428980
+				size = 728980
 			}
 			create_pop = {
 				culture = mongol
-				size = 783848
+				size = 983848
 			}
 		}
 	}
@@ -1665,11 +1665,11 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = mongol
-				size = 370000
+				size = 570000
 			}
 			create_pop = {
 				culture = han
-				size = 510000
+				size = 610000
 			}
 		}
 	}
@@ -1678,7 +1678,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han
-				size = 990000
+				size = 1490000
 			}
 			create_pop = {
 				culture = mongol
@@ -1806,7 +1806,7 @@
 		region_state:MIN = {
 			create_pop = {
 				culture = han
-				size = 920000
+				size = 1620000
 			}
 		}
 	}
@@ -1815,7 +1815,7 @@
 		region_state:MGL = {
 			create_pop = {
 				culture = han
-				size = 840000
+				size = 1140000
 			}
 			create_pop = {
 				culture = mongol

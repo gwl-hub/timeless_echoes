@@ -1,0 +1,10 @@
+## 00_german_unification.txt ##
+REPLACE:je_schleswig_holstein_question = { }
+
+REPLACE:je_german_unification_idea = { }
+
+REPLACE:je_north_german_unification = { }
+
+REPLACE:je_south_german_unification = { }
+
+REPLACE:je_german_unification = { }

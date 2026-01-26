@@ -1,0 +1,4 @@
+modifier_vendunt_indulgences = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_currency_positive.dds
+    country_minting_add = 20000
+}

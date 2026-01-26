@@ -1,0 +1,56 @@
+modifer_chinese_order_1 = {#镜海和约
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    country_disallow_aggressive_plays_bool = yes
+    country_initiator_war_goal_maneuver_cost_mult= 1
+    state_building_barracks_max_level_add = -200
+}
+modifer_chinese_order_2 = {#违反镜海和约
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+    country_diplomatic_play_maneuvers_add = -100
+    country_infamy_decay_mult = -0.5
+    country_radicals_from_legitimacy_mult = 0.75
+}
+
+modifier_lose_Heavenly_destiny = {#天命丧失
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_glasses_negative.dds"
+    country_prestige_mult = -0.15
+    battle_offense_owned_province_mult = -0.5
+    unit_army_offense_add = -10
+}
+
+modifier_min_1 = {#政局动荡
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_protest_negative.dds"
+    country_prestige_mult = -0.05
+    country_radicals_from_legitimacy_mult = 0.2
+}
+
+modifier_min_2 = {#腐化的官僚
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_bank2_negative.dds"
+    country_law_enactment_max_setbacks_add = -2
+    country_law_enactment_stall_mult = 0.2
+    country_law_enactment_time_mult = 0.5
+}
+
+modifier_min_3 = {#神器更易
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds"
+    country_legitimacy_min_add = 10
+    country_legitimacy_govt_leader_clout_add = 20
+    state_loyalists_from_political_movements_mult = 1
+}
+
+modifier_min_4 = {#九鼎之重
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds"
+    country_prestige_mult = 0.15
+    country_authority_add = 800
+    country_authority_per_subject_add = 100
+}
+
+modifier_min_5 = {#授予自治权力
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_capitulate_positive.dds"
+    country_liberty_desire_of_subjects_add = -1
+}
+
+modifier_min_6 = {#重整旗鼓
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    state_conscription_rate_mult = 0.2
+}

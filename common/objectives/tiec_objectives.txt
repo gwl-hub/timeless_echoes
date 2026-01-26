@@ -1,0 +1,30 @@
+﻿objectives_Strangers_of_Empire = {
+	enabled_background = "gfx/interface/icons/objectives/te_1.dds"
+	icon = "gfx/interface/icons/objectives/hegemon.dds"
+	
+	recommended_tags = { FRA BYZ GBR POL }
+}
+
+objectives_Orthodoxy_of_China = {
+	enabled_background = "gfx/interface/icons/objectives/te_3.dds"
+	icon = "gfx/interface/icons/objectives/economic_dominance.dds"
+	
+	recommended_tags = { MGL PXK MIN }	
+
+}
+
+objectives_lock_and_luxury = {
+	enabled_background = "gfx/interface/icons/objectives/te_4.dds"
+	icon = "gfx/interface/icons/objectives/egalitarian_society.dds"
+
+	recommended_tags = { JPS ETR POR ARN }
+}
+
+objectives_duckweed = {
+	enabled_background = "gfx/interface/icons/objectives/te_2.dds"
+	icon = "gfx/interface/icons/objectives/great_game.dds"
+
+	recommended_tags = { SCA FRC CSA }
+
+}
+
