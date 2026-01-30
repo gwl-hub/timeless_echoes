@@ -1,0 +1,13 @@
+﻿l_simp_chinese:
+ ideology_monarchist_min: "君主派"
+ ideology_monarchist_min_desc: "奉行君主至上，天赐君权的意识形态。"
+ ideology_constitutionalists_min: "宪政派"
+ ideology_constitutionalists_min_desc: "主张保留君主，但是君主的权力，实行较为开明政治制度意识形态。"
+ ideology_traditionalist_min: "皇权派"
+ ideology_traditionalist_min_desc: "建议保留部分君主权力，同时将部分权力赋予选举政府的意识形态。"
+ ideology_republican_min: "共和派"
+ ideology_republican_min_desc: "强硬要求废除君主，革除全部君主权力的意识形态。"
+ ideology_industrial_commercia_min: "工商派"
+ ideology_industrial_commercia_min_desc: "主张施行民主制度，实行相对利好工商业发展法律的意识形态。"
+ ideology_libertarian_min: "自由派"
+ ideology_libertarian_min_desc: "主张一切与自由相关的意识形态。"

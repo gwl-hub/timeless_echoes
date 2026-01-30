@@ -1,0 +1,488 @@
+merge_the_confederation_button = {
+    name = merge_the_confederation_button
+    desc = merge_the_confederation_button_desc
+
+    visible = {
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:north_german }
+            }
+        }
+        country_has_primary_culture = cu:north_german
+        NOT = { has_variable = merge_the_confederation_var }
+    }
+
+    possible = {
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:north_german }
+            }
+            relations:root > 30
+            NOR = {
+                has_attitude = {
+                    who = prev
+                    attitude = wary
+                }
+                has_attitude = {
+                    who = prev
+                    attitude = antagonistic
+                }
+            }
+            country_rank < rank_value:major_power
+            any_neighbouring_state = {
+                state_is_in_europe = yes
+                owner = root
+            }
+        }
+    }
+
+    effect = {
+        hidden_effect = {
+            every_subject_or_below = {
+                every_scope_state = {
+                    limit = { state_region = { is_homeland = cu:north_german } }
+                    set_state_owner = root
+                }
+                set_variable = {
+                    name = merge_the_confederation_var
+                    months = 60
+                }
+            }
+            random_country = {
+                limit = {
+                    country_is_in_europe = yes
+                    any_scope_state = {
+                        state_is_in_europe = yes
+                        state_region = { is_homeland = cu:north_german }
+                    }
+                    relations:root > 30
+                    NOR = {
+                        has_attitude = {
+                            who = prev
+                            attitude = wary
+                        }
+                        has_attitude = {
+                            who = prev
+                            attitude = antagonistic
+                        }
+                    }
+                    country_rank < rank_value:major_power
+                    any_neighbouring_state = {
+                        state_is_in_europe = yes
+                        owner = root
+                    }
+                }
+                save_temporary_scope_as = north_german_country_scope
+            }
+        }
+        scope:north_german_country_scope = {
+            every_scope_state = {
+                limit = {
+                    state_is_in_europe = yes
+                    state_region = { is_homeland = cu:north_german }
+                }
+                set_state_owner = root
+                set_state_type = incorporated
+            }
+        }
+        create_diplomatic_pact = {
+            country = scope:north_german_country_scope
+            type = puppet
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+form_the_confederation_button = {
+    name = form_the_confederation_button
+    desc = form_the_confederation_button_desc
+
+    visible = {
+        country_is_in_europe = yes
+        country_has_primary_culture = cu:north_german
+        NOT = { c:NGF ?= this }
+    }
+
+    possible = {
+        any_state = {
+            state_region = { is_homeland = cu:north_german }
+            owner = root
+            count >= 10
+        }
+    }
+
+    effect = {
+        change_tag = NGF
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+merge_rhine_confederation_button = {
+    name = merge_rhine_confederation_button
+    desc = merge_rhine_confederation_button_desc
+
+    visible = {
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:rhine }
+            }
+        }
+        country_has_primary_culture = cu:rhine
+        NOT = { has_variable = merge_rhine_confederation_var }
+    }
+
+    possible = {
+        NOT = { has_variable = merge_rhine_confederation_var }
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:rhine }
+            }
+            relations:root > 30
+            NOR = {
+                has_attitude = {
+                    who = prev
+                    attitude = wary
+                }
+                has_attitude = {
+                    who = prev
+                    attitude = antagonistic
+                }
+            }
+            country_rank < rank_value:major_power
+            any_neighbouring_state = {
+                state_is_in_europe = yes
+                owner = root
+            }
+        }
+    }
+
+    effect = {
+        hidden_effect = {
+            every_subject_or_below = {
+                every_scope_state = {
+                    limit = { state_region = { is_homeland = cu:rhine } }
+                    set_state_owner = root
+                }
+                set_variable = {
+                    name = merge_rhine_confederation_var
+                    months = 60
+                }
+            }
+            random_country = {
+                limit = {
+                    country_is_in_europe = yes
+                    any_scope_state = {
+                        state_is_in_europe = yes
+                        state_region = { is_homeland = cu:rhine }
+                    }
+                    relations:root > 30
+                    NOR = {
+                        has_attitude = {
+                            who = prev
+                            attitude = wary
+                        }
+                        has_attitude = {
+                            who = prev
+                            attitude = antagonistic
+                        }
+                    }
+                    country_rank < rank_value:major_power
+                    any_neighbouring_state = {
+                        state_is_in_europe = yes
+                        owner = root
+                    }
+                }
+                save_temporary_scope_as = rhine_country_scope
+            }
+        }
+        scope:rhine_country_scope = {
+            every_scope_state = {
+                limit = {
+                    state_is_in_europe = yes
+                    state_region = { is_homeland = cu:rhine }
+                }
+                set_state_owner = root
+                set_state_type = incorporated
+            }
+        }
+        create_diplomatic_pact = {
+            country = scope:rhine_country_scope
+            type = puppet
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+merge_the_confederation2_button = {
+    name = merge_the_confederation2_button
+    desc = merge_the_confederation2_button_desc
+
+    visible = {
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:south_german }
+            }
+        }
+        country_has_primary_culture = cu:south_german
+        NOT = { has_variable = merge_the_confederation2_var }
+    }
+
+    possible = {
+        any_country = {
+            country_is_in_europe = yes
+            any_scope_state = {
+                state_is_in_europe = yes
+                state_region = { is_homeland = cu:south_german }
+            }
+            NOT = { c:TYR ?= this }
+            relations:root > 30
+            NOR = {
+                has_attitude = {
+                    who = prev
+                    attitude = wary
+                }
+                has_attitude = {
+                    who = prev
+                    attitude = antagonistic
+                }
+            }
+            country_rank < rank_value:major_power
+            any_neighbouring_state = {
+                state_is_in_europe = yes
+                owner = root
+            }
+        }
+    }
+
+    effect = {
+        hidden_effect = {
+            every_subject_or_below = {
+                every_scope_state = {
+                    limit = { state_region = { is_homeland = cu:south_german } }
+                    set_state_owner = root
+                }
+                set_variable = {
+                    name = merge_the_confederation2_var
+                    months = 60
+                }
+            }
+            random_country = {
+                limit = {
+                    country_is_in_europe = yes
+                    any_scope_state = {
+                        state_is_in_europe = yes
+                        state_region = { is_homeland = cu:south_german }
+                    }
+                    relations:root > 30
+                    NOR = {
+                        has_attitude = {
+                            who = prev
+                            attitude = wary
+                        }
+                        has_attitude = {
+                            who = prev
+                            attitude = antagonistic
+                        }
+                    }
+                    country_rank < rank_value:major_power
+                    any_neighbouring_state = {
+                        state_is_in_europe = yes
+                        owner = root
+                    }
+                }
+                save_temporary_scope_as = south_german_country_scope
+            }
+        }
+        scope:south_german_country_scope = {
+            every_scope_state = {
+                limit = {
+                    state_is_in_europe = yes
+                    state_region = { is_homeland = cu:south_german }
+                }
+                set_state_owner = root
+                set_state_type = incorporated
+            }
+        }
+        create_diplomatic_pact = {
+            country = scope:south_german_country_scope
+            type = puppet
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+form_the_confederation2_button = {
+    name = form_the_confederation2_button
+    desc = form_the_confederation2_button_desc
+
+    visible = {
+        country_is_in_europe = yes
+        country_has_primary_culture = cu:south_german
+        NOT = { c:SGF ?= this }
+    }
+
+    possible = {
+        any_state = {
+            state_region = { is_homeland = cu:south_german }
+            owner = root
+            count >= 8
+        }
+    }
+
+    effect = {
+        change_tag = SGF
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+republican_voice_1_button = {
+    name = republican_voice_1_button
+    desc = republican_voice_1_button_desc
+
+    visible = {
+        NOT = { has_variable = republican_voice_1_var }
+    }
+
+    possible = {
+        OR = {
+            any_revolution_ongoing = yes
+            any_interest_group = {
+                is_in_government = yes
+                leader = {
+                    has_ideology = ideology:ideology_authoritarian
+                }
+            }
+            ruler = { has_ideology = ideology:ideology_authoritarian }
+        }
+    }
+
+    effect = {
+        set_variable = republican_voice_1_var
+        activate_law = law_type:law_combination_acts
+        activate_law = law_type:law_censorship
+        if = {
+            limit = { has_technology_researched = central_archives }
+            activate_law = law_type:law_secret_police
+        }
+        else_if = {
+            activate_law = law_type:law_national_guard
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+republican_voice_2_button = {
+    name = republican_voice_2_button
+    desc = republican_voice_2_button_desc
+
+    visible = {
+        always = yes
+    }
+
+    possible = {
+        NOR = {
+            has_law = law_type:law_no_police
+            has_law = law_type:law_right_of_assembly
+            has_law = law_type:law_protected_speech
+        }
+        NOT = {
+            has_modifier = modifier_seal_up_political_activities
+        }
+    }
+
+    effect = {
+        add_modifier = {
+            name = modifier_seal_up_political_activities
+            months = 12
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+republican_voice_3_button = {
+    name = republican_voice_3_button
+    desc = republican_voice_3_button_desc
+
+    visible = {
+        always = yes
+    }
+
+    possible = {
+        ig:ig_armed_forces = {
+            is_marginal = no
+            ig_approval > 0
+        }
+        any_civil_war = {
+            civil_war_progress_high = yes
+            is_civil_war_type = revolution
+        }
+        NOT = { has_variable = republican_voice_3_var }
+    }
+
+    effect = {
+        set_variable = {
+            name = republican_voice_3_var
+            months = 12
+        }
+        add_modifier = {
+            name = modifier_military_suppression
+            months = 6
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+republican_voice_4_button = {
+    name = republican_voice_4_button
+    desc = republican_voice_4_button_desc
+
+    visible = {
+        NOT = { has_variable = republican_voice_4_var }
+    }
+
+    possible = {
+        NOT = { has_law = law_type:law_poor_laws }
+    }
+
+    effect = {
+        activate_law = law_type:law_poor_laws
+        add_loyalists = {
+            value = 0.2
+            strata = lower
+        }
+        add_modifier = {
+            name = modifier_economic_concessions
+            months = 12
+        }
+        set_variable = republican_voice_4_var
+    }
+    ai_chance = {
+        value = 10
+    }
+}

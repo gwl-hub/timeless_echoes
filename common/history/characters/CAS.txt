@@ -1,0 +1,5 @@
+c:CAS ?= {
+    create_character = {
+        template = leader_cas_mazzini
+    }
+}

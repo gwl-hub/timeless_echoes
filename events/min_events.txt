@@ -1,0 +1,176 @@
+namespace = min_events
+
+min_events.1 = { #there's a plot to kill your ruler
+    type = country_event
+    placement = root
+
+    duration = 3
+
+    title = min_events.1.t
+    desc = min_events.1.d
+    flavor = min_events.1.f
+
+    event_image = {
+        video = "southamerica_public_figure_assassination"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    #cooldown = { days = long_modifier_time }
+
+    icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+    trigger = {
+        #统合华夏日志触发
+    }
+
+    immediate = {}
+
+    option = {
+        name = min_events.1.a
+        default_option = yes
+        every_subject_or_below = {
+            add_primary_culture = cu:han
+            every_scope_state = { add_homeland = cu:han }
+            change_relations = { country = root value = 100 }
+        }
+        add_modifier = {
+            name = modifier_min_5
+        }
+    }
+    option = {
+        name = min_events.1.b
+        every_subject_or_below = {
+            root = { annex_with_incorporation = prev }
+        }
+    }
+}
+
+min_events.2 = {
+    type = country_event
+    placement = ROOT
+
+    title = min_events.2.t
+    desc = min_events.2.d
+    flavor = min_events.2.f
+
+    event_image = {
+        video = "southamerica_public_figure_assassination"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    on_opened_soundeffect = "event:/SFX/Events/misc/2Characters"
+
+    icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+    duration = 3
+
+    #dlc = dlc004
+
+    cooldown = { months = 24 }
+
+    trigger = {
+        NOT = { has_variable = te_min_startup_var }
+    }
+    immediate = {
+        set_variable = {
+            name = te_min_startup_var
+            months = 60
+        }
+        ruler = {
+            save_scope_as = te_min_ruler
+        }
+    }
+    option = { # 支持共和
+        name = min_events.2.a
+        custom_tooltip = {
+            text = supporting_republicans_tt
+        }
+        if = {
+            limit = {
+                has_variable = supporting_republicans_var
+            }
+            remove_variable = supporting_republicans_var
+        }
+        custom_tooltip = {
+            text = te_republicans_progress_increase_10_tt
+            je:TE_republicans_monarchists = {
+                add_progress = { value = 10 name = divided_republicans_progress_bar }
+            }
+        }
+        set_variable = supporting_bonapartist_var
+        set_variable = {
+            name = te_republicans_effects_1
+            value = yes
+            months = 12
+        }
+        remove_variable = te_republicans_effects_2
+    }
+    option = { # 支持君主
+        name = min_events.2.b
+        default_option = yes
+        custom_tooltip = {
+            text = supporting_monarchists_tt
+        }
+        if = {
+            limit = {
+                has_variable = support_monarchists_var
+            }
+            remove_variable = support_monarchists_var
+        }
+        custom_tooltip = {
+            text = te_monarchists_progress_increase_10_tt
+            je:TE_republicans_monarchists = {
+                add_progress = { value = 10 name = divided_monarchists_progress_bar }
+            }
+        }
+        set_variable = support_monarchists_var
+        set_variable = {
+            name = te_republicans_effects_2
+            value = yes
+            months = 12
+        }
+        remove_variable = te_republicans_effects_1
+    }
+    option = {
+        name = min_events.2.c
+        random_interest_group = {
+            limit = {
+                is_marginal = no
+                law_stance = {
+                    law = law_type:law_monarchy
+                    value > neutral
+                }
+            }
+            add_modifier = {
+                name = fra_republican_sentiment
+                months = normal_modifier_time
+            }
+        }
+        add_radicals = {
+            value = medium_radicals
+            strata = upper
+        }
+    }
+    option = {
+        name = min_events.2.d1
+        random_interest_group = {
+            limit = {
+                OR = {
+                    law_stance = {
+                        law = law_type:law_presidential_republic
+                        value > neutral
+                    }
+                }
+            }
+            add_modifier = {
+                name = fra_republican_sentiment
+                months = normal_modifier_time
+            }
+        }
+        add_radicals = {
+            value = medium_radicals
+            strata = lower
+        }
+    }
+}

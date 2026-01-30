@@ -1,0 +1,151 @@
+te_min_weekly_pulse_republicans_progress = {
+    set_variable = { name = republicans_progress_from_characters value = 0 }
+    set_variable = { name = republicans_progress_from_igs value = 0 }
+    set_variable = { name = republicans_progress_from_military value = 0 }
+    set_variable = { name = republicans_progress_from_legitimacy value = root.government_legitimacy }
+    #From Characters
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_republican_min
+        }
+        ROOT = {
+            change_variable = { name = republicans_progress_from_characters add = prev.popularity }
+        }
+    }
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_industrial_commercia_min
+        }
+        ROOT = {
+            change_variable = { name = republicans_progress_from_characters add = prev.popularity }
+        }
+    }
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_libertarian_min
+        }
+        ROOT = {
+            change_variable = { name = republicans_progress_from_characters add = prev.popularity }
+        }
+    }
+    change_variable = { name = republicans_progress_from_characters divide = 100 }
+    # From Interest Groups
+    every_interest_group = {
+        limit = {
+            leader = {
+                OR = {
+                    has_ideology = ideology:ideology_republican_min
+                    has_ideology = ideology:ideology_industrial_commercia_min
+                    has_ideology = ideology:ideology_libertarian_min
+                }
+            }
+        }
+        ROOT = {
+            set_variable = { name = te_ig_weight value = prev.ig_clout }
+        }
+        if = {
+            limit = {
+                is_in_government = yes
+            }
+            ROOT = {
+                change_variable = { name = te_ig_weight multiply = 3 }
+            }
+        }
+        ROOT = {
+            change_variable = { name = republicans_progress_from_igs add = var:te_ig_weight }
+        }
+    }
+    # From Buildings
+    every_scope_building = {
+        limit = {
+            OR = {
+                is_building_group = bg_light_industry
+                is_building_group = bg_heavy_industry
+            }
+            weekly_profit > 0
+        }
+        ROOT = {
+            change_variable = { name = republicans_progress_from_military add = prev.level }
+        }
+    }
+    change_variable = { name = republicans_progress_from_military divide = 100 }
+    # From Legitimacy
+    change_variable = { name = republicans_progress_from_legitimacy divide = 100 }
+    change_variable = { name = republicans_progress_from_legitimacy subtract = 0.5 }
+}
+
+te_min_weekly_pulse_monarchists_progress = {
+    set_variable = { name = monarchists_progress_from_characters value = 0 }
+    set_variable = { name = monarchists_progress_from_igs value = 0 }
+    set_variable = { name = monarchists_progress_from_farms value = 0 }
+    set_variable = { name = monarchists_progress_from_legitimacy value = root.government_legitimacy }
+    #From Characters
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_monarchist_min
+        }
+        ROOT = {
+            change_variable = { name = monarchists_progress_from_characters add = prev.popularity }
+        }
+    }
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_constitutionalists_min
+        }
+        ROOT = {
+            change_variable = { name = monarchists_progress_from_characters add = prev.popularity }
+        }
+    }
+    every_scope_character = {
+        limit = {
+            has_ideology = ideology:ideology_traditionalist_min
+        }
+        ROOT = {
+            change_variable = { name = monarchists_progress_from_characters add = prev.popularity }
+        }
+    }
+    change_variable = { name = monarchists_progress_from_characters divide = 100 }
+    # From Interest Groups
+    every_interest_group = {
+        limit = {
+            leader = {
+                OR = {
+                    has_ideology = ideology:ideology_monarchist_min
+                    has_ideology = ideology:ideology_constitutionalists_min
+                    has_ideology = ideology:ideology_traditionalist_min
+                }
+            }
+        }
+        ROOT = {
+            set_variable = { name = te_ig_weight value = prev.ig_clout }
+        }
+        if = {
+            limit = {
+                is_in_government = yes
+            }
+            ROOT = {
+                change_variable = { name = te_ig_weight multiply = 3 }
+            }
+        }
+        ROOT = {
+            change_variable = { name = monarchists_progress_from_igs add = var:te_ig_weight }
+        }
+    }
+    # From Buildings
+    every_scope_building = {
+        limit = {
+            is_building_group = bg_agriculture
+            NOT = {
+                is_building_group = bg_subsistence_agriculture
+            }
+            weekly_profit > 0
+        }
+        ROOT = {
+            change_variable = { name = monarchists_progress_from_farms add = prev.level }
+        }
+    }
+    change_variable = { name = monarchists_progress_from_farms divide = 100 }
+    # From Legitimacy
+    change_variable = { name = monarchists_progress_from_legitimacy divide = 100 }
+    change_variable = { name = monarchists_progress_from_legitimacy subtract = 0.5 }
+}

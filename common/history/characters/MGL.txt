@@ -1,0 +1,19 @@
+CHARACTERS = {
+    c:MGL = {
+        create_character = {
+            first_name = Khorloogiin
+            last_name = BeiErzhijin
+            culture = mongol
+            historical = yes
+            ruler = yes
+            ig_leader = no
+            noble = yes
+            birth_date = 1804.1.12
+            interest_group = ig_landowners
+            ideology = ideology_traditionalist
+            traits = {
+                wrathful
+            }
+        }
+    }
+}

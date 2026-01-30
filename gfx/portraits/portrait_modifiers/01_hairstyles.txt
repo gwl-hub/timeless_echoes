@@ -14,6 +14,13 @@
         }   
         weight = {
             base = 0
+            modifier = {
+                add = -100
+                OR = {
+                    chinese_manchu_queue_hairstyle_pops_trigger = yes
+                    chinese_manchu_queue_hairstyle_character_trigger = yes
+                }
+            }
         }
     }
 
@@ -48,8 +55,8 @@
             accessory = {
                 mode = replace
                 gene = hairstyles
-                template = chinese_hairstyles # note that chinese_hairstyles only inlcude Manchu hairstyles atm. 
-                range = { 0 1 } # For the randomness to work correctly
+                template = european_peasant_hair
+                range = { 0 1 }
             }
         }
         weight = {

@@ -1,0 +1,83 @@
+tiec_corruption_level_change = {
+
+}
+
+tiec_reform_level_change = {
+
+}
+
+modifier_amendment_effect = {
+    remove_modifier = modifier_Decaying_Empire
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" > 50
+                "scripted_bar_progress(corruption_progress_bar)" <= 70
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 1.2
+        }
+    }
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" > 70
+                "scripted_bar_progress(corruption_progress_bar)" <= 90
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 1.6
+        }
+    }
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" > 90
+                "scripted_bar_progress(corruption_progress_bar)" <= 100
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 1.8
+        }
+    }
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" > 30
+                "scripted_bar_progress(corruption_progress_bar)" <= 50
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 0.6
+        }
+    }
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" > 10
+                "scripted_bar_progress(corruption_progress_bar)" <= 30
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 0.4
+        }
+    }
+    if = {
+        limit = {
+            je:je_eternity_phoenix = {
+                "scripted_bar_progress(corruption_progress_bar)" >= 0
+                "scripted_bar_progress(corruption_progress_bar)" <= 10
+            }
+        }
+        add_modifier = {
+            name = modifier_Decaying_Empire
+            multiplier = 0.2
+        }
+    }
+}

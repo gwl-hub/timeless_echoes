@@ -67,7 +67,7 @@ ai_strategy_default = {
 	}
 
 	# The chance that the AI will negotiate with an IG when trying to enact a specific law, 1 = 100%
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = country
 	# scope:law = law type being enacted
 	# scope:interest_group = IG to negotiate with
@@ -116,7 +116,7 @@ ai_strategy_default = {
 	}
 
 	# Added to willingness to support a country in diplomatic plays
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = supporting country doing the AI evaluation
 	# scope:country = country we're evaluating support for (either initiator or target)
 	# scope:enemy_country = the opposing side's leader
@@ -810,7 +810,7 @@ ai_strategy_default = {
 	}
 
 	# Added to base neutrality in diplomatic plays
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	diplomatic_play_neutrality = {
 		value = 50
 
@@ -824,7 +824,7 @@ ai_strategy_default = {
 	}
 
 	# Added to base boldness in diplomatic plays
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	diplomatic_play_boldness = {
 		value = 50
 
@@ -1030,7 +1030,7 @@ ai_strategy_default = {
 	}
 
 	# How many maneuvers are we OK with using up in the initial phase to add more wargoals
-	# Using this value in other strategies will function additively (values below 0 or above 1 have no further effect)
+	# 在其他策略中使用此值将产生累加效应 (values below 0 or above 1 have no further effect)
 	wargoal_maneuvers_fraction = {
 		value = 0.35
 
@@ -1063,25 +1063,25 @@ ai_strategy_default = {
 		# USA should Manifest a lot of Destiny
 		if = {
 			limit = {
-				has_journal_entry = je_manifest_destiny_mexico
+				#has_journal_entry = je_manifest_destiny_mexico
 				scope:enemy_country = {
 					OR = {
-						has_state_in_state_region = STATE_CALIFORNIA
-						has_state_in_state_region = STATE_NEVADA
-						has_state_in_state_region = STATE_UTAH
-						has_state_in_state_region = STATE_COLORADO
-						has_state_in_state_region = STATE_ARIZONA
-						has_state_in_state_region = STATE_NEW_MEXICO
-						has_state_in_state_region = STATE_TEXAS
-						has_state_in_state_region = STATE_KANSAS
-						has_state_in_state_region = STATE_OKLAHOMA # if they somehow lose it
+						has_state_in_state_region = STATE_WEST_VIRGINIA
+						has_state_in_state_region = STATE_VIRGINIA
+						has_state_in_state_region = STATE_KENTUCKY
+						has_state_in_state_region = STATE_TENNESSEE
+						has_state_in_state_region = STATE_NORTH_CAROLINA
+						has_state_in_state_region = STATE_MISSISSIPPI
+						has_state_in_state_region = STATE_ALABAMA
+						has_state_in_state_region = STATE_GEORGIA
+						has_state_in_state_region = STATE_SOUTH_CAROLINA
 					}
 				}
 			}
 			add = 0.25
 		}
 
-		# French Natural Borders
+		# 法兰西自然边界
 		if = {
 			limit = {
 				has_journal_entry = je_french_natural_borders
@@ -1095,7 +1095,7 @@ ai_strategy_default = {
 							state_region = {
 								is_homeland = cu:french
 							}
-							state_region = s:STATE_WALLONIA
+							state_region = s:STATE_ZEELAND
 							state_region = s:STATE_FLANDERS
 							state_region = s:STATE_RHINELAND
 							state_region = s:STATE_NORTH_RHINE
@@ -1120,21 +1120,21 @@ ai_strategy_default = {
 	}
 
 	# Chance each update that the AI is willing to start changing a law (1 = 1%)
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	change_law_chance = {
 		value = 1
 	}
 
 	# Which IGs should the AI try to put in power
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	pro_interest_groups = {}
 
 	# Which IGs should the AI try to avoid putting in power
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	anti_interest_groups = {}
 
 	# Which institutions should the AI prefer to invest in
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	institution_scores = {
 		institution_colonial_affairs = {
 			value = 10
@@ -1160,7 +1160,7 @@ ai_strategy_default = {
 	}
 
 	# How much value does the AI place on an obligation from another country?
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	obligation_value = {
 		value = 5
 
@@ -1307,15 +1307,15 @@ ai_strategy_default = {
 	# Positive values will act as a multiplier (ie 5 means AI will assign a 5x value to this IG)
 	# Negative values will act as a divisor (ie -5 means AI will assign a 0.2x value to this IG)
 	# The AI will still only consider the most legitimate government constellations, as set by define REFORM_GOVERNMENT_NUM_OPTIONS_TO_CHECK
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = country
 	# scope:interest_group = IG
 	interest_group_government_weight = {
 		value = 0
 	}
 
-	# How much does the AI desire a state owned by another country
-	# Using this value in other strategies will function additively
+	# AI对另一个国家所拥有的地区有多渴望？
+	# 在其他策略中使用此值将产生累加效应
 	# root = country
 	# scope:target_state = state
 	# scope:target_country = state owner
@@ -1644,36 +1644,6 @@ ai_strategy_default = {
 
 			if = {
 				limit = {
-					has_journal_entry = je_manifest_destiny_mexico
-				}
-
-				if = {
-					limit = {
-						scope:target_state = {
-							OR = {
-								state_region = s:STATE_COLORADO
-								state_region = s:STATE_UTAH
-								state_region = s:STATE_TEXAS
-								state_region = s:STATE_KANSAS
-								state_region = s:STATE_OKLAHOMA
-								state_region = s:STATE_ARIZONA
-								state_region = s:STATE_CALIFORNIA
-								state_region = s:STATE_NEVADA
-								state_region = s:STATE_NEW_MEXICO
-							}
-						}
-					}
-					add = 50
-
-					if = {
-						limit = { is_adjacent_to_state = scope:target_state }
-						multiply = 2
-					}
-				}
-			}
-
-			if = {
-				limit = {
 					has_journal_entry = je_conquer_oregon
 					scope:target_state = {
 						OR = {
@@ -1984,7 +1954,7 @@ ai_strategy_default = {
 	}
 
 	# How much does the AI desire a state owned by another country
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = country
 	# scope:target_state = state
 	# scope:target_country = state owner
@@ -2179,7 +2149,7 @@ ai_strategy_default = {
 	}
 
 	# How much does the AI desire another country as their subject
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root is the AI doing the evaluation, scope:target_country is prospective subject
 	subject_value = {
 		value = 0
@@ -2481,7 +2451,7 @@ ai_strategy_default = {
 	}
 
 	# How much does the AI desire becoming another country's subject
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root is the AI doing the evaluation, scope:overlord is prospective overlord
 	become_subject_value = {
 		value = -100
@@ -2674,7 +2644,7 @@ ai_strategy_default = {
 
 	# Recklessness multiplies the AI's estimation of its own strength, so at recklessness 2 it believes its forces to be twice as strong as they actually are
 	# The AI wants to have at least parity in what it believes its own forces to be and what the enemy forces are, so at recklessness 2 it's OK with only having 50% of the enemy strength
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	recklessness = {
 		value = 1
 
@@ -3082,7 +3052,7 @@ ai_strategy_default = {
 	}
 
 	# How likely is the AI to start a diplomatic play against another country if their attitude allows for it
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	aggression = {#模组调整
 		value = 0.5
 
@@ -4050,7 +4020,7 @@ ai_strategy_default = {
 	}
 
 	# How much construction output should the AI aim for
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	wanted_construction_output = {
 		# Accounts for the 2-10 free construction from base modifiers
 		if = {
@@ -4165,7 +4135,7 @@ ai_strategy_default = {
 	# Values below 0 have the opposite effect and thus also increase AI government spending
 	# +0.1 = +10% higher acceptable debt threshold for economic construction / +10% stricter budget requirements for government expenses
 	# Acceptable debt threshold for economic construction is capped at CONSTRUCTION_DEBT_PAUSE
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	economic_vs_government_spending_balance = {
 		value = 0.0
 		if = {
@@ -4196,18 +4166,18 @@ ai_strategy_default = {
 		value = wanted_army_size_script_value
 		# moved to script_values so this can be called outside of AI.
 		# How many levels of barracks should the AI have
-		# Using this value in other strategies will function additively
+		# 在其他策略中使用此值将产生累加效应
 	}
 
 	wanted_navy_size = {
 		value = wanted_navy_size_script_value
 		# moved to script_values so this can be called outside of AI.
 		# How many levels of naval base should the AI have
-		# Using this value in other strategies will function additively
+		# 在其他策略中使用此值将产生累加效应
 	}
 
 	# Set the weights for combat unit groups, this determines the ratio that the AI aims to have of each, and thus what unit types it adds to formations
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = country
 	# scope:military_formation = military formation
 	combat_unit_group_weights = {
@@ -4296,7 +4266,7 @@ ai_strategy_default = {
 	# How many conscript battalions should the AI aim to have for each regular battalion in a formation?
 	# root = country
 	# scope:military_formation = military formation
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	conscript_battalion_ratio = {
 		value = 0.5
 		if = {
@@ -4346,7 +4316,7 @@ ai_strategy_default = {
 
 	# What's the base AI desire to nationalize/privatize buildings
 	# Compares against NATIONALIZATION_DESIRE_NATIONALIZE_THRESHOLD & NATIONALIZATION_DESIRE_PRIVATIZE_THRESHOLD defines
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# A default value of 0 means the AI will tend to privatize most buildings
 	nationalization_desire = {
 		value = 0.0
@@ -4541,7 +4511,7 @@ ai_strategy_default = {
 	}
 
 	# How much does the AI want to liberate a specific tag, added to the wargoal score calculation for liberate_country
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# root = liberator
 	# scope:target = oppressor
 	liberate_country_scores = {
@@ -4578,7 +4548,7 @@ ai_strategy_default = {
 	}
 
 	# How important is it that the AI maintains an interest in a specific strategic region (added on top of region value calculations set in defines)
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	strategic_region_scores = {
 		region_anatolia = {
 			if = {
@@ -5109,7 +5079,7 @@ ai_strategy_default = {
 
 	# How likely should the AI be to have a particular strategic desire towards another country
 	# Trigger is used for filtering, so if it fails score will always be 0 from this strategy
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# scope:target_country = target country
 	secret_goal_scores = {#模组调整
 		none = {
@@ -6916,7 +6886,7 @@ ai_strategy_default = {
 	}
 
 	# How much should the AI value a wargoal against another country/state
-	# Using this value in other strategies will function additively
+	# 在其他策略中使用此值将产生累加效应
 	# scope:target_country = wargoal target country
 	# scope:target_state = wargoal target state (if any)
 	wargoal_scores = {

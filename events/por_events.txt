@@ -1,0 +1,274 @@
+namespace = por_events
+
+por_events.1 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = por_events.1.t
+    desc = por_events.1.d
+    flavor = por_events.1.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+        c:ANL = {
+            save_scope_as = anl_scope
+        }
+    }
+
+    option = {
+        name = por_events.1.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        add_primary_culture = cu:maghrebi
+        add_primary_culture = cu:berber
+        add_primary_culture = cu:bidan
+        random_scope_state = {
+            limit = {
+                state_is_in_europe = yes
+                is_incorporated = yes
+            }
+            create_building={
+                building="building_university"
+                level=1
+                reserves=1
+            }
+        }
+        add_modifier = {
+            name = modifier_dawn_of_iberia
+            days = long_modifier_time
+        }
+        hidden_effect = {
+            every_state = {
+                limit={
+                    state_region = {
+                        is_homeland =cu:maghrebi
+                        is_homeland =cu:berber
+                        is_homeland =cu:bidan
+                    }
+                }
+                add_claim = root
+            }
+        }
+        add_loyalists = {
+            value = 0.3
+        }
+    }
+
+    option = {
+        name = por_events.1.b
+        ai_chance = {
+            base = 50
+        }
+        hidden_effect = {
+            change_infamy = 0
+            scope:anl_scope = {
+                trigger_event = {
+                    id = por_events.2
+                    days = 3
+                    popup = yes
+                }
+            }
+        }
+        add_modifier = {
+            name = modifier_lusitanian_crusade
+            days = long_modifier_time
+        }
+    }
+}
+
+por_events.2 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = por_events.2.t
+    desc = por_events.2.d
+    flavor = por_events.2.f
+
+    event_image = {
+        video = "middleeast_courtroom_upheaval"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+        c:POR = {
+            save_scope_as = por_scope
+        }
+    }
+
+    option = {
+        name = por_events.2.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        scope:por_scope = {
+            trigger_event = {
+                id = por_events.3
+                popup = yes
+                days = 3
+            }
+        }
+        hidden_effect = {
+            scope:por_scope = {
+                set_secret_goal = {
+                    country = root
+                    secret_goal = protect
+                }
+                change_relations = { country = root value = 100 }
+            }
+        }
+    }
+
+    option = {
+        name = por_events.2.b
+        ai_chance = {
+            base = 50
+        }
+        hidden_effect = {
+            scope:por_scope = {
+                set_secret_goal = {
+                    country = root
+                    secret_goal = conquer
+                }
+                change_relations = { country = root value = -100 }
+            }
+        }
+        scope:por_scope = {
+            trigger_event = {
+                id = por_events.4
+                popup = yes
+                days = 3
+            }
+        }
+    }
+}
+
+por_events.3 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = por_events.3.t
+    desc = por_events.3.d
+    flavor = por_events.3.f
+
+    event_image = {
+        video = "middleeast_courtroom_upheaval"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+        c:ANL = {
+            save_scope_as = anl_scope
+        }
+    }
+
+    option = {
+        name = por_events.3.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        create_diplomatic_pact = {
+            country = c:ANL
+            type = personal_union
+        }
+        hidden_effect = {
+            scope:anl_scope = {
+                set_secret_goal = {
+                    country = root
+                    secret_goal = befriend
+                }
+            }
+        }
+    }
+}
+
+por_events.4 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = por_events.4.t
+    desc = por_events.4.d
+    flavor = por_events.4.f
+
+    event_image = {
+        video = "middleeast_courtroom_upheaval"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+        c:ANL = {
+            save_scope_as = anl_scope
+        }
+    }
+
+    option = {
+        name = por_events.4.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        end_truce = scope:anl_scope
+        every_scope_treaty = {
+            withdraw = {
+                country = scope:anl_scope
+            }
+        }
+        scope:anl_scope = {
+            every_scope_state = {
+                limit = {
+                    state_is_in_europe = yes
+                }
+                state_region = {
+                    add_claim = root
+                }
+            }
+        }
+        hidden_effect = {
+            scope:anl_scope = {
+                set_secret_goal = {
+                    country = root
+                    secret_goal = antagonize
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,47 @@
+CHARACTERS = {
+    c:JPN = {
+        create_character = {
+            first_name = jp_Lai_qi
+            last_name = jp_Yuan
+            culture = japanese
+            historical = yes
+            ruler = yes
+            noble = yes
+            birth_date = 1803.2.25
+            interest_group = ig_landowners
+            ideology = ideology_traditionalist
+            traits = {
+                compliant
+            }
+        }
+        create_character = {
+            first_name = jp_LongWu
+            last_name = jp_BeiTiao
+            culture = japanese
+            historical = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1799.11.2
+            interest_group = ig_landowners
+            ideology = ideology_ethno_nationalist
+            traits = {
+                ruthless
+            }
+        }
+        create_character = {
+            first_name = jp_Qian
+            last_name = jp_ZuLi
+            culture = japanese
+            historical = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1802.6.19
+            interest_group = ig_armed_forces
+            ideology = ideology_jingoist_leader
+            traits = {
+                ambitious
+                arrogant
+            }
+        }
+    }
+}

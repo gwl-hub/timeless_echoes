@@ -1,0 +1,102 @@
+corruption_progress_bar = {
+    name = "corruption_progress_bar"
+    desc = "corruption_progress_bar_desc"
+
+    start_value = 50
+    min_value = 0
+    max_value = 100
+
+    default = yes
+
+    monthly_progress = {
+        add = {
+            desc = "byz_corruption_improve_tt"
+            value = 0.5
+            multiply = var:corruption_level_var
+        }
+        subtract = {
+            desc = "byz_finish_tt"
+            value = var:byz_light
+            multiply = 0.25
+        }
+        subtract = {
+            desc = "byz_law_enacting_tt"
+            if = {
+                limit = {
+                    enacting_any_law = yes
+                }
+                value = 0.4
+            }
+        }
+        subtract = {
+            desc = "byz_university_tt"
+            if = {
+                limit = {
+                    any_scope_building = {
+                        is_building_type = building_university
+                        level >= 5
+                    }
+                }
+                value = 0.2
+            }
+        }
+        subtract = {
+            desc = "byz_average_sol_tt"
+            if = {
+                limit = {
+                    root.average_sol > 11
+                }
+                value = 0.2
+            }
+        }
+    }
+}
+
+reform_progress_bar = {
+    name = "reform_progress_bar"
+    desc = "reform_progress_bar_desc"
+
+    start_value = 0
+    min_value = 0
+    max_value = 100
+
+    default_bad = yes
+
+    monthly_progress = {
+        add = {
+            desc = "byz_law_enacting_tt"
+            if = {
+                limit = {
+                    enacting_any_law = yes
+                }
+                value = 0.2
+            }
+        }
+        add = {
+            desc = "byz_university_tt"
+            if = {
+                limit = {
+                    any_scope_building = {
+                        is_building_type = building_university
+                        level >= 5
+                    }
+                }
+                value = 0.2
+            }
+        }
+        add = {
+            desc = "byz_average_sol_tt"
+            if = {
+                limit = {
+                    root.average_sol > 11
+                }
+                value = 0.2
+            }
+        }
+        add = {
+            desc = "byz_finish_tt"
+            value = var:byz_light
+            multiply = 0.25
+        }
+    }
+}

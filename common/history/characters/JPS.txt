@@ -1,0 +1,33 @@
+CHARACTERS = {
+    c:JPS = {
+        create_character = {
+            first_name = jp_MingLiang
+            last_name = Yamato
+            culture = japanese
+            historical = yes
+            ruler = yes
+            noble = yes
+            birth_date = 1812.12.6
+            interest_group = ig_landowners
+            ideology = ideology_moderate
+            traits = {
+                cautious
+            }
+        }
+        create_character = {
+            first_name = jp_Huan_Chun
+            last_name = Yamato
+            culture = japanese
+            historical = yes
+            heir = yes
+            noble = yes
+            birth_date = 1818.4.21
+            interest_group = ig_intelligentsia
+            ideology = ideology_reformer
+            traits = {
+                direct
+                pious
+            }
+        }
+    }
+}

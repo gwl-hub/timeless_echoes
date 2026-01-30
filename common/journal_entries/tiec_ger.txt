@@ -391,13 +391,11 @@ je_ger_3 = {
                 has_law = law_type:law_presidential_republic
                 has_law = law_type:law_parliamentary_republic
             }
-            AND = {
-                any_country = {
-                    country_is_in_europe = yes
-                    OR = {
-                        socialist_revolution_ongoing = yes
-                        liberal_revolution_ongoing = yes
-                    }
+            any_country = {
+                country_is_in_europe = yes
+                OR = {
+                    socialist_revolution_ongoing = yes
+                    liberal_revolution_ongoing = yes
                 }
             }
         }

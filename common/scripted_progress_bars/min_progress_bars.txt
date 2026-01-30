@@ -1,0 +1,410 @@
+divided_republicans_progress_bar = {
+	name = "divided_republicans_progress_bar"
+	desc = "divided_republicans_progress_bar_desc" #This will be printed on the left side of the progress bar
+  	second_desc = "PROGRESS_BAR_TEXT3" #This will be printed on the right side of the progress bar
+
+	start_value = 10
+	min_value = 0
+	max_value = 360
+    
+  #Use one of these types of progressbars:
+	#double_sided_gold = yes
+  	#default_green = yes
+	#default_bad = yes
+	default = yes
+	#double_sided_gold = yes
+	#double_sided_bad = yes
+
+  #These progress bar weekly/monthly/yearly progress updates executes before the weekly/monthly/yearly JE pulses
+	#weekly_progress = {
+	#	add = {
+	#		desc = "PROGRESS_BAR_ADD_WEEKLY_DESC2"
+	#		value = 360
+	#	}
+	#}
+	monthly_progress = {
+		if = {
+			limit = {
+				NOT = {
+					has_variable = te_min_progress_finish
+				}
+			}
+			add = {
+				desc = "republicans_progress_from_characters"
+				value = owner.var:republicans_progress_from_characters
+			}
+			add = {
+				desc = "republicans_progress_from_igs"
+				value = owner.var:republicans_progress_from_igs
+			}
+			add = {
+				desc = "republicans_progress_from_military"
+				value = owner.var:republicans_progress_from_military
+			}
+			add = {
+				desc = "republicans_progress_from_legitimacy"
+				value = owner.var:republicans_progress_from_legitimacy
+			}
+		}
+		else_if = {
+			limit = {
+				has_variable = te_republicans_effects_1
+			}
+			add = {
+				desc = "republicans_progress_from_effects"
+				value = 1
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+divided_monarchists_progress_bar = {
+	name = "divided_monarchists_progress_bar"
+	desc = "divided_monarchists_progress_bar_desc" #This will be printed on the left side of the progress bar
+  	second_desc = "PROGRESS_BAR_TEXT3" #This will be printed on the right side of the progress bar
+
+	start_value = 10
+	min_value = 0
+	max_value = 360
+    
+  #Use one of these types of progressbars:
+	#double_sided_gold = yes
+  	#default_green = yes
+	default_bad = yes
+	#default = yes
+	#double_sided_gold = yes
+	#double_sided_bad = yes
+
+  #These progress bar weekly/monthly/yearly progress updates executes before the weekly/monthly/yearly JE pulses
+	weekly_progress = {
+		
+	}
+	monthly_progress = {
+		if = {
+			limit = {
+				has_law = law_type:law_monarchy
+			}
+			add = {
+				desc = "monarchists_progress_from_law"
+				value = 0.2
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_variable = te_min_progress_finish
+				}
+			}
+			add = {
+				desc = "monarchists_progress_from_characters"
+				value = owner.var:monarchists_progress_from_characters
+			}
+			add = {
+				desc = "monarchists_progress_from_igs"
+				value = owner.var:monarchists_progress_from_igs
+			}
+			add = {
+				desc = "monarchists_progress_from_farms"
+				value = owner.var:monarchists_progress_from_farms
+			}
+			add = {
+				desc = "monarchists_progress_from_legitimacy"
+				value = owner.var:monarchists_progress_from_legitimacy
+			}
+		}
+		else_if = {
+			limit = {
+				has_variable = te_republicans_effects_2
+			}
+			add = {
+				desc = "monarchists_progress_from_effects"
+				value = 1
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+
+byz_spread_orthodoxy_progress_bar = {
+	name = "byz_spread_orthodoxy_progress_bar"
+	desc = "byz_spread_orthodoxy_progress_bar_desc" #This will be printed on the left side of the progress bar
+ # second_desc = "PROGRESS_BAR_TEXT3" #This will be printed on the right side of the progress bar
+
+	start_value = 0
+	min_value = 0
+	max_value = 120
+    
+  #Use one of these types of progressbars:
+	#double_sided_gold = yes
+  	#default_green = yes
+	#default_bad = yes
+	default = yes
+	#double_sided_gold = yes
+	#double_sided_bad = yes
+
+	weekly_progress = {
+	}
+	monthly_progress = {
+		add = {
+			desc = "byz_spread_orthodoxy_progress_bar_desc1"
+			if = {
+				limit = {
+					this = c:BYZ
+					country_turmoil < 0.15
+				}
+				value = 1
+			} 
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+
+land_of_silk_progress_bar = {
+	name = "land_of_silk_progress_bar"
+	desc = "land_of_silk_progress_bar_desc1" #This will be printed on the left side of the progress bar
+  	second_desc = "land_of_silk_progress_bar_desc2" #This will be printed on the right side of the progress bar
+
+	start_value = 60
+	min_value = 0
+	max_value = 120
+    
+  #Use one of these types of progressbars:
+	#double_sided_gold = yes
+  	#default_green = yes
+	#default_bad = yes
+	#default = yes
+	double_sided_gold = yes
+	#double_sided_bad = yes
+
+  #These progress bar weekly/monthly/yearly progress updates executes before the weekly/monthly/yearly JE pulses
+	weekly_progress = {
+
+	}
+	monthly_progress = {
+		add = {
+			desc = "te_progress_from_farms"
+			value = owner.var:te_progress_from_farms
+		}
+		subtract = {
+			desc = "te_progress_from_industry"
+			value = 1 + owner.var:te_progress_from_industry
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+moment_choice_progress_bar = {
+	name = "moment_choice_progress_bar"
+	desc = "moment_choice_progress_bar_desc" #This will be printed on the left side of the progress bar
+    #second_desc = "PROGRESS_BAR_TEXT3" #This will be printed on the right side of the progress bar
+
+	start_value = 0
+	min_value = 0
+	max_value = 60
+    
+  #Use one of these types of progressbars:
+	#double_sided_gold = yes
+  	#default_green = yes
+	#default_bad = yes
+	default = yes
+	#double_sided_gold = yes
+	#double_sided_bad = yes
+
+  #These progress bar weekly/monthly/yearly progress updates executes before the weekly/monthly/yearly JE pulses
+	monthly_progress = {
+		if = {
+			limit = {
+				has_variable = ideology_selected
+			}
+			add = {
+				desc = "PROGRESS_BAR_ADD_MONTHLY_DESC0"
+				value = 1
+			}
+			add = {
+				desc = "PROGRESS_BAR_ADD_MONTHLY_DESC1"
+				if = {
+					limit = {
+						NOT = { has_law = law_type:law_serfdom }
+					}
+					value = 0.25
+				}
+			}
+			add = {
+				desc = "PROGRESS_BAR_ADD_MONTHLY_DESC2"
+				if = {
+					limit = {
+						NOT = { has_law = law_type:law_no_schools }
+					}
+					value = 0.25
+				}
+			}
+			add = {
+				desc = "PROGRESS_BAR_ADD_MONTHLY_DESC3"
+				if = {
+					limit = {
+						NOT = { has_law = law_type:law_no_police }
+					}
+					value = 0.25
+				}
+			}
+			add = {
+				desc = "PROGRESS_BAR_ADD_MONTHLY_DESC4"
+				if = {
+					limit = {
+						NOT = { has_law = law_type:law_closed_borders }
+					}
+					value = 0.25
+				}
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+
+#吕宋(lzn)
+lzn_republican_progress_bar = {
+	name = "lzn_republican_progress_bar"
+	desc = "lzn_republican_progress_bar_desc"
+
+	start_value = 20
+	min_value = 0
+	max_value = 220
+
+	default_bad = yes
+	
+	monthly_progress = {
+		add = {
+			desc = "republican_progress_from_characters"
+			value = owner.var:te_lzn_republican_progress_from_characters
+		}
+		add = {
+			desc = "republican_progress_from_prestige"
+			value = owner.var:te_lzn_republican_progress_from_prestige
+		}
+		add = {
+			desc = "republican_progress_from_turmoil"
+			value = owner.var:te_lzn_republican_progress_from_turmoil
+		}
+		add = {
+			desc = "republican_progress_from_tech"
+			value = owner.var:te_lzn_republican_progress_from_tech
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+lzn_army_progress_bar = {
+	name = "lzn_army_progress_bar"
+	desc = "lzn_army_progress_bar_desc"
+
+	start_value = 0
+	min_value = 0
+	max_value = 220
+    
+  	default_green = yes
+
+	monthly_progress = {
+		add = {
+			desc = "army_progress_from_characters"
+			value = owner.var:te_lzn_army_progress_from_characters
+		}
+		add = {
+			desc = "army_progress_from_navy"
+			value = owner.var:te_lzn_army_progress_from_navy
+		}
+		add = {
+			desc = "army_progress_from_legitimacy"
+			value = owner.var:te_lzn_army_progress_from_legitimacy
+		}
+		add = {
+			desc = "army_progress_from_industry"
+			value = owner.var:te_lzn_army_progress_from_industry
+		}
+	}
+	yearly_progress = {
+	}
+}
+
+
+#赛里斯(FRC)
+frc_national_rupture_progress_bar = {#华夏派 | 法兰西派
+	name = "frc_national_rupture_progress_bar"
+	desc = "frc_national_rupture_progress_bar_desc1" #华夏派
+  	second_desc = "frc_national_rupture_progress_bar_desc2" #法兰西派
+
+	start_value = 50
+	min_value = 0
+	max_value = 100
+    
+    double_sided_bad = yes
+
+    weekly_progress = {
+    	if {
+			limit = { root.var:frc_french_han_culture_improve_var_from_characters > 0 }
+	    	add = {
+	    		value = 0.05
+	    	}
+	    }
+	    if {
+			limit = { root.var:frc_french_han_culture_improve_var_from_characters > 0 }
+	    	add = {
+	    		value = 0.1
+	    	}
+	    }
+	    add = {
+	    	value = var:frc_french_han_culture_improve_var_from_igs
+	    }
+	}
+
+	monthly_progress = {
+		add = {
+			desc = "frc_culture_improve_distinction_var_from_igs_tt"
+			value = root.var:frc_culture_improve_distinction_var_from_igs
+		}
+		add = {
+			desc = "frc_culture_improve_distinction_var_from_characters_tt"
+			value = root.var:frc_culture_improve_distinction_var_from_characters
+		}
+	}
+}
+
+frc_national_integration_progress_bar = {
+	name = "frc_national_integration_progress_bar"
+	desc = "frc_national_integration_progress_bar_desc"
+
+	start_value = 0
+	min_value = 0
+	max_value = 50
+
+	default = yes
+
+	weekly_progress = {
+		if {
+			limit = { root.var:frc_french_han_culture_improve_var_from_characters > 0 }
+	    	add = {
+	    		value = 0.1
+	    	}
+	    }
+	}
+
+	monthly_progress = {
+		add = {
+			desc = "frc_french_han_culture_improve_var_from_igs_tt"
+			value = root.var:frc_french_han_culture_improve_var_from_igs
+		}
+		add = {
+			desc = "frc_french_han_culture_improve_var_from_characters_tt"
+			value = root.var:frc_french_han_culture_improve_var_from_characters
+		}
+	}
+}

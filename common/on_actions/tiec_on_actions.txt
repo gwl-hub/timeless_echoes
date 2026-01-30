@@ -1,0 +1,9 @@
+on_game_started = {
+    1900_game_start = yes
+}
+
+1900_game_start = {
+    effect = {
+        
+    }
+}

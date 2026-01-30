@@ -738,3 +738,13 @@ JPN_communist = {
         texture = "JPN.dds"
     }
 }
+
+#喀喇契丹
+XIN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+
+    textured_emblem = {
+        texture = "XIN_1.dds"
+    }
+}

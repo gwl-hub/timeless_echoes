@@ -1,0 +1,21 @@
+CHARACTERS = {
+    c:MIN = {
+        create_character = {
+            first_name = ShengShuo
+            last_name = Zhu
+            culture = primary_culture
+            dna = zhushengshuo_dna
+            historical = yes
+            ruler = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1810.11.20
+            interest_group = ig_landowners
+            ideology = ideology_despotic_utopian
+            traits = {
+                erudite
+                reserved
+            }
+        }
+    }
+}

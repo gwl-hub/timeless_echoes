@@ -1,0 +1,20 @@
+CHARACTERS = {
+    c:BYZ ?={
+        create_character = {
+            first_name = Antonio_3
+            last_name = Tocco
+            historical = yes
+            ruler = yes
+            noble = yes
+            culture = pwun
+            birth_date = 1802.7.14
+            interest_group = ig_armed_forces
+            ideology = ideology_stratocratic
+            traits = {
+                rme_augustus
+                pious
+            }
+        }
+    }
+
+}

@@ -1,0 +1,46 @@
+pap_pxk_union_button = {
+    name = "pap_pxk_union_button"
+    desc = "pap_pxk_union_button_desc"
+    visible = {
+        NOT = { has_variable = pxk_union_var }
+        c:PXK ?= this
+    }
+    ai_chance = {
+        value = 0
+    }
+    possible = {
+        NOT = { has_variable = pxk_union_var }
+        c:PAP = { relations:root < -30 }
+    }
+    effect = {
+        hidden_effect = {
+            set_variable = pxk_union_var
+        }
+        activate_law = law_type:law_theocratic_feudalism
+        change_relations = {
+            country = c:PAP
+            value = 100
+        }
+        create_treaty = {
+            first_country = c:PXK
+            second_country = c:PAP
+            is_draft = no
+            binding_period = {
+                years = 99
+            }
+            articles_to_create = {
+                {
+                    article = money_transfer
+                    source_country = c:PXK
+                    target_country = c:PAP
+                    inputs = {
+                        { quantity = 1000 }
+                    }
+                }
+                {
+                    article = defensive_pact
+                }
+            }
+        }
+    }
+}

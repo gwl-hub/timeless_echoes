@@ -154,17 +154,6 @@ ASA = {
 	capital = STATE_GEORGIA
 }
 
-LOU = {
-	color = { 53 52 144 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { cajun afro_antillean }
-	capital = STATE_LOUISIANA
-}
-
 AGJ = {
 	color = { 111 56 200 }
 
@@ -525,8 +514,8 @@ LUX = {
 
 	tier = grand_principality
 
-	cultures = { wallonian north_german }
-	capital = STATE_WALLONIA
+	cultures = { rhine north_german }
+	capital = STATE_SAARLAND
 }
 
 MEC = {
@@ -802,7 +791,7 @@ SWI = {
 
 	tier = kingdom
 
-	capital = STATE_WEST_SWITZERLAND
+	capital = STATE_AARGAU
 	cultures = { alemannic francoprovencal }
 	religion = protestant
 }
@@ -990,7 +979,7 @@ SLO = {
 	tier = principality
 
 	cultures = { slovene }
-	capital = STATE_SLOVENIA
+	capital = STATE_CARNIOLA
 	is_named_from_capital = yes
 }
 
@@ -1848,10 +1837,10 @@ MGL = {
 
 	country_type = unrecognized
 
-	tier = kingdom
+	tier = empire
 
 	cultures = { mongol }
-	capital = STATE_URGA
+	capital = STATE_BEIJING
 }
 
 XIN = {
@@ -1911,17 +1900,6 @@ CAN = {
 	capital = STATE_ONTARIO
 }
 
-CHE = {
-	color = { 105  145  40 }
-
-	country_type = unrecognized
-
-	tier = principality
-
-	cultures = { cherokee }
-	capital = STATE_ARKANSAS
-}
-
 COL = {
 	color = { 198  113  133 }
 
@@ -1955,17 +1933,6 @@ CUB = {
 	cultures = { caribeno }
 	capital = STATE_WESTERN_CUBA
 	is_named_from_capital = yes
-}
-
-DES = {
-	color = { 125  92  110 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { yankee dixie }
-	capital = STATE_UTAH
 }
 
 DOM = {
@@ -2177,18 +2144,6 @@ NVS = {
 
 	cultures = { anglo_canadian }
 	capital = STATE_NEW_BRUNSWICK
-}
-
-TEX = {
-	color = { 4  39  104 }
-
-	country_type = recognized
-
-	tier = principality
-
-	cultures = { dixie }
-	capital = STATE_TEXAS
-	is_named_from_capital = yes
 }
 
 UCA = {
@@ -2518,17 +2473,6 @@ IBE = {
 	capital = STATE_NEW_CASTILE
 }
 
-ORG = {
-	color = { 138  80 126 }
-
-	country_type = colonial
-
-	tier = principality
-
-	cultures = { yankee anglo_canadian }
-	capital = STATE_OREGON
-}
-
 COM = {
 	color = { 0.522 0.447 0.38 }
 
@@ -2537,7 +2481,7 @@ COM = {
 	tier = principality
 
 	cultures = { comanche }
-	capital = STATE_TEXAS
+	capital = STATE_IGNISAXUM
 }
 
 SEQ = {
@@ -2548,29 +2492,7 @@ SEQ = {
 	tier = principality
 
 	cultures = { cherokee siouan }
-	capital = STATE_OKLAHOMA
-}
-
-DKT = {
-	color = { 0.522 0.447 0.38 }
-
-	country_type = decentralized
-
-	tier = principality
-
-	cultures = { dakota }
-	capital = STATE_MINNESOTA
-}
-
-LKT = {
-	color = { 0.522 0.447 0.38 }
-
-	country_type = decentralized
-
-	tier = principality
-
-	cultures = { dakota }
-	capital = STATE_SOUTH_DAKOTA
+	capital = STATE_GUIXU
 }
 
 NVJ = {
@@ -3728,7 +3650,7 @@ RHE = {
 
 	tier = principality
 
-	cultures = { north_german }
+	cultures = { rhine }
 	capital = STATE_NORTH_RHINE
 	is_named_from_capital = yes
 }
@@ -4043,7 +3965,7 @@ HRE = {
 
 	tier = empire
 
-	cultures = { north_german south_german czech rhine alemannic north_italian slovene }
+	cultures = { north_german south_german czech rhine alemannic north_italian }
 	capital = STATE_FRANCONIA
 }
 

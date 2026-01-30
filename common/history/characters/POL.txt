@@ -1,0 +1,35 @@
+CHARACTERS = {
+    c:POL ?= {
+        create_character = {
+            first_name = "John"
+            last_name = "von_Wettin"
+            historical = yes
+            culture = north_german
+            religion = rel:catholic
+            ruler = yes
+            birth_date = 1801.12.12
+            interest_group = ig_landowners
+            ideology = ideology_traditionalist
+            traits = {
+                ambitious
+            }
+            on_created = {
+                set_variable = is_married
+            }
+        }
+        create_character = {
+            first_name = "Arbert"
+            last_name = "von_Wettin"
+            historical = yes
+            culture = north_german
+            religion = rel:catholic
+            heir = yes
+            birth_date = 1828.4.23
+            interest_group = ig_armed_forces
+            ideology = ideology_jingoist_leader
+            traits = {
+                meticulous
+            }
+        }
+    }
+}

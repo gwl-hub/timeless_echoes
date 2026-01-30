@@ -1,0 +1,21 @@
+CHARACTERS = {
+    c:CAT ?={
+        create_character = {
+            first_name = Enrique
+            last_name = de_Barcelona_Sicily
+            historical = yes
+            ruler = yes
+            noble = yes
+            culture = catalan
+            birth_date = 1802.3.2
+            interest_group = ig_armed_forces
+            ideology = ideology_authoritarian
+            traits = {
+                pious
+                scarred
+                mountain_commander
+            }
+        }
+    }
+
+}

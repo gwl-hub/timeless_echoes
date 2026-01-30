@@ -1,0 +1,199 @@
+sway_to_republican = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/ideology_leader_bonapartist.dds"
+    potential = {
+        owner ?= scope:actor
+        owner ?= {
+            has_journal_entry = TE_republicans_monarchists
+            has_variable = supporting_republicans_var
+        }
+        is_ruler = no
+        is_heir = no
+        OR = {
+            NOT = { has_ideology = ideology:ideology_republican_min }
+            NOT = { has_ideology = ideology:ideology_industrial_commercia_min }
+            NOT = { has_ideology = ideology:ideology_libertarian_min }
+        }
+    }
+
+    possible = {
+        interest_group = {
+            is_in_government = yes
+            OR = {
+                is_interest_group_type = ig_rural_folk
+                is_interest_group_type = ig_petty_bourgeoisie
+                is_interest_group_type = ig_industrialists
+                is_interest_group_type = ig_armed_forces
+                is_interest_group_type = ig_intelligentsia
+            }
+        }
+    }
+
+    effect = {
+        random_list = {
+            40 = {
+                set_ideology = ideology:ideology_republican_min
+            }
+            30 = {
+                set_ideology = ideology:ideology_industrial_commercia_min
+            }
+            30 = {
+                set_ideology = ideology:ideology_libertarian_min
+            }
+        }
+        owner = {
+            add_modifier = {
+                name = swayed_to_min_republican
+                months = 60
+            }
+        }
+    }
+
+    cooldown = { months = 12 }
+    show_confirmation_box = yes
+
+    ai_chance = {
+        value = 1
+    }
+}
+
+sway_to_monarchical = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/ideology_leader_legitimist.dds"
+    potential = {
+        owner = scope:actor
+        owner = {
+            has_journal_entry = TE_republicans_monarchists
+        }
+        is_ruler = no
+        is_heir = no
+        owner = { has_variable = supporting_monarchists_var }
+        OR = {
+            NOT = { has_ideology = ideology:ideology_monarchist_min }
+            NOT = { has_ideology = ideology:ideology_constitutionalists_min }
+            NOT = { has_ideology = ideology:ideology_traditionalist_min }
+        }
+    }
+
+    possible = {
+        interest_group = {
+            is_in_government = yes
+            OR = {
+                is_interest_group_type = ig_devout
+                is_interest_group_type = ig_rural_folk
+                is_interest_group_type = ig_petty_bourgeoisie
+                is_interest_group_type = ig_landowners
+                is_interest_group_type = ig_trade_unions
+            }
+        }
+    }
+
+    effect = {
+        random_list = {
+            40 = {
+                set_ideology = ideology:ideology_monarchist_min
+            }
+            40 = {
+                set_ideology = ideology:ideology_constitutionalists_min
+            }
+            20 = {
+                set_ideology = ideology:ideology_traditionalist_min
+            }
+        }
+        owner = {
+            add_modifier = {
+                name = swayed_to_min_monarchist
+                months = 60
+            }
+        }
+    }
+
+    cooldown = { months = 12 }
+    show_confirmation_box = yes
+
+    ai_chance = {
+        value = 1
+    }
+}
+
+leader_change_ideology = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/ideology_leader_bonapartist.dds"
+    potential = {
+        owner = scope:actor
+        owner = {
+            has_journal_entry = TE_republicans_monarchists
+            OR = {
+                has_variable = supporting_republicans_var
+                has_variable = supporting_monarchists_var
+            }
+        }
+        OR = {
+            is_ruler = yes
+            is_heir = yes
+        }
+        OR = {
+            NOT = { has_ideology = ideology:ideology_republican_min }
+            NOT = { has_ideology = ideology:ideology_industrial_commercia_min }
+            NOT = { has_ideology = ideology:ideology_libertarian_min }
+            NOT = { has_ideology = ideology:ideology_monarchist_min }
+            NOT = { has_ideology = ideology:ideology_constitutionalists_min }
+            NOT = { has_ideology = ideology:ideology_traditionalist_min }
+        }
+    }
+
+    possible = {
+        always = yes
+    }
+
+    effect = {
+        if = {
+            limit = {
+                owner = {has_variable = supporting_republicans_var}
+            }
+            random_list = {
+                40 = {
+                    set_ideology = ideology:ideology_republican_min
+                }
+                30 = {
+                    set_ideology = ideology:ideology_industrial_commercia_min
+                }
+                30 = {
+                    set_ideology = ideology:ideology_libertarian_min
+                }
+            }
+            owner = {
+                add_modifier = {
+                    name = swayed_to_min_republican
+                    months = 60
+                }
+            }
+        }
+        else = {
+            limit = {
+                owner = {has_variable = supporting_monarchists_var}
+            }
+            random_list = {
+                40 = {
+                    set_ideology = ideology:ideology_monarchist_min
+                }
+                40 = {
+                    set_ideology = ideology:ideology_constitutionalists_min
+                }
+                20 = {
+                    set_ideology = ideology:ideology_traditionalist_min
+                }
+            }
+            owner = {
+                add_modifier = {
+                    name = swayed_to_min_monarchist
+                    months = 60
+                }
+            }
+        }
+    }
+
+    cooldown = { months = 6 }
+    show_confirmation_box = yes
+
+    ai_chance = {
+        value = 1
+    }
+}

@@ -1,0 +1,21 @@
+CHARACTERS = {
+    c:PXK = {
+        create_character = {
+            first_name = Kageaki
+            last_name = Li
+            culture = primary_culture
+            historical = yes
+            ruler = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1790.5.1
+            interest_group = ig_industrialists
+            ideology = ideology_market_liberal
+            traits = {
+                charismatic
+                master_bureaucrat
+                expert_entrepreneur
+            }
+        }
+    }
+}

@@ -1,0 +1,52 @@
+﻿CHARACTERS = {
+	c:HAN ?= {
+		create_character = {
+			first_name = Ernest_Augustus
+			last_name = Hannover
+			historical = yes
+			ruler = yes
+			noble = yes
+			birth_date = 1771.6.5
+			interest_group = ig_landowners
+			ideology = ideology_royalist
+			traits = {
+				experienced_diplomat
+				arrogant
+			}
+		}
+		create_character = {
+			first_name = Georg
+			last_name = Hannover
+			historical = yes
+			heir = yes
+			noble = yes
+			birth_date = 1819.5.27
+			interest_group = ig_landowners
+			ideology = ideology_humanitarian_royalist
+			traits = {
+				bigoted
+			}
+		}
+		create_character = {
+			template = HAN_hugh_halkett
+		}
+		create_character = {
+			template = HAN_andreas_von_schlutter
+		}
+		if = {
+			limit = {
+				has_dlc_feature = voice_of_the_people_content
+			}
+			create_character = {
+				template = HAN_jacob_grimm
+				
+				on_created = {
+					set_variable = {
+						name = memento_mori_immunity
+						years = 5
+					}
+				}
+			}
+		}
+	}
+}

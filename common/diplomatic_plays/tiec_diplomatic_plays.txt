@@ -1,0 +1,91 @@
+dp_unify_mane = {
+	war_goal = unification
+	
+	requires_interest_marker = no
+	blocked_by_diplomatic_status = no
+	add_infamy_for_starting_initiator_wargoals = no
+	
+	texture = "gfx/interface/icons/war_goals/unify_italy.dds"
+	
+	selectable_in_lens = {
+		always = no
+	}
+	
+	possible = {
+		has_technology_researched = pan-nationalism	
+	}
+	
+	on_weekly_pulse = {}
+	
+	on_war_begins = {}
+
+	on_war_end = {}
+}
+
+dp_leadership_mane = {
+	war_goal = unification_leadership
+	
+	requires_interest_marker = no
+	mirror_war_goal = no
+	
+	texture = "gfx/interface/icons/war_goals/unify_italy.dds"
+	
+	selectable_in_lens = {
+		always = no
+	}	
+	
+	possible = {
+		has_technology_researched = nationalism
+	}
+	
+	on_weekly_pulse = {}
+	
+	on_war_begins = {}
+
+	on_war_end = {}
+}
+
+dp_holy_war = {
+	requires_interest_marker = yes
+	enable_switch_sides = yes
+	allow_negotiated_peace = no
+	mirror_war_goal = no
+	initiator_can_add_war_goals = yes
+	target_can_add_war_goals = no
+	add_infamy_for_starting_initiator_wargoals = no
+
+	war_goal = conquer_state
+
+	texture = "gfx/interface/icons/war_goals/conquer_state.dds"
+
+	possible = {
+		is_ai = no
+		OR = {
+			country_has_state_religion = rel:catholic
+			country_has_state_religion = rel:orthodox
+			country_has_state_religion = rel:christianity
+		}
+		NOT = { is_country_type = decentralized }
+		NOT = { is_subject_of = scope:target_country }
+		diplomatic_play_has_no_relations_blockers = yes
+		scope:target_country = {
+			NOT = { is_country_type = decentralized }
+			OR = {
+				country_has_state_religion = rel:sunni
+				country_has_state_religion = rel:shiite
+			}
+		}
+	}
+
+	ai_acceptance_max = 0
+
+	on_weekly_pulse = {}
+
+	on_war_begins = {
+	}
+
+	on_war_end = {}
+
+	on_demand_accepted = {}
+
+}

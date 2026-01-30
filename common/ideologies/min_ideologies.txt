@@ -1,0 +1,429 @@
+ideology_monarchist_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_junker_paternalistic.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_monarchy = strongly_approve
+        law_dualist_monarchy = approve
+        law_parliamentary_presidential_republic = strongly_disapprove
+        law_presidential_republic = strongly_disapprove
+        law_parliamentary_republic = strongly_disapprove
+        law_theocracy = neutral
+        law_council_republic = disapprove
+        law_corporate_state = approve
+    }
+
+    lawgroup_distribution_of_power = {
+        law_autocracy = approve
+        law_oligarchy = approve
+        law_landed_voting = neutral
+        law_wealth_voting = neutral
+        law_census_voting = disapprove
+        law_universal_suffrage = disapprove
+        law_anarchy = strongly_disapprove
+        law_single_party_state = disapprove
+        law_technocracy = strongly_disapprove
+    }
+
+    lawgroup_bureaucracy = {
+        law_hereditary_bureaucrats = approve
+        law_appointed_bureaucrats = neutral
+        law_elected_bureaucrats = disapprove
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+        has_journal_entry = TE_republicans_monarchists
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_armed_forces
+            is_interest_group_type = ig_devout
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        NOT = { has_role = agitator }
+        OR = {
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_armed_forces
+            is_interest_group_type = ig_devout
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}
+
+ideology_constitutionalists_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_stratocratic.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_monarchy = approve
+        law_dualist_monarchy = approve
+        law_parliamentary_presidential_republic = neutral
+        law_presidential_republic = disapprove
+        law_parliamentary_republic = disapprove
+        law_theocracy = disapprove
+        law_council_republic = strongly_disapprove
+        law_corporate_state = neutral
+    }
+
+    lawgroup_distribution_of_power = {
+        law_autocracy = disapprove
+        law_oligarchy = disapprove
+        law_single_party_state = neutral
+        law_landed_voting = approve
+        law_wealth_voting = approve
+        law_census_voting = strongly_approve
+        law_universal_suffrage = approve
+        law_anarchy = neutral
+        law_technocracy = neutral
+    }
+
+    lawgroup_free_speech = {
+        law_protected_speech = strongly_disapprove
+        law_right_of_assembly = neutral
+        law_censorship = approve
+        law_outlawed_dissent = strongly_approve
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+        has_journal_entry = TE_republicans_monarchists
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_devout
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_landowners
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        NOT = { has_role = agitator }
+        OR = {
+            is_interest_group_type = ig_devout
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_landowners
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}
+
+ideology_traditionalist_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_Meritocratic.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_monarchy = strongly_approve
+        law_parliamentary_presidential_republic = neutral
+        law_dualist_monarchy = neutral
+        law_presidential_republic = disapprove
+        law_parliamentary_republic = disapprove
+        law_theocracy = approve
+        law_council_republic = neutral
+        law_corporate_state = strongly_approve
+    }
+
+    lawgroup_army_model = {
+        law_mass_conscription = approve
+        law_professional_army = strongly_approve
+        law_national_militia = disapprove
+        law_peasant_levies = disapprove
+    }
+
+    lawgroup_economic_system = {
+        law_laissez_faire = strongly_disapprove
+        law_interventionism = neutral
+        law_agrarianism = approve
+        law_traditionalism = approve
+        law_cooperative_ownership = neutral
+        law_command_economy = disapprove
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_landowners
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_devout
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_landowners
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_devout
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}
+
+ideology_republican_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_populist.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_parliamentary_presidential_republic = strongly_approve
+        law_monarchy = strongly_disapprove
+        law_presidential_republic = strongly_approve
+        law_parliamentary_republic = strongly_approve
+        law_dualist_monarchy = approve
+        law_theocracy = strongly_disapprove
+        law_council_republic = disapprove
+        law_corporate_state = strongly_disapprove
+    }
+
+    lawgroup_distribution_of_power = {
+        law_autocracy = strongly_disapprove
+        law_oligarchy = strongly_disapprove
+        law_landed_voting = neutral
+        law_wealth_voting = neutral
+        law_census_voting = approve
+        law_universal_suffrage = strongly_approve
+        law_anarchy = neutral
+        law_single_party_state = disapprove
+        law_technocracy = disapprove
+    }
+
+    lawgroup_bureaucracy = {
+        law_hereditary_bureaucrats = strongly_disapprove
+        law_appointed_bureaucrats = approve
+        law_elected_bureaucrats = strongly_approve
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_intelligentsia
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_armed_forces
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_landowners
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_intelligentsia
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_armed_forces
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_landowners
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}
+
+ideology_industrial_commercia_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_plutocratic.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_monarchy = neutral
+        law_parliamentary_presidential_republic = approve
+        law_presidential_republic = strongly_approve
+        law_parliamentary_republic = approve
+        law_dualist_monarchy = approve
+        law_theocracy = strongly_disapprove
+        law_council_republic = strongly_disapprove
+        law_corporate_state = disapprove
+    }
+
+    lawgroup_church_and_state = {
+        law_state_religion = strongly_disapprove
+        law_freedom_of_conscience = approve
+        law_total_separation = approve
+        law_state_atheism = disapprove
+    }
+
+    lawgroup_trade_policy = {
+        law_mercantilism = approve
+        law_protectionism = neutral
+        law_free_trade = approve
+        law_isolationism = strongly_disapprove
+    }
+
+    lawgroup_economic_system = {
+        law_traditionalism = strongly_disapprove
+        law_interventionism = approve
+        law_agrarianism = disapprove
+        law_industry_banned = disapprove
+        law_laissez_faire = strongly_approve
+        law_cooperative_ownership = neutral
+        law_command_economy = neutral
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+        has_journal_entry = TE_republicans_monarchists
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_devout
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_industrialists
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_devout
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_industrialists
+            is_interest_group_type = ig_industrialists
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}
+
+ideology_libertarian_min = {
+    icon = "gfx/interface/icons/ideology_icons/ideology_leader/unused/ideology_leader_moralist.dds"
+
+    character_ideology = yes
+
+    lawgroup_governance_principles = {
+        law_monarchy = neutral
+        law_presidential_republic = neutral
+        law_parliamentary_republic = approve
+        law_dualist_monarchy = approve
+        law_parliamentary_presidential_republic = approve
+        law_theocracy = disapprove
+        law_council_republic = strongly_disapprove
+        law_corporate_state = neutral
+    }
+
+    lawgroup_internal_security = {
+        law_no_home_affairs = neutral
+        law_national_guard = disapprove
+        law_secret_police = strongly_disapprove
+        law_guaranteed_liberties = strongly_approve
+    }
+
+    lawgroup_free_speech = {
+        law_outlawed_dissent = strongly_disapprove
+        law_censorship = disapprove
+        law_right_of_assembly = approve
+        law_protected_speech = strongly_approve
+    }
+
+    lawgroup_migration = {
+        law_no_migration_controls = strongly_approve
+        law_migration_controls = neutral
+        law_closed_borders = disapprove
+    }
+
+    country_trigger = {
+        exists = c:MIN
+        OR = {
+            c:MIN = this
+            civil_war_origin_country ?= c:MIN
+        }
+    }
+
+    interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_landowners
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_industrialists
+        }
+    }
+
+    non_interest_group_leader_trigger = {
+        OR = {
+            is_interest_group_type = ig_rural_folk
+            is_interest_group_type = ig_landowners
+            is_interest_group_type = ig_petty_bourgeoisie
+            is_interest_group_type = ig_industrialists
+        }
+    }
+
+    interest_group_leader_weight = {
+        value = 20000
+    }
+
+    non_interest_group_leader_weight = {
+        value = 10000
+    }
+}

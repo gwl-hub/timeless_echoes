@@ -650,3 +650,15 @@
  HUB_NAME_STATE_XINGANLING_mine: "斯塔诺夫城"
  HUB_NAME_STATE_XINGANLING_farm: "斯塔诺夫城"
  HUB_NAME_STATE_XINGANLING_wood: "斯塔诺夫城"
+
+#------------替换---------------#
+ ## North Rhine
+ #North Rhine - French
+ STATE_NORTH_RHINE_french: "北莱纳尼"
+ HUB_NAME_STATE_NORTH_RHINE_city_french: "艾克斯-拉沙佩勒"
+ HUB_NAME_STATE_NORTH_RHINE_mine_french: "科隆"
+ HUB_NAME_STATE_NORTH_RHINE_farm_french: "波恩"
+ HUB_NAME_STATE_NORTH_RHINE_wood_french: "内欧"
+ #North Rhine - German
+ STATE_NORTH_RHINE_german: "北莱茵"
+ HUB_NAME_STATE_NORTH_RHINE_city_german: "亚琛"

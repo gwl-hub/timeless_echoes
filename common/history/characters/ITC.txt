@@ -1,0 +1,10 @@
+CHARACTERS = {
+    c:ITC ?= {
+        create_character = {
+            template = garibaldi_character_template
+        }
+        create_character = {
+            template = agitator_giuseppe_mazzini
+        }
+    }
+}

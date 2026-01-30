@@ -1,0 +1,23 @@
+CHARACTERS={
+    c:CSA ?= {
+        create_character = {
+            template = usa_andrew_jackson_template
+        }
+        create_character = {
+            template = USA_john_calhoun
+        }
+        create_character = {
+            first_name = John_Caldwell
+            last_name = Calhoun
+            historical = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1782.3.18
+            interest_group = ig_petty_bourgeoisie
+            ideology = ideology_abolitionist
+            traits = {
+                persistent
+            }
+        }
+    }
+}

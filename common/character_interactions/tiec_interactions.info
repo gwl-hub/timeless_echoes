@@ -1,0 +1,55 @@
+appoint_gov_head = {#任命政府首脑
+	clicksound = "event:/SFX/DLC/1.3_ip1/UI/character_invite"
+
+	potential = {
+		owner ?= scope:actor
+		is_ruler = no
+		age >17
+		owner = {NOT = {has_variable = gov_head}}
+	}
+
+	show_requirements = yes
+
+	possible = {
+		owner = {NOT = {has_variable = gov_head}}
+	}
+
+	effect = {
+		owner = {
+	        set_variable = {
+	            name = gov_head
+	            value = prev
+	        }
+	    }
+	}
+
+	cooldown = { months = 1 }
+	show_confirmation_box = yes
+	ai_chance = {
+		value = 50
+	}
+}
+
+unappoint_gov_head = {
+	clicksound = "event:/SFX/DLC/1.3_ip1/UI/character_invite"
+
+	potential = {
+		owner = {has_variable = gov_head}
+	}
+
+	show_requirements = yes
+
+	possible = {
+		owner = {has_variable = gov_head}
+	}
+	effect = {
+	   	owner = {
+	    	remove_variable = gov_head
+	   	}
+	}
+	cooldown = { months = 1 }
+	show_confirmation_box = yes
+	ai_chance = {
+		value = -200
+	}
+}

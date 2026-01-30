@@ -1,0 +1,166 @@
+je_chinese_order_button = {
+    name = "je_chinese_order_button"
+    desc = "je_chinese_order_button_desc"
+    visible = {
+        NOT = { has_variable = cn_order_var }
+        je:je_chinese_order = {
+            has_modifier = modifer_chinese_order_1
+        }
+    }
+    ai_chance = {
+        value = -20
+    }
+    possible = {
+        NOT = { has_variable = cn_order_var }
+        je:je_chinese_order = {
+            has_modifier = modifer_chinese_order_1
+        }
+    }
+    effect = {
+        hidden_effect = {
+            set_variable = {
+                name = cn_order_var
+                months = 60
+            }
+            if = {
+                limit = { NOT = { has_variable = cn_order_var2 } }
+                set_variable = {
+                    name = cn_order_var2
+                    value = 0.8
+                }
+            }
+            if = {
+                limit = { has_variable = cn_order_var2 }
+                change_variable = {
+                    name = cn_order_var2
+                    add = -0.2
+                }
+            }
+        }
+        custom_tooltip = {
+            text = cob_modifier_change_tt
+            if = {
+                limit = { var:cn_order_var2 > 0 }
+                je:je_chinese_order = {
+                    remove_modifier = modifer_chinese_order_1
+                    add_modifier = {
+                        name = modifer_chinese_order_1
+                        multiplier = var:cn_order_var2
+                    }
+                }
+            }
+            if = {
+                limit = { var:cn_order_var2 <= 0 }
+                je:je_chinese_order = {
+                    remove_modifier = modifer_chinese_order_1
+                }
+            }
+        }
+    }
+}
+
+support_republicans_button = {
+    name = "support_republicans_button"
+    desc = "support_republicans_button_desc"
+
+    visible = {
+        always = yes
+    }
+
+    possible = {
+        trigger_if = {
+            limit = {
+                has_variable = has_selected_republicans_once_var
+            }
+            custom_tooltip = {
+                text = cannot_choose_republicans_twice_tt
+                always = no
+            }
+        }
+        any_interest_group = {
+            is_in_government = yes
+            leader = {
+                #has_ideology = ideology:ideology_bonapartist
+            }
+        }
+        custom_tooltip = {
+            text = not_already_supporting_republicans
+            NOT = { has_variable = supporting_republicans_var }
+        }
+    }
+
+    selected = {
+        has_variable = supporting_republicans_var
+    }
+
+    effect = {
+        set_variable = supporting_republicans_var
+        set_variable = {
+            name = has_selected_republicans_once_var
+            months = 12
+        }
+        remove_variable = supporting_monarchists_var
+        custom_tooltip = {
+            text = supporting_republicans_tt
+        }
+        custom_tooltip = {
+            text = te_republicans_progress_increase_10_tt
+            je:TE_republicans_monarchists = {
+                add_progress = { value = 10 name = divided_republicans_progress_bar }
+            }
+        }
+    }
+}
+
+support_monarchists_button = {
+    name = "support_monarchists_button"
+    desc = "support_monarchists_button_desc"
+
+    visible = {
+        always = yes
+    }
+
+    possible = {
+        trigger_if = {
+            limit = {
+                has_variable = has_selected_monarchists_once_var
+            }
+            custom_tooltip = {
+                text = cannot_choose_monarchists_twice_tt
+                always = no
+            }
+        }
+        any_interest_group = {
+            is_in_government = yes
+            leader = {
+                #has_ideology = ideology:ideology_orleanist
+            }
+        }
+        custom_tooltip = {
+            text = not_already_supporting_monarchists
+            NOT = { has_variable = supporting_monarchists_var }
+        }
+    }
+
+    selected = {
+        has_variable = supporting_monarchists_var
+    }
+
+    effect = {
+        set_variable = supporting_monarchists_var
+        set_variable = {
+            name = has_selected_monarchists_once_var
+            months = 12
+        }
+        remove_variable = supporting_republicans_var
+        custom_tooltip = {
+            text = supporting_monarchists_tt
+        }
+        custom_tooltip = {
+            text = te_monarchists_progress_increase_10_tt
+            je:TE_republicans_monarchists = {
+                add_progress = { value = 10 name = divided_monarchists_progress_bar }
+            }
+        }
+    }
+}

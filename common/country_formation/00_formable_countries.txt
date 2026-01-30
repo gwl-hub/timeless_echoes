@@ -181,14 +181,14 @@ PRU = {
 }
 
 ##---修改---##
-CHI = {
-	use_culture_states = yes
-
-	required_states_fraction = 0.6
-
-	possible = { always = no }
-	ai_will_do = { always = yes }
-}
+#CHI = {
+#	use_culture_states = yes
+#
+#	required_states_fraction = 0.6
+#
+#	possible = { always = no }
+#	ai_will_do = { always = yes }
+#}
 
 ETH = {
 	states = {

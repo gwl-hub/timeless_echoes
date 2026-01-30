@@ -4078,7 +4078,9 @@ slovene= {
 	religion = catholic
 	heritage = heritage_south_slavic
 	language = language_slovene
-	traditions = { }
+	traditions = {
+		tradition_holy_empire
+	}
 	male_common_first_names = {
 		Alenka
 		Alfonz

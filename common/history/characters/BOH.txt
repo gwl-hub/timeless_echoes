@@ -1,0 +1,33 @@
+CHARACTERS = {
+
+    c:BOH ?={
+        create_character = {
+            first_name = Adam_Jery
+            last_name = Czartoryski
+            historical = yes
+            ruler = yes
+            noble = yes
+            birth_date = 1770.1.14
+            interest_group = ig_landowners
+            ideology = ideology_reformer
+            traits = {
+                experienced_diplomat
+                innovative
+            }
+        }
+        create_character = {
+            first_name = Witold
+            last_name = Czartoryski
+            historical = yes
+            heir = yes
+            noble = yes
+            birth_date = 1824.6.6
+            interest_group = ig_armed_forces
+            ideology = ideology_jingoist_leader
+            traits = {
+                brave
+            }
+        }
+    }
+
+}

@@ -997,7 +997,7 @@
 
 ### END OF HISTORICAL CLOTHING ###
 
-    REPLACE:chinese_imperial_headgear = {
+    chinese_imperial_headgear = {
         dna_modifiers = {
             accessory = {
                 mode = add
@@ -1009,11 +1009,8 @@
         weight = {
             base = 0
             modifier = {
-                add = 90000
-                scope:character ?= {
-                    age >= define:NCharacters|ADULT_AGE
-                    culture = cu:han
-                }
+               add = 100
+               chinese_imperial_clothes_trigger = yes
             }
         }
     }

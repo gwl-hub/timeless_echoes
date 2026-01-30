@@ -1,0 +1,245 @@
+consolidation_of_the_spanish_crown_button = {
+    name = consolidation_of_the_spanish_crown_button
+    desc = consolidation_of_the_spanish_crown_button_desc
+
+    visible = {
+        c:LEO = {
+            OR = {
+                is_subject_type = subject_type_personal_union
+                is_subject_type = subject_type_crown_land
+            }
+        }
+        NOT={ has_variable = crownlands_annexed_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = consolidation_of_the_spanish_crown_tt
+            c:LEO = {
+                is_subject_of = root
+                is_subject_type = subject_type_crown_land
+                liberty_desire < 25
+            }
+        }
+    }
+
+    selected = {
+    }
+
+    effect = {
+        set_variable = crownlands_annexed_var
+        annex_with_incorporation = c:LEO
+        add_modifier = {
+            name = modifier_integrate_the_crown
+            days = normal_modifier_time
+        }
+        add_radicals = {
+            culture = cu:spanish
+            value = huge_radicals
+        }
+    }
+
+    ai_chance = {
+        value = 10
+        if = {
+            limit = { # Will not annex players until their liberty desire is below 5.
+                any_subject_or_below = {
+                    is_subject_type = subject_type_crown_land
+                    is_player = yes
+                    liberty_desire > 5
+                }
+            }
+            add = -100
+        }
+    }
+}
+
+issue_edict_of_santiago_button = {
+    name = issue_edict_of_santiago_button
+    desc = issue_edict_of_santiago_button_desc
+
+    visible = {
+        NOT = {
+            has_variable = issue_edict_of_santiago_var
+        }
+    }
+
+    possible = {
+        legitimacy >= 75
+        scope:anl_scope ={
+            relations:root >= relations_threshold:amicable
+        }
+        any_scope_treaty = {
+            binds = scope:anl_scope
+            any_scope_article = {
+                has_type = alliance
+            }
+        }
+        #custom_tooltip = {
+        #    text = collaboration_of_iberia_1_tt
+        #    NOT = {
+        #        has_variable = collaboration_of_iberia_1_button_var
+        #    }
+        #}
+    }
+
+    selected = {
+    }
+
+    effect = {
+        set_variable = issue_edict_of_santiago_var
+        add_modifier = modifier_edict_of_santiago
+        add_modifier = {
+            name = modifier_historic_reconciliation
+            days = long_modifier_time
+        }
+        scope:journal_entry = {
+            remove_modifier = modifier_braganza_family_rule
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+collaboration_of_iberia_1_button = {
+    name = collaboration_of_iberia_1_button
+    desc = collaboration_of_iberia_1_button_desc
+
+    visible = {
+        custom_tooltip = {
+            text = not_guarantee_independence_cas_tt
+            NOT = {
+                any_scope_treaty = {
+                    binds = scope:cas_scope
+                    any_scope_article = {
+                        has_type = guarantee_independence
+                    }
+                }
+            }
+        }
+        exists = c:CAS
+        NOT = { has_variable = collaboration_of_iberia_1_button_var }
+    }
+
+    possible = {
+        c:CAS ={
+            relations:root >= relations_threshold:amicable
+        }
+        custom_tooltip = {
+            text = not_issue_edict_of_santiago_tt
+            NOT = { has_variable = issue_edict_of_santiago_var }
+        }
+    }
+
+    selected = {
+
+    }
+
+    effect = {
+        set_variable = collaboration_of_iberia_1_button_var
+        custom_tooltip = {
+            text = collaboration_of_iberia_1_button_effect
+            create_treaty = {
+                first_country = root
+                second_country = c:CAS
+
+                is_draft = no
+                binding_period = { years = 50 }
+
+                articles_to_create = {
+                    {
+                        article = guarantee_independence
+                        source_country = root
+                        target_country = c:CAS
+                    }
+                }
+            }
+        }
+        remove_modifier = modifier_braganza_family_rule
+        je:je_collaboration_of_iberia = {
+            add_modifier = {
+                name = modifier_spear_of_god
+                months = 120
+                is_decaying = yes
+            }
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+collaboration_of_iberia_2_button = {
+    name = collaboration_of_iberia_2_button
+    desc = collaboration_of_iberia_2_button_desc
+
+    visible = {
+        always = yes
+    }
+
+    possible = {
+        relations:scope:pap_scope >= relations_threshold:amicable
+        any_scope_treaty = {
+            binds = scope:cas_scope
+            any_scope_article = {
+                has_type = guarantee_independence
+            }
+        }
+    }
+
+    selected = {
+
+    }
+
+    effect = {
+        set_variable = collaboration_of_iberia_2_button_var
+        custom_tooltip = {
+            text = collaboration_of_iberia_2_button_effect
+            c:CAS = {
+                activate_law = law_type:law_monarchy
+            }
+        }
+        random_list = {
+            50 = {
+                trigger = {
+                    NOT = { has_variable = issue_edict_of_santiago_var }
+                }
+                annex = c:CAS
+            }
+            50 = {
+                change_relations = {
+                    country = c:CAS
+                    value = -50
+                }
+                modifier = {
+                    if = {
+                        limit = { has_variable = issue_edict_of_santiago_var }
+                        add = 50
+                    }
+                }
+            }
+            50 = {
+                create_bidirectional_truce = {
+                    country = c:CAS
+                    months = 12
+                }
+            }
+            50 = {
+                create_diplomatic_pact = {
+                    country = c:CAS
+                    type = puppet
+                }
+                modifier = {
+                    if = {
+                        limit = { has_variable = issue_edict_of_santiago_var }
+                        add = -49
+                    }
+                }
+            }
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}

@@ -47,3 +47,14 @@ JPS = {
     cultures = { japanese }
     capital = STATE_KANSAI
 }
+
+MANE = {
+    color = red_china
+
+    country_type = recognized
+
+    tier = empire
+
+    cultures = { han manchu mongol tibetan uighur }
+    capital = STATE_BEIJING
+}

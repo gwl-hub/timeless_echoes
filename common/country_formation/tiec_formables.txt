@@ -1,0 +1,15 @@
+LTH = {
+    states = {
+        STATE_LORRAINE
+        STATE_SAARLAND
+        STATE_RHINELAND
+        STATE_HAINAUT
+        STATE_BRABANT
+        STATE_NORTH_RHINE
+        STATE_RUHR
+    }
+
+    required_states_fraction = 1
+
+    ai_will_do = { always = yes }
+}

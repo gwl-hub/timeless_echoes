@@ -1,0 +1,21 @@
+CHARACTERS = {
+    c:LOM = {
+        create_character = {
+            first_name = Carlo
+            last_name = Cattaneo
+            culture = north_italian
+            historical = yes
+            ruler = yes
+            ig_leader = yes
+            noble = yes
+            birth_date = 1801.6.15
+            interest_group = ig_intelligentsia
+            ideology = ideology_liberal
+            traits = {
+                charismatic
+                masterful_diplomat
+                pious
+            }
+        }
+    }
+}

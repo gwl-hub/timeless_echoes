@@ -4639,75 +4639,44 @@
         }
     }
 
-    REPLACE:chinese_imperial_clothes = { #Currently only includes and checks for female clothes.
+    chinese_imperial_clothes = {
         dna_modifiers = {
             accessory = {
                 mode = add
-                gene = outfits
-                template = european_royal_outfits
+                gene = coats
+                template = european_uniform_coats
+                range = { 0 0.35 } # limiting the set to single-breasted coats, so aiguillettes work
+            }
+            accessory = {
+                mode = add
+                gene = legwear
+                template = european_legwear
                 range = { 0 1 } # For the randomness to work correctly
             }
         }
         weight = {
             base = 0
             modifier = {
-                add = 10000
-                OR = {
-                    AND = {
-                        east_asian_clothes_pop_trigger = yes
-                    }
-                    AND = {
-                        scope:character ?= {
-                            is_in_exile_pool = yes
-                            NOR = {
-                                culture = cu:yakut
-                                culture = cu:siberian
-                                culture = cu:korean
-                            }
-                            culture = {
-                                OR = {
-                                    has_discrimination_trait_group = heritage_group_east_asian
-                                    has_discrimination_trait_group = heritage_group_north_asian
-                                }
-                            }
-                        }
-                    }
-                }
+                add = 1100
+                chinese_imperial_clothes_trigger = yes
             }
         }
     }
 
-    REPLACE:chinese_court_clothes = {
+    chinese_court_clothes = {
         dna_modifiers = {
             accessory = {
                 mode = add
-                gene = coats
-                template = male_coat_european_tailcoat_single_breasted
-                accessory = male_coat_european_tailcoat_single_breasted_russian
+                gene = outfits
+                template = european_outfits_agitator
+                range = { 0 1.0 } # For the randomness to work correctly
             }
-            accessory = {
-                mode = add
-                gene = aiguillettes
-                template = no_aiguillettes
-                range = { 0 1 } # For the randomness to work correctly
-            }
+
             accessory = {
                 mode = add
                 gene = legwear
-                template = european_legwear_colors
-                accessory = male_legwear_european_01_white
-            }
-            accessory = {
-                mode = add
-                gene = belts
-                template = belt_austrian
-                accessory = male_belt_austrian_01_white
-            }
-            accessory = {
-                mode = add
-                gene = epaulettes
-                template = all_epaulettes
-                accessory = male_epaulettes_04
+                template = european_legwear
+                range = { 0 1 } # For the randomness to work correctly
             }
         }
         weight = {
@@ -4715,28 +4684,13 @@
             modifier = {
                 add = 1000
                 OR = {
+                    chinese_court_clothes_trigger = yes
                     AND = {
-                        east_asian_clothes_pop_trigger = yes
-                        soldier_clothes_pop_trigger = yes
-                        korean_clothes_pop_trigger = no
-                    }
-                    AND = {
-                        scope:character ?= {
-                            is_in_exile_pool = yes
-                            NOR = {
-                                culture = cu:yakut
-                                culture = cu:siberian
-                                culture = cu:korean
-                            }
-                            culture = {
-                                OR = {
-                                    has_discrimination_trait_group = heritage_group_east_asian
-                                    has_discrimination_trait_group = heritage_group_north_asian
-                                }
-                            }
-                        }
+                        chinese_court_clothes_pop_trigger = yes
+                        officers_clothes_pop_trigger = yes
                     }
                 }
+                agitator_character_trigger = no
             }
         }
     }
@@ -4746,7 +4700,7 @@
             accessory = {
                 mode = add
                 gene = outfits
-                template = chinese_common_outfits
+                template = european_common_outfits
                 range = { 0 1 } # For the randomness to work correctly
             }
         }

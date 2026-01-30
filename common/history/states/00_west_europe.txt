@@ -328,7 +328,8 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:rhine
+		add_homeland = cu:alemannic
 	}
 
 	s:STATE_POITOU = {
@@ -411,6 +412,7 @@ STATES = {
 				x282DCC x3080E0 x70BFA0 x7FC1E6 xB080E0 xEFBF20
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_AQUITAINE = {
@@ -474,7 +476,7 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_HAINAUT = {
@@ -485,7 +487,7 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_FLANDERS = {
@@ -621,6 +623,7 @@ STATES = {
 				x4899A2 xC5F13A xD001A0 xF0C0A0
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_RHINELAND = {
@@ -630,6 +633,7 @@ STATES = {
 				x29CCD6 x518021 x904020 xC1B963 xD080A0
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_NORTH_RHINE = {
@@ -639,6 +643,7 @@ STATES = {
 				x486F6A x8001E0 x834B66 x9F4072
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_NAHELAND = {
@@ -648,6 +653,7 @@ STATES = {
 				x11C021 x5D7A68 x707505 x90C020
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_NORDMARK = {
@@ -765,6 +771,7 @@ STATES = {
 				x0180E0 x2101E0 xD08021
 			}
 		}
+		add_homeland = cu:rhine
 	}
 
 	s:STATE_LAUSITZ = {

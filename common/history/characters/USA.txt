@@ -1,0 +1,63 @@
+﻿CHARACTERS = {
+	c:USA ?= {
+		create_character = {
+			first_name = John_Quincy
+			last_name = Adams
+			historical = yes
+			ruler = yes
+			ig_leader = yes
+			noble = yes
+			birth_date = 1767.7.11
+			interest_group = ig_landowners
+			ideology = ideology_abolitionist
+			traits = {
+				experienced_diplomat
+				basic_political_operator
+			}
+		}
+		create_character = {
+			historical = yes
+			ig_leader = yes
+			noble = yes
+			interest_group = ig_rural_folk
+			ideology = ideology_abolitionist
+		}
+
+		create_character = {
+			template = USA_henry_clay
+		}
+
+		create_character = {
+			template = USA_daniel_webster
+		}
+
+		create_character = {
+			template = USA_charles_finney
+		}
+
+		create_character = {
+			template = USA_robert_rantoul
+		}
+
+		create_character = {
+			template = USA_winfield_scott
+		}
+
+		create_character = {
+			template = USA_cornelius_vanderbilt
+		}
+		
+		create_character = {
+			template = USA_zachary_taylor
+		}
+		
+		create_character = {
+			template = USA_isaac_hull
+		}
+
+		## Executives ##
+		create_character = {
+			template = USA_william_cramp
+		}
+	}
+}

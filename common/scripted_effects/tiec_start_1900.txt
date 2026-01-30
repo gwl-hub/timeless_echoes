@@ -1,0 +1,62 @@
+effect_1900_start = {
+    c:POL = {
+        every_subject_or_below = {
+            c:POL = {
+                annex_with_incorporation = prev
+            }
+        }
+        change_tag = PLC
+    }
+    c:SAX = {
+        every_subject_or_below = {
+            c:SAX = {
+                annex_with_incorporation = prev
+            }
+        }
+    }
+    c:RHE = {
+        every_subject_or_below = {
+            c:RHE = {
+                annex_with_incorporation = prev
+            }
+        }
+    }
+    c:ITC = {
+        every_subject_or_below = {
+            c:ITC = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:PAP
+    }
+    c:CAT = {
+        every_subject_or_below = {
+            c:CAR = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:SIC
+        annex_with_incorporation = c:SAR
+    }
+    c:BYZ = {
+        annex_with_incorporation = c:BUL
+        annex_with_incorporation = c:SER
+        s:STATE_MONTENEGRO.region_state:BOS = { set_state_owner = c:BYZ }
+    }
+    c:ANL = {
+        every_subject_or_below = {
+            c:ANL = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:MAS
+        annex_with_incorporation = c:AIT
+        annex_with_incorporation = c:CON
+        annex_with_incorporation = c:TUG
+        annex_with_incorporation = c:TUA
+        annex_with_incorporation = c:ADG
+        annex_with_incorporation = c:OUA
+        annex_with_incorporation = c:SAH
+        annex_with_incorporation = c:TRZ
+    }
+}

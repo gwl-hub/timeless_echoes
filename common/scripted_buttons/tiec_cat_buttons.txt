@@ -1,0 +1,60 @@
+reconciliation_with_nobility_button = {
+    name = reconciliation_with_nobility_button
+    desc = reconciliation_with_nobility_button_desc
+
+    visible = {
+        any_revolution_ongoing = yes
+        je:je_crown_crisis = {
+            NOT = { has_modifier = modifier_reconciliation_with_nobility }
+        }
+    }
+
+    possible = {
+        authority >= 100
+        je:je_crown_crisis = {
+            NOT = { has_modifier = modifier_reconciliation_with_nobility }
+        }
+    }
+
+    effect = {
+        set_global_variable = {
+            name = reconciliation_with_nobility_var
+            months = 12
+        }
+        ig:ig_devout = {
+            abandon_revolution = yes
+        }
+        ig:ig_landowners = {
+            abandon_revolution = yes
+        }
+        je:je_crown_crisis = { add_modifier = modifier_reconciliation_with_nobility }
+    }
+    ai_chance = {
+        value = 10
+    }
+}
+
+carry_the_revolution_end_button = {
+    name = carry_the_revolution_end_button
+    desc = carry_the_revolution_end_button_desc
+
+    visible = {
+        NOT = { has_global_variable = reconciliation_with_nobility_var }
+        je:je_crown_crisis = {
+            has_modifier = modifier_reconciliation_with_nobility
+        }
+        is_enacting_law = law_type:law_presidential_republic
+    }
+
+    possible = {
+        is_enacting_law = law_type:law_presidential_republic
+    }
+
+    effect = {
+        set_variable = carry_the_revolution_end_var
+        cancel_enactment = yes
+    }
+    ai_chance = {
+        value = 10
+    }
+}

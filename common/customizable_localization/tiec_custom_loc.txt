@@ -1,0 +1,216 @@
+﻿gov_head_title = {
+	type = country
+	random_valid = no
+
+	text = {#首相
+		trigger = {
+			owner = {
+				has_law = law_type:law_monarchy
+				NOR = {
+					has_law = law_type:law_autocracy
+				}
+			}
+		}
+		localization_key = gov_head_title_default
+	}
+	text = {#总理
+		trigger = {
+			owner = {
+				has_law = law_type:law_presidential_republic
+			}
+		}
+		localization_key = gov_head_title_premier
+	}
+	text = {#总统
+		trigger = {
+			owner = {
+				has_law = law_type:law_parliamentary_republic
+			}
+		}
+		localization_key = gov_head_title_president
+	}
+	text = {#枢机团长
+		trigger = {
+			owner = {
+				OR = {
+					has_law = law_type:law_theocracy
+					has_law = law_type:law_theocratic_feudalism
+				}
+				country_has_state_religion = rel:catholic
+			}
+		}
+		localization_key = gov_head_title_cardinal
+	}
+	text = {#摄政
+		trigger = {
+			owner = {
+				has_law = law_type:law_monarchy
+				OR = {
+					has_law = law_type:law_autocracy
+				}
+			}
+		}
+		localization_key = gov_head_title_regent
+	}
+}
+
+chinese_order_min_type = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:MIN
+			c:MIN = { has_journal_entry = je_chinese_order }
+		}
+		localization_key = chinese_order_min
+	}
+}
+chinese_order_min_1 = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:MIN
+			c:MIN = {
+				OR = {
+					has_law = law_type:law_parliamentary_republic
+					has_law = law_type:law_presidential_republic
+				}
+			}
+		}
+		localization_key = dyn_c_min_republic
+	}
+	text = {
+		trigger = {
+			exists = c:MIN
+			c:MIN = {
+				has_law = law_type:law_theocracy
+			}
+		}
+		localization_key = dyn_c_min_theocracy
+	}
+	text = {
+		trigger = {
+			exists = c:MIN
+			c:MIN = {
+				has_law = law_type:law_council_republic
+			}
+		}
+		localization_key = dyn_c_min_communist
+	}
+	text = {
+		trigger = {
+			exists = c:MIN
+		}
+		fallback = yes
+		localization_key = MIN
+	}
+}
+
+chinese_order_pxk_type = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:PXK
+			c:PXK = { has_journal_entry = je_chinese_order }
+		}
+		localization_key = chinese_order_pxk
+	}
+}
+chinese_order_pxk_1 = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:PXK
+			c:PXK = {
+				OR = {
+					has_law = law_type:law_parliamentary_republic
+					has_law = law_type:law_presidential_republic
+				}
+			}
+		}
+		localization_key = dyn_c_pxk_republic_state
+	}
+	text = {
+		trigger = {
+			exists = c:PXK
+			c:PXK = {
+				has_law = law_type:law_theocracy
+			}
+		}
+		localization_key = dyn_c_pxk_theocracy_state
+	}
+	text = {
+		trigger = {
+			exists = c:PXK
+			c:PXK = {
+				has_law = law_type:law_council_republic
+			}
+		}
+		localization_key = dyn_c_pxk_communist_state
+	}
+	text = {
+		trigger = {
+			exists = c:PXK
+		}
+		fallback = yes
+		localization_key = PXK
+	}
+}
+
+chinese_order_mgl_type = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:MGL
+			c:MGL = { has_journal_entry = je_chinese_order }
+		}
+		localization_key = chinese_order_mgl
+	}
+}
+chinese_order_mgl_1 = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:MGL
+			c:MGL = {
+				has_law = law_type:law_monarchy
+			}
+		}
+		localization_key = dyn_c_great_mongolian_state
+	}
+	text = {
+		trigger = {
+			exists = c:MGL
+			c:MGL = {
+				has_law = law_type:law_council_republic
+			}
+		}
+		localization_key = dyn_c_mongolian_peoples_republic
+	}
+	text = {
+		trigger = {
+			exists = c:MGL
+		}
+		fallback = yes
+		localization_key = MGL
+	}
+}
+
+chinese_order_por_type = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:POR
+		}
+		localization_key = chinese_order_por
+	}
+}
+
+chinese_order_gbr_type = {
+	type = country
+	text = {
+		trigger = {
+			exists = c:GBR
+		}
+		localization_key = chinese_order_gbr
+	}
+}

@@ -63,6 +63,8 @@
  JIN_ADJ: "肃慎"
  KOR: "高丽"
  KOR_ADJ: "高丽"
+ MANE: "华夏"
+ MANE_ADJ: "华夏"
  MIN: "朱吴国"
  MIN_ADJ: "东溟"
  PXK: "陈汉国"
@@ -189,3 +191,14 @@
 
  dyn_c_cas_theocracy: "圣地亚哥骑士团"
  dyn_c_cas_theocracy_adj: "$CAS_ADJ$"
+
+ dyn_c_mane_common: "华夏帝国联邦"
+ dyn_c_mane_common_adj: "$MANE_ADJ$"
+ dyn_c_mane_republic: "华夏共和国"
+ dyn_c_mane_republic_adj: "$MANE_ADJ$"
+ dyn_c_mane_corporation: "九州命运共同体"
+ dyn_c_mane_corporation_adj: "$MANE_ADJ$"
+ dyn_c_mane_theocracy: "寰宇净土"
+ dyn_c_mane_theocracy_adj: "$MANE_ADJ$"
+ dyn_c_mane_council: "九州社会主义共和国联盟"
+ dyn_c_mane_council_adj: "$MANE_ADJ$"

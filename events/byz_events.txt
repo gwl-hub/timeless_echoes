@@ -1,0 +1,134 @@
+namespace = byz_events
+
+byz_events.1 = {
+    title = byz_events.1.t
+    desc = byz_events.1.d
+    flavor = byz_events.1.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+    immediate = {
+        add_modifier = modifier_phoenix_reborn
+    }
+    option = {
+        name = byz_events.1.a
+        default_option = yes
+        add_modifier = {
+            name = modifier_politics
+            months = 60
+        }
+        if = {
+            limit = {
+                NOR = {
+                    has_law = law_type:law_census_voting
+                    has_law = law_type:law_universal_suffrage
+                }
+            }
+            activate_law = law_type:law_census_voting
+        }
+    }
+    option = {
+        name = byz_events.1.b
+        add_modifier = {
+            name = modifier_building_home
+            months = 30
+        }
+        change_infamy = {
+            value = -100
+        }
+    }
+}
+byz_events.2 = {
+    title = byz_events.2.t
+    desc = byz_events.2.d
+    flavor = byz_events.2.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+    option = {
+        name = byz_events.2.a
+        default_option = yes
+        add_modifier = {
+            name = modifier_inevitable_fate
+            months = -1
+        }
+        add_modifier = {
+            name = modifier_fall_abyss
+            months = 60
+        }
+        every_scope_state = {
+            limit = {
+                is_incorporated = yes
+            }
+            add_radicals_in_state = {
+                pop_type = aristocrats
+                value = very_large_radicals
+            }
+            add_radicals_in_state = {
+                pop_type = clergymen
+                value = large_radicals
+            }
+        }
+    }
+}
+byz_events.3 = {
+    title = byz_events.3.t
+    desc = byz_events.3.d
+    flavor = byz_events.3.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+    option = {
+        name = byz_events.3.a
+        default_option = yes
+        s:STATE_UPPER_EGYPT = { add_claim = root }
+        s:STATE_MIDDLE_EGYPT = { add_claim = root }
+        s:STATE_LOWER_EGYPT = { add_claim = root }
+        s:STATE_EGYPTIAN_DESERT = { add_claim = root }
+        s:STATE_MATRUH = { add_claim = root }
+        s:STATE_LIBYA = { add_claim = root }
+        s:STATE_SINAI = { add_claim = root }
+    }
+}
+byz_events.4 = {
+    title = byz_events.4.t
+    desc = byz_events.4.d
+    flavor = byz_events.4.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+    option = {
+        name = byz_events.4.a
+        default_option = yes
+
+    }
+}
+byz_events.5 = {
+    title = byz_events.5.t
+    desc = byz_events.5.d
+    flavor = byz_events.5.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+    immediate = {
+        change_variable = { name = byz_light add =1 }
+    }
+    option = {
+        name = byz_events.5.a
+        default_option = yes
+        add_modifier = {
+            name = modifier_reclaim_eternalcity
+            months = 600
+        }
+    }
+}

@@ -1,0 +1,145 @@
+hidden_decision_1 = {
+	is_shown = {
+		exists = c:RWD
+		this = c:RWD
+		game_date = 1836.1.1
+	}
+
+	possible = {
+		this = c:RWD
+		hidden_trigger = {
+			is_ai = no
+		}
+	}
+
+	when_taken = {
+		set_global_variable = hidden_decision_1_var
+		play_as = c:HAW
+	}
+
+	ai_chance = {
+		value = 0
+	}
+}
+hidden_decision_2 = {
+	is_shown = {
+		exists = c:HAW
+		this = c:HAW
+		NOT = {has_variable = hidden_decision_2}
+		has_global_variable = hidden_decision_1_var
+	}
+
+	possible = {
+		this = c:HAW
+		hidden_trigger = {
+			is_ai = no
+			NOT = {has_variable = hidden_decision_2}
+		}
+	}
+
+	when_taken = {
+		set_country_type = unrecognized
+		remove_primary_culture = cu:hawaiian
+		add_primary_culture = cu:han
+		s:STATE_HAWAIIAN_ISLANDS = {
+			region_state:HAW = {
+				create_pop = {
+					culture = han
+					size = 1000000
+				}
+			}
+			add_homeland = cu:han
+		}
+		create_character = {
+			first_name = "Dela"
+			last_name = "tiec_Bei"
+			culture = han
+			historical = yes
+			interest_group = ig_intelligentsia
+			religion = protestant
+			birth_date = 1812.1.1
+			ruler = yes
+			ig_leader = yes
+			ideology = ideology_utopian
+			female = yes
+			traits = {
+				charismatic
+				pious
+			}
+		}
+		every_scope_character = {
+			change_character_culture = cu:han
+		}
+		every_scope_character = {
+			limit = { is_heir = yes }
+			kill_character = yes
+		}
+		hidden_effect = {
+			set_variable = hidden_decision_2
+		}
+	}
+
+	ai_chance = {
+		value = 0
+	}
+}
+
+test_decision = {
+	is_shown = {
+		#has_game_rule = tiec_1900
+		is_ai = no
+		always = no
+	}
+
+	possible = {
+		is_ai = no
+		always = no
+	}
+
+	when_taken = {
+		random_law = {
+			limit = {
+				type = law_type:law_monarchy
+			}
+			currently_active_law_in_group = {
+				save_scope_as = tiec_principle_law
+			}
+		}
+		random_law = {
+			limit = {
+				type = law_type:law_autocracy
+			}
+			currently_active_law_in_group = {
+				save_scope_as = tiec_power_law
+			}
+		}
+		every_subject_or_below = {
+			limit = {
+				NOR = {
+					is_subject_type = subject_type_personal_union
+					is_subject_type = subject_type_protectorate
+				}
+				NOT = {
+					has_law = scope:tiec_principle_law.type
+				}
+			}
+			activate_law = scope:tiec_principle_law.type
+		}
+		every_subject_or_below = {
+			limit = {
+				NOR = {
+					is_subject_type = subject_type_personal_union
+					is_subject_type = subject_type_protectorate
+				}
+				NOT = {
+					has_law = scope:tiec_power_law.type
+				}
+			}
+			activate_law = scope:tiec_power_law.type
+		}
+	}
+
+	ai_chance = {
+		value = 0
+	}
+}

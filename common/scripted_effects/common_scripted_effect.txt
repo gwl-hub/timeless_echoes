@@ -1,0 +1,127 @@
+effect_gov_head = {
+    remove_variable = gov_head
+    every_interest_group = { remove_modifier = modifier_appoint_gov_head }
+    var:gov_head = { remove_modifier = modifier_gov_head }
+    if = {
+        limit = {
+            any_scope_character = {
+                is_ruler = no
+                age >= 18
+                interest_group = {
+                    ig_approval >0
+                    is_marginal = no
+                }
+            }
+        }
+        random_scope_character = {
+            limit = {
+                is_ruler = no
+                age >= 18
+                interest_group = {
+                    ig_approval >0
+                    is_marginal = no
+                }
+            }
+            interest_group = {
+                add_modifier = {
+                    name = modifier_appoint_gov_head
+                    multiplier = 0.5
+                }
+            }
+            add_modifier = {
+                name = modifier_gov_head
+                multiplier = 0.5
+            }
+            owner = {
+                set_variable = {
+                    name = gov_head
+                    value = prev
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOR = {
+                any_scope_character = {
+                    is_ruler = no
+                    age >= 18
+                    interest_group = {
+                        ig_approval > 0
+                        is_marginal = no
+                    }
+                }
+            }
+        }
+        create_character = {
+            culture = primary_culture
+            female = yes
+            interest_group = ruler.interest_group
+            ig_leader = no
+            is_general = no
+            is_admiral = no
+            on_created = {
+                owner = {
+                    set_variable = {
+                        name = gov_head
+                        value = prev
+                    }
+                }
+                interest_group = {
+                    add_modifier = {
+                        name = modifier_appoint_gov_head
+                        multiplier = 1
+                    }
+                }
+                add_modifier = {
+                    name = modifier_gov_head
+                    multiplier = 1
+                }
+            }
+        }
+    }
+}
+
+effect_start ={
+    every_country = {
+        random_scope_character = {
+            limit = {
+                is_ruler = no
+                age > 18
+                NOR = {
+                    has_role = general
+                    has_role = admiral
+                }
+                interest_group = {
+                    ig_approval >0
+                    is_marginal = no
+                }
+            }
+            if = {
+                limit = { has_law = law_type:law_parliamentary_republic }
+                add_modifier = {
+                    name = modifier_gov_head
+                    multiplier = 0.5
+                }
+                interest_group ={
+                    add_modifier = {
+                        name = modifier_appoint_gov_head
+                        multiplier = 0.5
+                    }
+                }
+            }
+            if = {
+                limit = { NOT = { has_law = law_type:law_parliamentary_republic } }
+                add_modifier = modifier_gov_head
+                interest_group ={ add_modifier = modifier_appoint_gov_head }
+            }
+            owner = {
+                set_variable = {
+                    name = gov_head
+                    value = prev
+                }
+            }
+        }
+    }
+}
+
