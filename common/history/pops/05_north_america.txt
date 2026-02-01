@@ -593,11 +593,11 @@
 		region_state:CSA = {
 			create_pop = {
 				culture = dixie
-				size = 239988
+				size = 539988
 			}
 			create_pop = {
 				culture = yankee
-				size = 316392
+				size = 16392
 			}
 			create_pop = {
 				culture = afro_american

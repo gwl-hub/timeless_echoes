@@ -27,10 +27,11 @@
 		add_modifier = {
 			name = return_of_spain
 		}
+		add_modifier = modifier_regency
 		add_company = company_type:company_russian_american_company
 		company:company_russian_american_company = {
 			set_company_establishment_date = 1799.7.8
-			set_company_state_region = s:STATE_MEXICO
+			set_company_state_region = s:STATE_JALISCO
 			add_owned_country = c:ALK
 		}
 	}

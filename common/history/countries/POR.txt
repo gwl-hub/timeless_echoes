@@ -27,6 +27,14 @@
 		activate_law = law_type:law_charitable_health_system
 
 		set_tax_level = medium
+
+		add_company = company_type:company_east_india_company
+		company:company_east_india_company = {
+			set_company_establishment_date = 1600.12.31
+			set_company_state_region = s:STATE_ENTRE_DOURO_E_MINHO
+			add_owned_country = c:BIC #links the country to this company
+		}
+
 		add_journal_entry = {
 			type = je_braganca_dynasty
 		}

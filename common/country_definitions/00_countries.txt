@@ -44,11 +44,11 @@ RUS = {
 }
 
 FRA = {
-	color = rgb{ 20  50  210 }
+	color = rgb { 50 64 135 }
 
 	country_type = recognized
 
-	tier = empire
+	tier = kingdom
 
 	cultures = { french }
 	capital = STATE_ORLEANS
@@ -907,7 +907,7 @@ GRE = {
 
 	tier = empire
 
-	cultures = { greek }
+	cultures = { pwun greek }
 	capital = STATE_ATTICA
 }
 
@@ -2013,7 +2013,7 @@ MEX = {
 
 	tier = kingdom
 
-	cultures = { mexican }
+	cultures = { spanish mexican }
 	capital = STATE_MEXICO
 	is_named_from_capital = yes
 }
@@ -2290,7 +2290,7 @@ BYZ = {
 
 	tier = empire
 
-	cultures = { greek }
+	cultures = { pwun greek }
 	capital = STATE_EASTERN_THRACE
 }
 
@@ -3341,7 +3341,7 @@ DON = {
 }
 
 SYR = {
-	color = { 241 245 240 }
+	color = rgb { 245 240 240 }
 	country_type = unrecognized
 	tier = principality
 	cultures = { mashriqi }

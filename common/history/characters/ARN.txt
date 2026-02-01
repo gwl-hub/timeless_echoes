@@ -1,5 +1,5 @@
 CHARACTERS = {
-    c:CAT ?={
+    c:ARN ?={
         create_character = {
             first_name = Enrique
             last_name = de_Barcelona_Sicily

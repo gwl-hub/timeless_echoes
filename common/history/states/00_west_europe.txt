@@ -250,7 +250,8 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:francoprovencal
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_NORMANDY = {
@@ -266,6 +267,10 @@ STATES = {
 		}
 
 		add_homeland = cu:french
+		add_homeland = cu:british
+		add_homeland = cu:breton
+		add_claim = c:FRA
+		add_claim = c:ENG
 	}
 
 	s:STATE_LANGUEDOC = {
@@ -304,7 +309,7 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:dutch
 	}
 
 	s:STATE_PICARDY = {
@@ -318,6 +323,9 @@ STATES = {
 		}
 
 		add_homeland = cu:french
+		add_homeland = cu:british
+		add_claim = c:FRA
+		add_claim = c:ENG
 	}
 
 	s:STATE_ALSACE = {
@@ -339,6 +347,7 @@ STATES = {
 		}
 
 		add_homeland = cu:french
+		add_homeland = cu:occitan
 	}
 
 	s:STATE_GUYENNE = {
@@ -403,6 +412,7 @@ STATES = {
 				x3D8EF9 x700060 xA9D961 xB000E0 xCF46D1 xF00060
 			}
 		}
+		add_homeland = cu:francoprovencal
 	}
 
 	s:STATE_LORRAINE = {
@@ -454,7 +464,7 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:dutch
 	}
 
 	s:STATE_FRIESLAND = {
@@ -465,7 +475,7 @@ STATES = {
 			}
 		}
 
-		add_homeland = cu:french
+		add_homeland = cu:dutch
 	}
 
 	s:STATE_BRABANT = {
@@ -497,6 +507,7 @@ STATES = {
 				x0141A0 x106000 x8041A0 xA0A080 xD0854D xE0A0C0
 			}
 		}
+		add_homeland = cu:dutch
 	}
 
 	s:STATE_LETHANIA = {
@@ -506,6 +517,7 @@ STATES = {
 				x62F70E x7F2E4E xA40093 xA9793B
 			}
 		}
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_AUSTRIA = {
@@ -515,6 +527,7 @@ STATES = {
 				x0CBB8F x1180A0 x20CF50 x316141 x84C7C3 x9001A0 xFDA6CB
 			}
 		}
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_BOHEMIA = {
@@ -524,6 +537,7 @@ STATES = {
 				x0B9B4F x1D6B94 x2ED2B3 x400226 x465A13 x61902F x67FE18 x716141 x71E041 x74C71F x81C142 x9080A0 x9C175D xAFD2D1 xCDE96E xD286DB xEE1941 xF06141 xF0E041 xFA371D
 			}
 		}
+		add_homeland = cu:czech
 	}
 
 	s:STATE_MORAVIA = {
@@ -533,6 +547,7 @@ STATES = {
 				x08AA4B x10DFDF x12778D x1D088E x49C8F7 x4B3444 xD9A784 xEF6080
 			}
 		}
+		add_homeland = cu:czech
 	}
 
 	s:STATE_CARINTHIA = {
@@ -542,6 +557,7 @@ STATES = {
 				x017E3C x1101A0 x155A44 x59D927 x86FD73 x8F8020 xB06141 xB4D292
 			}
 		}
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_TYROL = {
@@ -551,6 +567,8 @@ STATES = {
 				x039D0F x1120FF x4A9C68 x51C0E0 x5D4166 x9AC196 xAB7EB0 xC74CD7 xD040E0 xD0BF60 xEC6873 xF061C0 xF0E0C0
 			}
 		}
+		add_homeland = cu:south_german
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_ISARIA = {
@@ -560,6 +578,7 @@ STATES = {
 				x18A2E1 x704A5F xC347B1 xDBB84C
 			}
 		}
+		add_homeland = cu:alemannic
 	}
 
 	s:STATE_POMERANIA = {
@@ -569,6 +588,8 @@ STATES = {
 				x19AE19 x3C26DD x6A53CF x8001A0 x86E6F2 x89A2A9 x8C6982 x8D1E12 xA0C020 xA9BD82 xCDEAE4 xD4C37D xEF5730
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:polish
 	}
 
 	s:STATE_ELBE = {
@@ -578,6 +599,7 @@ STATES = {
 				x418061 x587297 x68BE66 xA5E2E8 xC08061 xF54C13
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_ALPS = {
@@ -587,6 +609,7 @@ STATES = {
 				x11C0E0 x7E4B86 x90C0E0 xD00161 xD0C0E0
 			}
 		}
+		add_homeland = cu:alemannic
 	}
 
 	s:STATE_AARGAU = {
@@ -596,6 +619,8 @@ STATES = {
 				x117FE0 x508060 x5FB41E x7ACC0B x9041E0 x9080E0 xA042B5 xD08060 xE51E78 xEBF5B1 xED07F7
 			}
 		}
+		add_homeland = cu:alemannic
+		add_homeland = cu:francoprovencal
 	}
 
 	s:STATE_WESTPHALIA = {
@@ -605,6 +630,7 @@ STATES = {
 				x1DD141 x218061 x41C0A0 x910095 x9F0060 xA001E0 xA08061
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_OSTFALEN = {
@@ -614,6 +640,7 @@ STATES = {
 				x12694A x2180E0 x392FDA x694B91 x7C8FD3 xA080E0 xA51232 xA61E6E xBBA504 xC080E0 xCBA4A5 xED8F7B
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_SAARLAND = {
@@ -654,6 +681,7 @@ STATES = {
 			}
 		}
 		add_homeland = cu:rhine
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_NORDMARK = {
@@ -663,6 +691,7 @@ STATES = {
 				x069CFB x61C0A0 x82F9A8 x83B1A8 x9E7304 xA040A0 xE0C0A0 xF8D457
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_HOLSTEIN = {
@@ -672,6 +701,7 @@ STATES = {
 				x64824C x804160 xBFCC21 xE000A0
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_SCHLESWIG = {
@@ -681,6 +711,7 @@ STATES = {
 				x00C060 x78B203 xE3C876
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_SCHWAB = {
@@ -690,6 +721,7 @@ STATES = {
 				x118060 x565185 x8F0060 x908060 xAEBA2A xB00160 xB08061
 			}
 		}
+		add_homeland = cu:alemannic
 	}
 
 	s:STATE_WEST_FRANKEN = {
@@ -699,6 +731,8 @@ STATES = {
 				x1141A0 x11C0A0 x1357DB x2248E2 x3E794B x4101A0 x418021 x5101A0 x8B7C67 x90C0A0 xC08020 xE0A2B9 xFF1DBB
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_ENGERN = {
@@ -708,6 +742,7 @@ STATES = {
 				x165E05 x1BA4F6 x4101E0 x4D62A0 x8080E0 xBF00DF xC00161 xECC3B4
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_THURINGEN = {
@@ -717,6 +752,7 @@ STATES = {
 				x3C9B93 x43D537 x4C16EA x51C021 x66FE0A
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_BAVARIA = {
@@ -726,6 +762,7 @@ STATES = {
 				x318021 x68CE1C x6EA29B x8C26DD xB00121 xE75868 xE76994 xFE59E7
 			}
 		}
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_FRANCONIA = {
@@ -735,6 +772,8 @@ STATES = {
 				x100060 x318061 x5141A0 x51C0A0 x9040A0 xA55FB1 xC541D2 xD04121 xD0C021 xD0C0A0
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_MISNIENSKA = {
@@ -744,6 +783,8 @@ STATES = {
 				x31E0C0 x618061 x795368 x8A448C x917939 xAFDFBF xC00A37 xCF5D8E
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_NORDGAU = {
@@ -753,6 +794,8 @@ STATES = {
 				x010AD7 x0B0DBA x3101A0 x648AD1 x82F4B9 xA40163 xA7094D xB08021 xD041A0 xF91154
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_BILLUNGER = {
@@ -762,6 +805,7 @@ STATES = {
 				x12E54F x24CA48 x4545BE x567452 x60809F xA04121 xD8F441 xD9A469 xE041A0 xE080A0 xE1A03A
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_RUHR = {
@@ -781,6 +825,7 @@ STATES = {
 				x169073 x34386E x43CE26 x614121 x76EF4E x9B9076 xA65DA6 xDF4020
 			}
 		}
+		add_homeland = cu:north_german
 	}
 
 	s:STATE_WARTHELAND = {
@@ -790,6 +835,8 @@ STATES = {
 				x28CEC2 x514C51 x60BF20 xB90BFF xF77289
 			}
 		}
+		add_homeland = cu:north_german
+		add_homeland = cu:polish
 	}
 
 	s:STATE_MAINE_ANJOU = {

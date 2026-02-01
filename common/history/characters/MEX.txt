@@ -1,9 +1,12 @@
 CHARACTERS = {
 	c:MEX ?= {
 		create_character = {
+			template = mex_miguel_barragan_template
+		}
+
+		create_character = {
 			template = spa_isabel_de_borbon_template
 		}
-		# no heir as of yet
 
 		create_character = {
 			template = MEX_anastasio_bustamante

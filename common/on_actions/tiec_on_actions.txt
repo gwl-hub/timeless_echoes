@@ -1,7 +1,41 @@
 on_game_started = {
     1900_game_start = yes
 }
-
+on_diplomatic_play_started = {
+    on_actions = {
+        tiec_common_on_action_1
+    }
+}
+tiec_common_on_action_1 = {
+    effect = {
+        if = {
+            limit = {
+                is_diplomatic_play_type = dp_holy_war
+                scope:initiator = {
+                    OR = {
+                        this = c:BYZ
+                        this = c:GRE
+                    }
+                }
+            }
+            scope:initiator = {
+                set_variable = holy_war_var
+            }
+            c:BYZ = {
+                change_variable = {
+                    name = byz_light
+                    add = 2
+                }
+            }
+            c:GRE = {
+                change_variable = {
+                    name = byz_light
+                    add = 2
+                }
+            }
+        }
+    }
+}
 1900_game_start = {
     effect = {
         

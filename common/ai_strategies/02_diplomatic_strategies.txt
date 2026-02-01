@@ -5,7 +5,7 @@ ai_strategy_maintain_power_balance = {
 	type = diplomatic
 
 	will_form_power_bloc = {
-		global_country_ranking = 1
+		global_country_ranking <= 10
 	}
 
 	undesirable_infamy_level = {
@@ -174,7 +174,7 @@ ai_strategy_territorial_expansion = {
 
 	will_form_power_bloc = {
 		OR = {
-			global_country_ranking <= 3
+			global_country_ranking <= 10
 			AND = {
 				country_rank >= rank_value:great_power
 				has_technology_researched = nationalism
@@ -359,7 +359,7 @@ ai_strategy_colonial_expansion = {
 
 	will_form_power_bloc = {
 		OR = {
-			global_country_ranking <= 3
+			global_country_ranking <= 10
 			AND = {
 				country_rank >= rank_value:great_power
 				has_technology_researched = nationalism
@@ -657,13 +657,10 @@ ai_strategy_colonial_expansion = {
 
 		if = {
 			limit = {
-				exists = c:FRA
-				c:FRA = this
-				ruler = {
-					has_variable = house_bonaparte
-				}
+				exists = c:ANL
+				c:ANL = this
 			}
-			add = 10
+			add = 1000
 		}
 
 		if = {
@@ -862,7 +859,7 @@ ai_strategy_economic_imperialism = {
 
 	will_form_power_bloc = {
 		OR = {
-			global_country_ranking <= 3
+			global_country_ranking <= 10
 			AND = {
 				country_rank >= rank_value:great_power
 				has_technology_researched = nationalism
@@ -1592,9 +1589,7 @@ ai_strategy_unify_germany = {
 	}
 
 	possible = {
-		is_subject = no
-		is_unification_candidate = GER
-		NOT = { country_tier = empire }
+		always = no
 	}
 
 	weight = {

@@ -17,7 +17,7 @@ byz_events.1 = {
         default_option = yes
         add_modifier = {
             name = modifier_politics
-            months = 60
+            months = 120
         }
         if = {
             limit = {
@@ -33,10 +33,10 @@ byz_events.1 = {
         name = byz_events.1.b
         add_modifier = {
             name = modifier_building_home
-            months = 30
+            months = 60
         }
         change_infamy = {
-            value = -100
+            value = -1000
         }
     }
 }
@@ -95,6 +95,7 @@ byz_events.3 = {
         s:STATE_LIBYA = { add_claim = root }
         s:STATE_SINAI = { add_claim = root }
     }
+    }
 }
 byz_events.4 = {
     title = byz_events.4.t
@@ -108,7 +109,7 @@ byz_events.4 = {
     option = {
         name = byz_events.4.a
         default_option = yes
-
+        
     }
 }
 byz_events.5 = {

@@ -1,0 +1,19 @@
+﻿l_simp_chinese:
+ dp_leadership_mane: "中华领导权"
+ dp_leadership_mane_desc: "发起一场$dp_leadership_andes$[concept_diplomatic_play]\n$TOOLTIP_DELIMITER$\n$dp_leadership_andes_tooltip_desc$"
+ dp_leadership_mane_tooltip_desc: "设置初始[concept_war_goal]，将目标[concept_country]踢出中华[Concept('concept_unification', '$concept_major_unification$')]的[concept_unification_candidate]。"
+
+ dp_unify_mane: "统一华夏"
+ dp_unify_mane_tooltip: "#header 发起一场$dp_unify_india$[concept_diplomatic_play]#!\n$TOOLTIP_DELIMITER$\n$dp_unify_man_desc$"
+ dp_unify_mane_desc: "设置初始[concept_war_goal]，吞并所有较小的华夏国家。"
+
+ dp_holy_war: "圣战"
+ dp_unify_man_tooltip: "#header 基督教国家发起一场针对穆斯林国家的圣战 #！\n$TOOLTIP_DELIMITER$\n$dp_holy_war_desc$"
+ dp_unify_man_desc: "设置初始[concept_war_goal]，占领一块穆斯林国家的土地。"
+
+ war_goal_holy_war_type_name: "收复失地"
+ war_goal_holy_war_type_desc: "征服另一个[concept_country]的一片[concept_state]。"
+ war_goal_holy_war: "征服[WAR_GOAL_DRAFT.GetTargetState.GetCountry.GetFlagTextIcon][WAR_GOAL_DRAFT.GetTargetState.GetName]"
+ war_goal_holy_war_desc: "[WAR_GOAL_DRAFT.GetHolder.GetName]从[WAR_GOAL_DRAFT.GetTarget.GetName]手中征服[WAR_GOAL_DRAFT.GetTargetState.GetName][concept_state]"
+ war_goal_holy_war_sway_desc: "强迫[WAR_GOAL_DRAFT.GetWarGoalStakeholder.GetName]将[WAR_GOAL_DRAFT.GetTargetState.GetName]割让给[WAR_GOAL_DRAFT.GetHolder.GetName]，以说服他们支持你。"
+ 

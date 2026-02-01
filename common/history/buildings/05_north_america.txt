@@ -766,11 +766,10 @@
 			create_building={
 				building="building_port"
 				add_ownership={
-					building={
-						type="building_company_russian_american_company"
+					company={
+						type = company_russian_american_company
 						country="c:MEX"
 						levels=1
-						region="STATE_MEXICO"
 					}
 				}
 				reserves=1
@@ -779,11 +778,10 @@
 			create_building={
 				building="building_whaling_station"
 				add_ownership={
-					building={
-						type="building_company_russian_american_company"
+					company={
+						type = company_russian_american_company
 						country="c:MEX"
-						levels=3
-						region="STATE_MEXICO"
+						levels=1
 					}
 				}
 				reserves=1
@@ -792,11 +790,10 @@
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
-					building={
-						type="building_company_russian_american_company"
+					company={
+						type = company_russian_american_company
 						country="c:MEX"
 						levels=2
-						region="STATE_MEXICO"
 					}
 				}
 				reserves=1
@@ -7767,6 +7764,20 @@
 				reserves=1
 				activate_production_methods={ "pm_sweeteners" "pm_disabled_canning" "pm_pot_stills" "pm_manual_dough_processing" }
 			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					add_ownership={
+						company={
+							type=company_russian_american_company
+							country="c:MEX"
+							levels=5
+						}
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills" "pm_road_carts" "pm_no_equipment" "pm_hardwood" }
+			}
 		}
 	}
 	s:STATE_VERACRUZ={
@@ -8254,11 +8265,12 @@
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
-					building={
-						type="building_company_russian_american_company"
-						country="c:MEX"
-						levels=3
-						region="STATE_MEXICO"
+					add_ownership={
+						company={
+							type=company_russian_american_company
+							country="c:MEX"
+							levels=3
+						}
 					}
 				}
 				reserves=1

@@ -50,11 +50,11 @@ dp_holy_war = {
 	enable_switch_sides = yes
 	allow_negotiated_peace = no
 	mirror_war_goal = no
-	initiator_can_add_war_goals = yes
+	initiator_can_add_war_goals = no
 	target_can_add_war_goals = no
 	add_infamy_for_starting_initiator_wargoals = no
 
-	war_goal = conquer_state
+	war_goal = holy_war
 
 	texture = "gfx/interface/icons/war_goals/conquer_state.dds"
 

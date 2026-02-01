@@ -6,6 +6,7 @@ STATES = {
 				x3F1E38 x4713EE x50C060 x70B8A9 x867A90 xA40CE9 xD04060
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_PIEDMONT = {
@@ -15,6 +16,7 @@ STATES = {
 				x1140E0 x11C061 x54728A x5F6BAA x904061 x90C060 xA9397D xAA6958 xACB500 xD080E0 xDA86EA xF00544
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_SARDINIA = {
@@ -43,6 +45,7 @@ STATES = {
 				x30C021 x6E8D07 xD3A384 xD8F07B
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_CORSICA = {
@@ -52,6 +55,7 @@ STATES = {
 				x706E78 xEF4020 x396B5C
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_CAMPANIA = {
@@ -103,6 +107,7 @@ STATES = {
 				x56B04B x6B4BA4 xD000E0 xDDDD3B
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_EMILIA = {
@@ -112,6 +117,7 @@ STATES = {
 				x0B3B43 x700120 xEF0021 xF08021 xF080A0
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_TUSCANY = {
@@ -121,6 +127,7 @@ STATES = {
 				x32BA1A x6A7662 x7080A0 xB04020 xF000A0 xF12431 xFAFCD4
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_ROMAGNA = {
@@ -130,6 +137,7 @@ STATES = {
 				x7000A0 x708020 xFE3729
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_LAZIO = {
@@ -139,6 +147,7 @@ STATES = {
 				x3040A0 xB040A0 xB0C0A0 xB5726E
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_VENETIA = {
@@ -148,6 +157,7 @@ STATES = {
 				x108021 x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB001A0 xB080A0 xC02A3F
 			}
 		}
+		add_homeland = cu:north_italian
 	}
 
 	s:STATE_SICILY = {
