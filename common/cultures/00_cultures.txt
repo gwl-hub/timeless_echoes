@@ -2423,7 +2423,7 @@ north_italian= {
 	color= hsv{ 0.38 0.27 0.86 }
 	religion = catholic
 	heritage = heritage_italic
-	language = language_italian
+	language = language_gallo_italic
 	traditions = {
 		tradition_holy_empire
 	}

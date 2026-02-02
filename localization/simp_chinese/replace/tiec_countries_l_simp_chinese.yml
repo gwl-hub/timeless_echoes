@@ -19,10 +19,20 @@
  WIRA_ADJ: "威拉杜里"
 
  ##------------欧洲-新增---------##
+ CARE: "法兰克"
+ CARE_ADJ: "法兰克"
  ETR: "伊特鲁里亚"
  ETR_ADJ: "伊特鲁里亚"
+ EFK: "东法兰克"
+ EFK_ADJ: "东法兰克"
+ MFK: "中法兰克"
+ MFK_ADJ: "中法兰克"
  NOV: "诺夫哥罗德"
  NOV_ADJ: "诺夫哥罗德"
+ RME: "罗马"
+ RME_ADJ: "罗马"
+ WFK: "西法兰克"
+ WFK_ADJ: "西法兰克"
  #----德意志----#
  ARL: "阿尔勒"
  ARL_ADJ: "阿尔勒"
@@ -108,6 +118,8 @@
  FIN_ADJ: "永暮"
  HRE: "德意志"
  HRE_ADJ: "德意志"
+ PAP: "拉丁姆"
+ PAP_ADJ: "拉丁姆"
  POR: "卢西塔尼亚"
  POR_ADJ: "卢西塔尼亚"
  RUS: "罗斯"
@@ -202,3 +214,7 @@
  dyn_c_mane_theocracy_adj: "$MANE_ADJ$"
  dyn_c_mane_council: "九州社会主义共和国联盟"
  dyn_c_mane_council_adj: "$MANE_ADJ$"
+
+ dyn_c_roman_republic: "拉丁姆共和国"
+
+ dyn_c_tbi_border_region: "图姆巴边区"

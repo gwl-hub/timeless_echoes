@@ -264,6 +264,22 @@ TRY_REPLACE:HUN = { # Hungary
 	}
 }
 
+LTH = {
+	flag_definition = {
+		coa = LTH
+		subject_canton = LTH
+		priority = 1
+	}
+	flag_definition = {
+		coa = LTH_republic
+		subject_canton = LTH_republic
+		priority = 10
+		trigger = {
+			coa_def_republic_flag_trigger = yes
+		}
+	}
+}
+
 MANE = {
 	flag_definition = {
 		coa = MANE

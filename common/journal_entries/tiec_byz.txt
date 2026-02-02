@@ -132,6 +132,8 @@ je_control_egypt = {
     is_shown_when_inactive = {}
     possible = {}
 
+    scripted_button = paecipe_barbarios_button
+
     immediate = {
         ig:ig_armed_forces = { save_scope_as = byz_armed_forces }
         trigger_event = {

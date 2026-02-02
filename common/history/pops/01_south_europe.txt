@@ -56,7 +56,7 @@
 	s:STATE_UMBRIA = {
 		region_state:PAP = {
 			create_pop = {
-				culture = south_italian
+				culture = median_italian
 				size = 451000
 			}
 		}
@@ -120,7 +120,7 @@
 		}
 		region_state:PAP = {
 			create_pop = {
-				culture = south_italian
+				culture = median_italian
 				size = 360448
 			}
 		}
@@ -169,7 +169,7 @@
 	s:STATE_ROMAGNA = {
 		region_state:ETR = {
 			create_pop = {
-				culture = north_italian
+				culture = median_italian
 				size = 803600
 			}
 		}
@@ -178,11 +178,11 @@
 	s:STATE_LAZIO = {
 		region_state:PAP = {
 			create_pop = {
-				culture = south_italian
+				culture = median_italian
 				size = 1333868
 			}
 			create_pop = {
-				culture = south_italian
+				culture = median_italian
 				religion = jewish
 				size = 5596
 			}
@@ -192,11 +192,11 @@
 	s:STATE_VENETIA = {
 		region_state:HRE = {
 			create_pop = {
-				culture = north_italian
+				culture = venetian
 				size = 1855196
 			}
 			create_pop = {
-				culture = north_italian
+				culture = venetian
 				religion = jewish
 				size = 2000
 			}
@@ -788,7 +788,7 @@
 	s:STATE_ISTRIA = {
 		region_state:HRE = {
 			create_pop = {
-				culture = north_italian
+				culture = venetian
 				size = 197800
 			}
 			create_pop = {

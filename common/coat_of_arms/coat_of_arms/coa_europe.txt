@@ -1423,6 +1423,15 @@ LTH = { # Lotharingia
     color1 = "yellow"
     color2 = "red"
 
+    textured_emblem = {
+        texture = "LTH_1.dds"
+    }
+}
+LTH_republic = { # Lotharingia
+    pattern = "pattern_solid.tga"
+    color1 = "yellow"
+    color2 = "red"
+
     colored_emblem = {
         texture = "ce_bendy_08.dds"
         color1 = color1
@@ -1736,5 +1745,78 @@ SLV_monarchy = { # Slovakia - Traditional arms
         color2 = color3
         instance = { position = { 0.5 0.75 } scale = { 0.55 0.55 }  }
         mask = { 2 }
+    }
+}
+
+#中法兰克
+WFK = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_fleur_quebec.dds"
+        color1 = color2
+        color2 = color2
+        instance = { position = { @[1/8] @[5/6] } scale = { 0.3 0.3 } }
+        instance = { position = { @[1/4] @[2/3] } scale = { 0.3 0.3 } }
+        instance = { position = { @[3/8] @[5/6] } scale = { 0.3 0.3 } }
+        instance = { position = { @[5/8] @[1/3] } scale = { 0.3 0.3 } }
+        instance = { position = { @[3/4] @[1/6] } scale = { 0.3 0.3 } }
+        instance = { position = { @[7/8] @[1/3] } scale = { 0.3 0.3 } }
+    }
+
+    textured_emblem = {
+        texture = "WFK_1.dds"
+    }
+}
+
+#中法兰克
+MFK = {
+    pattern = "pattern_solid.tga"
+    color1 = "yellow"
+    color2 = "black"
+
+    textured_emblem = {
+        texture = "MFK_1.dds"
+    }
+}
+
+#东法兰克
+EFK = {
+    pattern = "pattern_checkers_01.tga"
+    color1 = "black"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_cross_potenty.dds"
+        color1 = color2
+        instance = { position = { 0.25 0.25 } scale = { 0.4 0.4 } }
+        instance = { position = { 0.75 0.75 } scale = { 0.4 0.4 } }
+    }
+    colored_emblem = {
+        texture = "ce_eagle_long.dds"
+        color1 = color1
+        color2 = red_dark
+        instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_eagle_long_right.dds"
+        color1 = color1
+        color2 = red_dark
+        instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+    }
+}
+
+#法兰克
+CARE = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_oriflamme.dds"
+        color1 = color2
+        instance = { position = { 0.5 0.5 }  }
     }
 }

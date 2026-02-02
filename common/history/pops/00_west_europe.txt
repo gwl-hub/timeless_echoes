@@ -1277,15 +1277,11 @@
 		region_state:HRE = {
 			create_pop = {
 				culture = alemannic
-				size = 670000
+				size = 778000
 			}
 			create_pop = {
 				culture = south_german
 				size = 283000
-			}
-			create_pop = {
-				culture = north_italian
-				size = 108000
 			}
 		}
 	}

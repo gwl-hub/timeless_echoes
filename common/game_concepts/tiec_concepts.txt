@@ -7,3 +7,5 @@ concept_bataille_de_la_manche={}
 concept_the_crusades={}
 concept_boyang={}
 concept_giuseppe_mazzini={}
+
+concept_border_region = {}

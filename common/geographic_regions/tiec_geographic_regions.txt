@@ -1,0 +1,75 @@
+geographic_region_francia_media = {
+    short_key = "francia_media"
+
+    state_regions = {
+        STATE_FRIESLAND
+        STATE_HOLLAND
+        STATE_ZEELAND
+        STATE_HAINAUT
+        STATE_BRABANT
+        STATE_NORTH_RHINE
+        STATE_RUHR
+        STATE_LORRAINE
+        STATE_SAARLAND
+        STATE_RHINELAND
+        STATE_ALSACE
+        STATE_FRANCHE_COMTE
+        STATE_AARGAU
+        STATE_RHONE
+        STATE_SAVOY
+        STATE_PROVENCE
+        STATE_PIEDMONT
+        STATE_CORSICA
+        STATE_LOMBARDY
+        STATE_EMILIA
+        STATE_TUSCANY
+        STATE_VENETIA
+    }
+}
+
+geographic_region_francia_occidenta = {
+    short_key = "francia_occidenta"
+
+    state_regions = {
+        STATE_FLANDERS
+        STATE_PICARDY
+        STATE_NORMANDY
+        STATE_ILE_DE_FRANCE
+        STATE_CHAMPAGNE
+        STATE_MAINE_ANJOU
+        STATE_ORLEANS
+        STATE_BURGUNDY
+        STATE_POITOU
+        STATE_AUVERGNE_LIMOUSIN
+        STATE_GUYENNE
+        STATE_AQUITAINE
+        STATE_LANGUEDOC
+    }
+}
+
+geographic_region_francia_orientalis = {
+    short_key = "francia_orientalis"
+
+    state_regions = {
+        STATE_HOLSTEIN
+        STATE_ELBE
+        STATE_OSTFALEN
+        STATE_ENGERN
+        STATE_WESTPHALIA
+        STATE_NAHELAND
+        STATE_WEST_FRANKEN
+        STATE_FRANCONIA
+        STATE_THURINGEN
+        STATE_NORDGAU
+        STATE_BAVARIA
+        STATE_SCHWAB
+        STATE_ISARIA
+        STATE_ALPS
+        STATE_TYROL
+        STATE_LETHANIA
+        STATE_AUSTRIA
+        STATE_CARINTHIA
+        STATE_CARNIOLA
+        STATE_ISTRIA
+    }
+}

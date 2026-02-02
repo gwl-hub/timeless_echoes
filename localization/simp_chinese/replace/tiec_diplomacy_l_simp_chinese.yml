@@ -1,0 +1,34 @@
+﻿l_simp_chinese:
+
+ concept_border_region: "边区"
+ border_region: "边区"
+ concept_border_region: "边区"
+ concept_border_region_desc: "$concept_border_region$是拥有极大自主权的松散[concept_subject]类型，可以发起自己的[Concept('concept_diplomatic_play','$concept_diplomatic_plays$')]，但是必须加入[Concept('concept_overlord','$concept_overlord_possessive$')]的[Concept('concept_war','$concept_wars$')]。"
+ border_region_action_name: "[concept_border_region]"
+ border_region_action_propose_name: "使之成为[concept_border_region]"
+ border_region_action_break_name: "准许独立"
+ border_region_action_ask_to_break_name: "要求独立"
+ border_region_desc: "#header $border_region$#!\n$TOOLTIP_DELIMITER$\n一种[concept_diplomatic_pact]，两个[Concept('concept_country', '$concept_countries$')]间建立[concept_border_region]类型的[concept_subject]关系。"
+ border_region_pact_desc: "[SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetName]处于[SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName]主导的[concept_subject]。"
+
+ subject_type_border_region: "@puppet! $subject_type_border_region_no_icon$"
+ subject_type_border_region_no_icon: "$concept_border_region$"
+
+
+ crown_land_trigger_desc_global: "是[concept_crown_land]"
+ crown_land_trigger_false_desc_global: "#b 不是#![concept_crown_land]"
+ crown_land_trigger_desc_first: "[TARGET_COUNTRY.GetName]是[COUNTRY.GetAdjectiveNoFlag]的[concept_crown_land]"
+ crown_land_trigger_false_desc_first: "[TARGET_COUNTRY.GetName]#b 不是#![COUNTRY.GetAdjectiveNoFlag]的[concept_crown_land]"
+ crown_land_trigger_desc_third: "[COUNTRY.GetNameNoFlag]是[AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetName)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]的[concept_crown_land]"
+ crown_land_trigger_false_desc_third: "[COUNTRY.GetNameNoFlag]#b 不是#![AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetName)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]的[concept_crown_land]"
+
+ border_region_trigger_desc_global: "是[concept_border_region]"
+ border_region_trigger_false_desc_global: "#b 不是#![concept_border_region]"
+ border_region_trigger_desc_first: "[TARGET_COUNTRY.GetName]是[COUNTRY.GetAdjectiveNoFlag]的[concept_border_region]"
+ border_region_trigger_false_desc_first: "[TARGET_COUNTRY.GetName]#b 不是#![COUNTRY.GetAdjectiveNoFlag]的[concept_border_region]"
+ border_region_trigger_desc_third: "[COUNTRY.GetNameNoFlag]是[AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetName)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]的[concept_border_region]"
+ border_region_trigger_false_desc_third: "[COUNTRY.GetNameNoFlag]#b 不是#![AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetName)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]的[concept_border_region]"
+
+ border_region_effect_desc_global: "成为[concept_border_region]"
+ border_region_effect_desc_first: "[TARGET_COUNTRY.GetName]成为[COUNTRY.GetAdjectiveNoFlag]的[concept_border_region]"
+ border_region_effect_desc_third: "[AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetNameNoFlag)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]成为[COUNTRY.GetName]的[concept_border_region]"

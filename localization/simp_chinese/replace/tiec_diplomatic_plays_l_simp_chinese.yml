@@ -16,4 +16,5 @@
  war_goal_holy_war: "征服[WAR_GOAL_DRAFT.GetTargetState.GetCountry.GetFlagTextIcon][WAR_GOAL_DRAFT.GetTargetState.GetName]"
  war_goal_holy_war_desc: "[WAR_GOAL_DRAFT.GetHolder.GetName]从[WAR_GOAL_DRAFT.GetTarget.GetName]手中征服[WAR_GOAL_DRAFT.GetTargetState.GetName][concept_state]"
  war_goal_holy_war_sway_desc: "强迫[WAR_GOAL_DRAFT.GetWarGoalStakeholder.GetName]将[WAR_GOAL_DRAFT.GetTargetState.GetName]割让给[WAR_GOAL_DRAFT.GetHolder.GetName]，以说服他们支持你。"
- 
+
+

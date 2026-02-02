@@ -1,0 +1,47 @@
+paecipe_barbarios_button = {
+    name = paecipe_barbarios_button
+    desc = paecipe_barbarios_button_desc
+
+    visible = {
+        exists = c:TBI
+        c:TBI = { is_country_type = decentralized }
+    }
+
+    possible = {
+        any_neighbouring_state = {
+            owner = c:TBI
+        }
+    }
+
+    effect = {
+        c:TBI = { set_country_type = unrecognized }
+        c:TBI = { activate_law = law_type:law_monarchy }
+        create_diplomatic_pact = {
+            country = c:TBI
+            type = border_region
+        }
+        hidden_effect = {
+            c:TBI = {
+                effect_starting_technology_tier_3_tech = yes
+                add_technology_researched = urban_planning
+                add_technology_researched = law_enforcement
+                add_technology_researched = currency_standards
+                activate_law = law_type:law_freedom_of_conscience
+
+                set_state_religion = rel:orthodox
+                every_scope_character = {
+                    change_character_religion = rel:orthodox
+                }
+                every_scope_pop = {
+                    change_pop_religion = {
+                        target = rel:orthodox
+                        value = 0.5
+                    }
+                }
+            }
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}

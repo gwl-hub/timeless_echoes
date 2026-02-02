@@ -583,7 +583,7 @@ PAP = {
 
 	tier = kingdom
 
-	cultures = { south_italian north_italian }
+	cultures = { median_italian }
 	capital = STATE_LAZIO
 }
 
@@ -640,7 +640,7 @@ TRE = {
 
 	tier = principality
 
-	cultures = { north_italian }
+	cultures = { venetian }
 	capital = STATE_ISTRIA
 }
 
@@ -663,7 +663,7 @@ VEN = {
 
 	tier = principality
 
-	cultures = { north_italian }
+	cultures = { venetian }
 	capital = STATE_VENETIA
 	is_named_from_capital = yes
 }

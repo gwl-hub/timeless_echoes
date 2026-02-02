@@ -41,6 +41,9 @@
  je_control_egypt_reason: "#grey 埃及与我们唇齿相依，他们离开太久太久了，以至于被异端腐化，沦为恶魔的傀儡，以至于手足向残，这是何等的悲痛啊！#。 \n\n#bold 数次军事上的失利，奥斯曼人已经彻底失去了对埃及的掌控，收回埃及的时机到了 #。"
  own_entire_egypt_tt: "#tooltippable #tooltip:egypt_region_tt #bold 埃及地区#!#!#!由[SCOPE.GetRootScope.GetCountry.GetName]或其附属国拥有。"
  egypt_region_tt: "需要[Concept('concept_state_region','$concept_state_regions$')]：\n$STATE_UPPER_EGYPT$\n$STATE_MIDDLE_EGYPT$\n$STATE_LOWER_EGYPT$\n$STATE_EGYPTIAN_DESERT$\n$STATE_MATRUH$\n$STATE_LIBYA$\n$STATE_SINAI$"
+ paecipe_barbarios_button: "招抚图布人部落"
+ paecipe_barbarios_button_desc: "图布人部落生活在广大的撒哈拉绿洲之中，对于我们边疆行省造成了巨大的威胁，或许应当尝试招抚他们"
+
 
  je_eternal_city: "永恒之城的回归"
  je_eternal_city_reason: "坐落于意大利地区的那座永恒之城，于罗马人眼中就如耶路撒冷一样神圣令人期许。曾经的多次尝试收复结局或许是那么不堪，几代人的努力在一代人的决策下顷刻烟消云散，现在不同，与以往任何时代都不同。\n我确信有机会也有实力，原上帝护佑罗马士兵们将“罗马”带回来。"

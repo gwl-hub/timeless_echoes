@@ -15,3 +15,10 @@ mexican_empire = {
         NOT = { has_modifier = return_of_spain }
     }
 }
+
+border_region_color = {
+    color = rgb { 195 175 175 }
+    possible = {
+        is_subject_type = subject_type_border_region
+    }
+}

@@ -5,7 +5,7 @@ shamanism = {
 }
 
 christianity = {
-    icon = "gfx/interface/icons/religion_icons/shamanism.dds"
+    icon = "gfx/interface/icons/religion_icons/christianity.dds"
     heritage = heritage_christian
     color = rgb { 35 77 99 }
 }

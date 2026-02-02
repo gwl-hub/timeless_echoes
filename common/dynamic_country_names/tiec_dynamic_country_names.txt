@@ -283,3 +283,20 @@ PXK = {
     }
 }
 
+TBI = {
+    dynamic_country_name = {
+        name = dyn_c_tbi_border_region
+        adjective = TBI_ADJ
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                is_subject_type = subject_type_border_region
+            }
+        }
+    }
+}
+

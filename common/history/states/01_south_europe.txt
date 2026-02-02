@@ -45,7 +45,7 @@ STATES = {
 				x30C021 x6E8D07 xD3A384 xD8F07B
 			}
 		}
-		add_homeland = cu:north_italian
+		add_homeland = cu:median_italian
 	}
 
 	s:STATE_CORSICA = {
@@ -137,7 +137,7 @@ STATES = {
 				x7000A0 x708020 xFE3729
 			}
 		}
-		add_homeland = cu:north_italian
+		add_homeland = cu:median_italian
 	}
 
 	s:STATE_LAZIO = {
@@ -147,7 +147,7 @@ STATES = {
 				x3040A0 xB040A0 xB0C0A0 xB5726E
 			}
 		}
-		add_homeland = cu:north_italian
+		add_homeland = cu:median_italian
 	}
 
 	s:STATE_VENETIA = {
@@ -157,7 +157,7 @@ STATES = {
 				x108021 x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB001A0 xB080A0 xC02A3F
 			}
 		}
-		add_homeland = cu:north_italian
+		add_homeland = cu:venetian
 	}
 
 	s:STATE_SICILY = {
@@ -524,6 +524,7 @@ STATES = {
 				x3060BF x36B2E3 x56C78A xB061C0 xF0A040
 			}
 		}
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_MONTENEGRO = {

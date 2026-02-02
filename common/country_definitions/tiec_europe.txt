@@ -9,6 +9,39 @@ ETR = {
     capital = STATE_LOMBARDY
 }
 
+WFK = {
+    color = rgb { 73 128 147 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { french occitan }
+    capital = STATE_ILE_DE_FRANCE
+}
+
+MFK = {
+    color = rgb { 110 129 121 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { rhine north_italian }
+    capital = STATE_NORTH_RHINE
+}
+
+EFK = {
+    color = rgb { 191 135 93 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { south_german north_german }
+    capital = STATE_FRANCONIA
+}
+
 NOV = {
     color = rgb{ 106  94  183 }
 
@@ -139,4 +172,24 @@ TRG = {
 
     cultures = { north_german }
     capital = STATE_THURINGEN
+}
+
+RME = {
+    color = rgb{ 63  0  7 }
+    country_type = recognized
+
+    tier = hegemony
+
+    cultures = { pwun }
+    capital = STATE_LAZIO
+}
+
+CARE = {
+    color = rgb { 200 115 55 }
+    country_type = recognized
+
+    tier = empire
+
+    cultures = { french occitan rhine north_italian south_german north_german }
+    capital = STATE_NORTH_RHINE
 }
