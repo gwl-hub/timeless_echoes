@@ -38,7 +38,10 @@ EDE = {
 }
 
 AUS = {
-	use_culture_states = yes
+	states = {
+		STATE_LETHANIA
+		STATE_AUSTRIA
+	}
 
 	required_num_states = 2
 
@@ -1627,16 +1630,16 @@ PRA = {
 	ai_will_do = { always = no }
 }
 
-SAR = {
-	states = {
-		STATE_PIEDMONT
-		STATE_SARDINIA
-		STATE_SAVOY
-	}
-	required_num_states = 2
-
-	ai_will_do = { always = no }
-}
+#SAR = {
+#	states = {
+#		STATE_PIEDMONT
+#		STATE_SARDINIA
+#		STATE_SAVOY
+#	}
+#	required_num_states = 2
+#
+#	ai_will_do = { always = no }
+#}
 
 TUS = {
 	states = {

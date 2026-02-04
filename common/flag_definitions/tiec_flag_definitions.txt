@@ -231,6 +231,17 @@ HRE = {
 		priority = 1
 	}
 	flag_definition = {
+		coa = HRE_confederation
+		subject_canton = HRE_confederation
+		priority = 10
+		trigger = {
+			coa_def_monarchy_flag_trigger = yes
+			scope:actor ?= {
+				has_modifier = modifier_german_confederation
+			}
+		}
+	}
+	flag_definition = {
 		coa = HRE_republic
 		subject_canton = HRE_republic
 		priority = 10

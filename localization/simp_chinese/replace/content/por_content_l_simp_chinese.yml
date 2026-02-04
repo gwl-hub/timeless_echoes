@@ -71,6 +71,8 @@
  modifier_recovering_lost_territories: "版图+1＆罪孽-1"
 
 
+ decision_reorganize_iberian_crowns: "重整伊比利亚王冠"
+ decision_reorganize_iberian_crowns_desc: "随着卡斯蒂利亚旧王冠落入我们掌控，我们有机会决定[GetGeographicRegion('geographic_region_iberia').GetNameNoFormatting]的未来。眼前的选择之一是将[GetPlayer.GetRuler.GetLastNameNoFormatting]家族推上#v $EBI$#!的王座。"
 
 
 

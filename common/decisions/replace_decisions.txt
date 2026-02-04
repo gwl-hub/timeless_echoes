@@ -1,0 +1,50 @@
+REPLACE:decision_reorganize_iberian_crowns = {
+    is_shown = {
+        has_dlc_feature = ip4_content
+        c:POR ?= ROOT
+        has_law_or_variant = law_type:law_monarchy
+        NOT = {
+            has_variable = reorganized_iberia_var
+        }
+    }
+
+    possible = {
+        OR = {
+            c:SPA ?= {
+                is_subject_of = ROOT
+                NOT = {
+                    is_subject_type = subject_type_personal_union
+                }
+            }
+            AND = {
+                custom_tooltip = {
+                    text = spa_does_not_exist_tt
+                    NOT = {
+                        exists = c:SPA
+                    }
+                }
+                country_or_subject_owns_entire_state_region = STATE_NEW_CASTILE
+            }
+        }
+    }
+
+    when_taken = {
+        set_variable = reorganized_iberia_var
+        hidden_effect = {
+            every_state = {
+                limit = {
+                    region = sr:region_iberia
+                    OR = {
+                        owner = root
+                        owner = { is_subject_of = root }
+                    }
+                }
+                set_state_owner = root
+            }
+        }
+    }
+
+    ai_chance = {
+        value = 10 # You never know
+    }
+}

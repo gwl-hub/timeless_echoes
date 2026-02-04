@@ -1684,9 +1684,10 @@ ai_strategy_default = {
 				add = 50
 			}
 
+			#安达卢斯应该收回阿尔及利亚
 			if = {
 				limit = {
-					has_journal_entry = je_conquest_of_algeria
+					c:ANL ?= this
 					scope:target_state = {
 						OR = {
 							state_region = s:STATE_ALGIERS
@@ -1739,7 +1740,7 @@ ai_strategy_default = {
 				add = 50
 			}
 
-			# French Natural Borders
+			# 法兰西自然疆界
 			if = {
 				limit = {
 					has_journal_entry = je_french_natural_borders
@@ -1760,6 +1761,16 @@ ai_strategy_default = {
 					}
 				}
 				add = 25
+			}
+
+			#北不列颠应该收回英格兰
+			if = {
+				limit = {
+					scope:target_state = {
+						region = region_england
+					}
+				}
+				add = 300
 			}
 
 			if = {
@@ -1892,12 +1903,6 @@ ai_strategy_default = {
 				limit = {
 					country_rank >= rank_value:major_power
 					scope:target_state = {
-						owner = {
-							OR = {
-								c:CHI ?= this
-								c:TPG ?= this
-							}
-						}
 						OR = {
 							region = sr:region_north_china
 							region = sr:region_south_china
@@ -3079,6 +3084,18 @@ ai_strategy_default = {
 			add = 5
 		}
 
+		#伊比利国家更加倾向整合
+		if = {
+			limit = {
+				country_is_in_iberia = yes
+				scope:target_country = {
+					country_is_in_iberia = yes
+					is_subject_of = root
+				}
+			}
+			add = 500
+		}
+
 		# Very high aggression against pariah countries by Great Powers
 		if = {
 			limit = {
@@ -3177,11 +3194,16 @@ ai_strategy_default = {
 		# Greek Nationalism
 		if = {
 			limit = {
-				has_journal_entry = je_greek_nationalism
+				OR = {
+					c:BYZ ?= root
+					c:GRE ?= root
+				}
 				scope:target_country = {
 					any_scope_state = {
-						state_region = { is_homeland = cu:greek }
-						has_claim_by = root
+						OR = {
+							state_region = { is_homeland = cu:greek }
+							state_region = { is_homeland = cu:pwun }
+						}
 					}
 				}
 			}
@@ -3199,40 +3221,22 @@ ai_strategy_default = {
 			add = 5
 		}
 
-		if = { #Carving up China
-			limit = {
-				should_carve_up_china = yes
-				scope:target_country = {
-					is_country_type = unrecognized
-					any_scope_state = {
-						OR = {
-							region = sr:region_north_china
-							region = sr:region_south_china
-							region = sr:region_manchuria
-						}
-					}
-				}
-			}
-			add = 5
-		}
-
-		# Ottomans should be very aggressive against owners of Syria and Egypt when they have the relevant JE's
+		# 拜占庭对奥斯曼
 		if = {
 			limit = {
 				OR = {
-					has_journal_entry = je_sick_man_syria
-					has_journal_entry = je_sick_man_egypt
-					has_journal_entry = je_veiled_protectorate
+					c:BYZ ?= THIS
+					c:GRE ?= THIS
 				}
-				exists = c:EGY
+				exists = c:TUR
 				scope:target_country = {
-					c:EGY ?= THIS
+					c:TUR ?= THIS
 				}
 			}
 			add = 100
 		}
 
-		# USA should be extremely aggressive against owners of their Manifest Destiny states
+		# 美国应当对那些宣扬"天命论"的州的所有者采取极其强硬的立场
 		if = {
 			limit = {
 				has_journal_entry = je_manifest_destiny_mexico
@@ -3253,6 +3257,19 @@ ai_strategy_default = {
 				}
 			}
 			add = 5
+		}
+
+		#北不列颠应该收回英格兰
+		if = {
+			limit = {
+				has_journal_entry = je_manifest_destiny_mexico
+				scope:target_country = {
+					any_scope_state = {
+						region = sr:region_england
+					}
+				}
+			}
+			add = 500
 		}
 
 		# Extreme french aggression for Haiti renouncing debt payments
@@ -3350,10 +3367,10 @@ ai_strategy_default = {
 			add = 3
 		}
 
-		# Britain consolidating South Asia
+		# 葡萄牙巩固南亚地位
 		if = {
 			limit = {
-				c:GBR ?= this
+				c:POR ?= this
 				has_variable = british_raj_var
 				exists = c:BIC
 				scope:target_country = {
@@ -3648,10 +3665,11 @@ ai_strategy_default = {
 			add = 10
 		}
 
-        # France should very aggressively go for Algeria.
+        # 安达卢斯应当对阿尔及利亚采取非常强硬的攻势。
 		if = {
 			limit = {
-				has_journal_entry = je_conquest_of_algeria
+				exists = c:ANL
+				c:ANL ?= THIS
 				scope:target_country = {
 					OR = {
 						has_state_in_state_region = STATE_ALGIERS
@@ -3662,7 +3680,7 @@ ai_strategy_default = {
 					}
 				}
 			}
-			add = 5
+			add = 500
 		}
 
 		# Russia should very aggressively go for the Caucasus if it's still a great power.

@@ -1,0 +1,4 @@
+norman_heritage = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bureaucrat_positive.dds
+    country_french_cultural_acceptance_add = 50
+}

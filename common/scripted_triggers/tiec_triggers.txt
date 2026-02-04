@@ -1,0 +1,5 @@
+country_is_in_iberia = {
+    capital = {
+        region = sr:region_iberia
+    }
+}
