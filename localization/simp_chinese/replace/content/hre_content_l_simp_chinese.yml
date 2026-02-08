@@ -1,0 +1,47 @@
+﻿l_simp_chinese:
+
+ modifier_german_confederation: "德意志邦联"
+ modifier_unstable_confederation: "脆弱的联盟"
+ modifier_mutual_benefit_transactions: "互利的交易"
+ modifier_holy_union: "神圣联盟"
+ modifier_reorganization_alliance: "重整联盟"
+
+ hre_events.1.t: "一地鸡毛"
+ hre_events.1.d: "皇冠的影子投影到德意志的地图上，酒杯中晃动着莱茵河的暗红，能掌握的仅仅是脚下的土地"
+ hre_events.1.f: "还记得查理曼的冬营吗？他的篝火能照亮半个欧洲的脸。而现在，我的宫廷里烧着银炭，却冷得需要披上三重貂皮。他们每次鞠躬时腰弯得越低，要求的更多权力的诉状就写得越长。诸侯们的觐见，都带着可笑的效忠条款——更多的权力更高的地位还有数以万计的补偿。"
+ hre_events.1.a: "如果是这样的忠诚，那么不如亲手撕碎幻想？"
+ hre_events.1.b: "死亡并不可怕，可怕的是失去所有希望"
+
+ hre_events.2.t: "德意志领土归属"
+ hre_events.2.d: "德意志邦联希望我们归还德意志邦联的地区"
+ hre_events.2.f: "法理上这两片地区并不属于我们，但是根据米兰条约我们得到了这两片地区的管理权，对于归属问题，确实应该商量一番"
+ hre_events.2.a: "那好吧，不过我们需要一些补偿"
+ hre_events.2.b: "休想！"
+
+ hre_events.3.t: "更改扮演的国家"
+ hre_events.3.d: "选择一个新的国家来扮演"
+ hre_events.3.f: ""
+ hre_events.3.a: "扮演[SCOPE.sCountry('BAV_scope').GetName]"
+ hre_events.3.b: "扮演[SCOPE.sCountry('SAX_scope').GetName]"
+ hre_events.3.c: "扮演[SCOPE.sCountry('VEN_scope').GetName]"
+ hre_events.3.d1: "扮演[SCOPE.sCountry('BOH_scope').GetName]"
+ hre_events.3.e: "扮演[SCOPE.sCountry('LUS_scope').GetName]"
+ hre_events.3.d2: "扮演[SCOPE.sCountry('SWB_scope').GetName]"
+ hre_events.3.g: "扮演[SCOPE.sCountry('AUS_scope').GetName]"
+ hre_events.3.h: "扮演[SCOPE.sCountry('POM_scope').GetName]"
+ hre_events.3.i: "扮演[SCOPE.sCountry('MEC_scope').GetName]"
+ hre_events.3.j: "扮演[SCOPE.sCountry('TRG_scope').GetName]"
+ hre_events.3.k: "扮演[SCOPE.sCountry('KTN_scope').GetName]"
+ hre_events.3.l: "扮演[SCOPE.sCountry('MEN_scope').GetName]"
+ hre_events.3.m: "扮演[SCOPE.sCountry('SLA_scope').GetName]"
+ hre_events.3.n: "扮演[SCOPE.sCountry('SLV_scope').GetName]"
+ hre_events.3.o: "不更改国家"
+
+ je_reform_confederation: "邦联的未来"
+ je_reform_confederation_reason: "邦联的未来"
+ je_reform_confederation_status_desc: "德意志邦联的未来阴云密布"
+
+
+
+
+

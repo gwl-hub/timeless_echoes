@@ -1,0 +1,472 @@
+hre_disintegration_effects = {
+    owner_of_slovakia = yes
+    owner_of_venetia = yes
+    owner_of_bavaria_state = yes
+    owner_of_carinthia_state = yes
+    owner_of_saxony_state = yes
+    owner_of_bohemia_state = yes
+    owner_of_schwab_state = yes
+    owner_of_north_germany_state = yes
+}
+
+owner_of_slovakia = {
+    s:STATE_SLOVAKIA = {
+        random_scope_state = {
+            limit = { owner = root }
+            save_scope_as = slovakia_state
+        }
+    }
+    create_country = {
+        tag = SLV
+        origin = ROOT
+        state = scope:slovakia_state
+    }
+}
+
+owner_of_venetia = {
+    s:STATE_VENETIA = {
+        random_scope_state = {
+            save_scope_as = venetia_state
+        }
+    }
+    create_country = {
+        tag = VEN
+        origin = ROOT
+        state = scope:venetia_state
+        on_created = {
+            if = {
+                limit = {
+                    NOT = {
+                        has_law = law_type:law_presidential_republic
+                    }
+                }
+                activate_law = law_type:law_presidential_republic
+            }
+        }
+    }
+}
+
+owner_of_bavaria_state = {
+    s:STATE_BAVARIA = {
+        random_scope_state = {
+            save_scope_as = bavaria_state
+        }
+    }
+    create_country = {
+        tag = BAV
+        origin = ROOT
+        state = scope:bavaria_state
+        on_created = {
+            every_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_NORDGAU
+                        state_region = s:STATE_TYROL
+                    }
+                }
+                set_state_owner = c:BAV
+            }
+        }
+    }
+    random_list = {
+        1 = {
+            s:STATE_LETHANIA.region_state:HRE = { set_state_owner = c:BAV }
+            s:STATE_AUSTRIA.region_state:HRE = { set_state_owner = c:BAV }
+        }
+        1 = {
+            s:STATE_AUSTRIA = {
+                random_scope_state = {
+                    save_scope_as = austria_state
+                }
+            }
+            create_country = {
+                tag = AUS
+                origin = ROOT
+                state = scope:austria_state
+                on_created = {
+                    every_state = {
+                        limit = {
+                            state_region = s:STATE_LETHANIA
+                        }
+                        set_state_owner = c:AUS
+                    }
+                }
+            }
+        }
+    }
+}
+
+owner_of_carinthia_state = {
+    random_list = {
+        1 = {
+            s:STATE_CARINTHIA = {
+                random_scope_state = {
+                    save_scope_as = carinthia_state
+                }
+            }
+            create_country = {
+                tag = KTN
+                origin = ROOT
+                state = scope:carinthia_state
+                on_created = {
+                    every_state = {
+                        limit = {
+                            OR = {
+                                state_region = s:STATE_CARNIOLA
+                                state_region = s:STATE_ISTRIA
+                            }
+                        }
+                        set_state_owner = c:KTN
+                    }
+                }
+            }
+            random_list = {
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_CROATIA
+                        }
+                        set_state_owner = c:KTN
+                    }
+                }
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_CROATIA
+                        }
+                        set_state_owner = c:BOS
+                    }
+                }
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_CROATIA
+                        }
+                        set_state_owner = c:HUN
+                    }
+                }
+            }
+        }
+        1 = {
+            every_scope_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_CARINTHIA
+                        state_region = s:STATE_CARNIOLA
+                        state_region = s:STATE_ISTRIA
+                        state_region = s:STATE_CROATIA
+                    }
+                }
+                set_state_owner = c:VEN
+            }
+        }
+        1 = {
+            trigger = {
+                s:STATE_AUSTRIA = {
+                    any_scope_state = {
+                        owner = c:BAV
+                    }
+                }
+            }
+            every_scope_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_CARINTHIA
+                        state_region = s:STATE_CARNIOLA
+                    }
+                }
+                set_state_owner = c:BAV
+            }
+            random_list = {
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_CROATIA
+                        }
+                        set_state_owner = c:BOS
+                    }
+                }
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_CROATIA
+                        }
+                        set_state_owner = c:HUN
+                    }
+                }
+            }
+            random_list = {
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_ISTRIA
+                        }
+                        set_state_owner = c:BAV
+                    }
+                }
+                1 = {
+                    every_scope_state = {
+                        limit = {
+                            state_region = s:STATE_ISTRIA
+                        }
+                        set_state_owner = c:VEN
+                    }
+                }
+            }
+        }
+    }
+}
+
+owner_of_saxony_state = {
+    s:STATE_ENGERN = {
+        random_scope_state = {
+            save_scope_as = saxony_state
+        }
+    }
+    create_country = {
+        tag = SAX
+        origin = ROOT
+        state = scope:saxony_state
+        on_created = {
+            every_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_WESTPHALIA
+                        state_region = s:STATE_OSTFALEN
+                        state_region = s:STATE_ELBE
+                        state_region = s:STATE_HOLSTEIN
+                    }
+                }
+                set_state_owner = c:SAX
+            }
+        }
+    }
+    random_list = {
+        3 = {
+            every_scope_state = {
+                limit = {
+                    state_region = s:STATE_THURINGEN
+                }
+                set_state_owner = c:SAX
+            }
+        }
+        7 = {
+            create_country = {
+                tag = TRG
+                origin = ROOT
+                state = s:STATE_THURINGEN.region_state:HRE
+            }
+        }
+    }
+}
+
+owner_of_bohemia_state = {
+    create_country = {
+        tag = BOH
+        origin = ROOT
+        state = s:STATE_BOHEMIA.region_state:HRE
+        on_created = {
+            s:STATE_MORAVIA.region_state:HRE = {
+                set_state_owner = c:BOH
+            }
+        }
+    }
+}
+
+owner_of_schwab_state = {
+    create_country = {
+        tag = SWB
+        origin = ROOT
+        state = s:STATE_SCHWAB.region_state:HRE
+        on_created = {
+            s:STATE_ISARIA.region_state:HRE = {
+                set_state_owner = c:SWB
+            }
+        }
+    }
+    random_list = {
+        10 = {
+            s:STATE_ALPS.region_state:HRE = {
+                set_state_owner = c:SWB
+            }
+        }
+        1 = {
+            create_country = {
+                tag = SWI
+                origin = ROOT
+                state = s:STATE_ALPS.region_state:HRE
+                on_created = {
+                    activate_law = law_type:law_parliamentary_republic
+                    activate_law = law_type:law_wealth_voting
+                }
+            }
+        }
+    }
+}
+
+owner_of_north_germany_state = {
+    create_country = {
+        tag = POM
+        origin = ROOT
+        state = s:STATE_POMERANIA.region_state:HRE
+    }
+    random_list = {
+        2 = {
+            every_scope_state = {
+                limit = {
+                    state_region = s:STATE_LOWER_SILESIA
+                }
+                set_state_owner = c:BOH
+            }
+        }
+        1 = {
+            create_country = {
+                tag = SLA
+                origin = ROOT
+                state = s:STATE_LOWER_SILESIA.region_state:HRE
+            }
+        }
+    }
+    random_list = {
+        2 = {
+            every_scope_state = {
+                limit = {
+                    state_region = s:STATE_UPPER_SILESIA
+                }
+                set_state_owner = c:BOH
+            }
+        }
+        1 = {
+            trigger = {
+                exists = c:SLA
+            }
+            every_scope_state = {
+                limit = {
+                    state_region = s:STATE_UPPER_SILESIA
+                }
+                set_state_owner = c:SLA
+            }
+        }
+    }
+    random_list = {
+        1 = {
+            modifier = {
+                if = {
+                    limit = {
+                        exists = c:BOH
+                        any_state = {
+                            state_region = s:STATE_LOWER_SILESIA
+                            owner = c:BOH
+                        }
+                        any_state = {
+                            state_region = s:STATE_UPPER_SILESIA
+                            owner = c:BOH
+                        }
+                    }
+                    add = 1
+                }
+                else = {
+                    add = -1
+                }
+            }
+            every_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_MISNIENSKA
+                        state_region = s:STATE_LAUSITZ
+                        state_region = s:STATE_WARTHELAND
+                    }
+                }
+                set_state_owner = c:BOH
+            }
+            create_country = {
+                tag = MEC
+                origin = ROOT
+                state = s:STATE_BILLUNGER.region_state:HRE
+                on_created = {
+                    s:STATE_NORDMARK.region_state:HRE = {
+                        set_state_owner = c:MEC
+                    }
+                }
+            }
+        }
+        1 = {
+            create_country = {
+                tag = LUS
+                origin = ROOT
+                state = s:STATE_NORDMARK.region_state:HRE
+                on_created = {
+                    every_state = {
+                        limit = {
+                            OR = {
+                                state_region = s:STATE_MISNIENSKA
+                                state_region = s:STATE_LAUSITZ
+                                state_region = s:STATE_BILLUNGER
+                            }
+                        }
+                        set_state_owner = c:LUS
+                    }
+                }
+            }
+            every_scope_state = {
+                limit = {
+                    state_region = s:STATE_WARTHELAND
+                }
+                set_state_owner = c:POM
+            }
+        }
+        1 = {
+            create_country = {
+                tag = MEN
+                origin = ROOT
+                state = s:STATE_MISNIENSKA.region_state:HRE
+                on_created = {
+                    s:STATE_LAUSITZ.region_state:HRE = {
+                        set_state_owner = c:MEN
+                    }
+                }
+            }
+            create_country = {
+                tag = MEC
+                origin = ROOT
+                state = s:STATE_BILLUNGER.region_state:HRE
+                on_created = {
+                    s:STATE_NORDMARK.region_state:HRE = {
+                        set_state_owner = c:MEC
+                    }
+                }
+            }
+            s:STATE_WARTHELAND.region_state:HRE = {
+                set_state_owner = c:POM
+            }
+        }
+    }
+}
+
+abandon_foreign_tribes = {
+    create_country = {
+        tag = VEN
+        origin = ROOT
+        state = s:STATE_VENETIA.region_state:HRE
+    }
+    create_country = {
+        tag = KTN
+        origin = ROOT
+        state = s:STATE_CARINTHIA.region_state:HRE
+        on_created = {
+            s:STATE_ISTRIA.region_state:HRE = { set_state_owner = c:KTN }
+            s:STATE_CARNIOLA.region_state:HRE = { set_state_owner = c:KTN }
+            s:STATE_CROATIA.region_state:HRE = { set_state_owner = c:KTN }
+            remove_primary_culture = cu:south_german
+            add_primary_culture = cu:slovene
+            every_scope_state = {
+                limit = {
+                    state_region = { is_homeland = cu:south_german }
+                }
+                state_region = { add_homeland = cu:slovene }
+            }
+            every_scope_state = { set_state_type = incorporated }
+        }
+    }
+    s:STATE_SLOVAKIA.region_state:HRE = { set_state_owner = c:HUN }
+}

@@ -485,6 +485,7 @@ STATES = {
 				x31E041 x44F127 x792B8A xB0E040
 			}
 		}
+		add_homeland = cu:slovene
 	}
 
 	s:STATE_DALMATIA = {

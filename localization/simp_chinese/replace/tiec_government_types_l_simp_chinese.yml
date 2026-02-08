@@ -1,0 +1,7 @@
+﻿l_simp_chinese:
+ gov_roman_empire: "元老院与罗马人民"
+ gov_roman_empire_desc: "这种[concept_government_type]下，权力主要属于[Concept('concept_ruler','$RULER_TITLE_AUGUSTUS$')]。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+ RULER_TITLE_AUGUSTUS: "奥古斯都"
+ RULER_TITLE_AUGUSTA: "奥古斯塔"
+ RULER_TITLE_CAESAR: "凯撒"
+ RULER_TITLE_CAESAR1: "凯撒琳"

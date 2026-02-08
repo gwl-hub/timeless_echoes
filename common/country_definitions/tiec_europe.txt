@@ -193,3 +193,13 @@ CARE = {
     cultures = { french occitan rhine north_italian south_german north_german }
     capital = STATE_NORTH_RHINE
 }
+
+WRE = {
+    color = rgb { 43 94 94 }
+
+    country_type = recognized
+
+    tier = empire
+    cultures = { pwun }
+    capital = STATE_LAZIO
+}

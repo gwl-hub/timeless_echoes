@@ -29,13 +29,263 @@ hre_events.1 = { # Hungarian Revolution Triumphant
         name = hre_events.1.a
         default_option = yes
         ai_chance = {
+            base = 50
+        }
+        hidden_effect = {
+            hre_disintegration_effects = yes
+        }
+        change_tag = FRK
+        remove_modifier = modifier_german_confederation
+        remove_modifier = modifier_unstable_confederation
+        hidden_effect = {
+            if = {
+                limit = { is_ai = no }
+                trigger_event = {
+                    id = hre_events.3
+                    days = 15
+                }
+            }
+        }
+    }
+
+    option = {
+        name = hre_events.1.b
+        ai_chance = {
+            base = 50
+        }
+        remove_modifier = modifier_german_confederation
+        add_modifier = modifier_holy_union
+        hidden_effect = { abandon_foreign_tribes = yes }
+        remove_primary_culture = cu:rhine
+        remove_primary_culture = cu:francoprovencal
+        remove_primary_culture = cu:north_italian
+        remove_primary_culture = cu:alemannic
+        cu:rhine = {
+            remove_tradition_trait = tradition_holy_empire
+        }
+        cu:francoprovencal = {
+            remove_tradition_trait = tradition_holy_empire
+        }
+        cu:north_italian = {
+            remove_tradition_trait = tradition_holy_empire
+        }
+        cu:alemannic = {
+            remove_tradition_trait = tradition_holy_empire
+        }
+        cu:slovene = {
+            remove_tradition_trait = tradition_holy_empire
+        }
+        every_state = {
+            limit = {
+                state_region = s:STATE_NAHELAND
+            }
+            owner = {
+                trigger_event = hre_events.2
+            }
+        }
+        create_power_bloc = {
+            name = HOLY_UNION
+            map_color = rgb { 113 110 86 }
+            identity = identity_trade_league
+            principle = principle_market_unification_3
+            principle = principle_defensive_cooperation_3
+        }
+        hidden_effect = {
+            c:HRE.power_bloc = {
+                add_modifier = modifier_reorganization_alliance
+            }
+            every_state = {
+                limit = {
+                    state_region = s:STATE_RHINELAND
+                }
+                owner = {
+                    join_power_bloc = c:HRE
+                    save_scope_as = lth_scope
+                }
+            }
+            c:VEN = { join_power_bloc = c:HRE }
+            c:KTN = { join_power_bloc = c:HRE }
+            change_relations = { country = c:VEN value = 100 }
+            change_relations = { country = c:KTN value = 100 }
+            change_relations = { country = scope:lth_scope value = 100 }
+        }
+    }
+}
+
+hre_events.2 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = hre_events.2.t
+    desc = hre_events.2.d
+    flavor = hre_events.2.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+
+    }
+
+    option = {
+        name = hre_events.2.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        every_scope_state = {
+            limit = {
+                OR = {
+                    state_region = s:STATE_NAHELAND
+                    state_region = s:STATE_ALSACE
+                }
+            }
+            set_state_owner = c:HRE
+        }
+        add_modifier = {
+            name = modifier_mutual_benefit_transactions
+            months = 360
+            is_decaying = yes
+        }
+    }
+
+    option = {
+        name = hre_events.2.b
+        ai_chance = {
             base = 40
         }
-        random_list = {
-            1 = {
-
+        every_scope_state = {
+            limit = {
+                state_region = s:STATE_NAHELAND
+                state_region = s:STATE_ALSACE
             }
-
+            state_region = {
+                add_claim = c:HRE
+            }
         }
+    }
+}
+
+hre_events.3 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = hre_events.3.t
+    desc = hre_events.3.d
+    flavor = hre_events.3.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+        c:BAV= { save_scope_as = BAV_scope }
+        c:SAX= { save_scope_as = SAX_scope }
+        c:VEN= { save_scope_as = VEN_scope }
+        c:BOH= { save_scope_as = BOH_scope }
+        c:LUS= { save_scope_as = LUS_scope }
+        c:SWB= { save_scope_as = SWB_scope }
+        c:AUS= { save_scope_as = AUS_scope }
+        c:POM= { save_scope_as = POM_scope }
+        c:MEC= { save_scope_as = MEC_scope }
+        c:TRG= { save_scope_as = TRG_scope }
+        c:KTN= { save_scope_as = KTN_scope }
+        c:MEN= { save_scope_as = MEN_scope }
+        c:SLA= { save_scope_as = SLA_scope }
+        c:SLV= { save_scope_as = SLV_scope }
+    }
+
+    option = {
+        name = hre_events.3.a
+        default_option = yes
+        trigger = { exists = c:BAV }
+        play_as = scope:BAV_scope
+    }
+    option = {
+        name = hre_events.3.b
+        trigger = { exists = c:SAX }
+        play_as = scope:SAX_scope
+    }
+    option = {
+        name = hre_events.3.c
+        trigger = { exists = c:VEN }
+        play_as = scope:VEN_scope
+    }
+    option = {
+        name = hre_events.3.d1
+        trigger = { exists = c:BOH }
+        play_as = scope:BOH_scope
+    }
+    option = {
+        name = hre_events.3.e
+        trigger = { exists = c:LUS }
+        play_as = scope:LUS_scope
+    }
+    option = {
+        name = hre_events.3.d2
+        trigger = { exists = c:SWB }
+        play_as = scope:SWB_scope
+    }
+    option = {
+        name = hre_events.3.g
+        trigger = { exists = c:AUS }
+        play_as = scope:AUS_scope
+    }
+    option = {
+        name = hre_events.3.h
+        trigger = { exists = c:POM }
+        play_as = scope:POM_scope
+    }
+    option = {
+        name = hre_events.3.i
+        trigger = { exists = c:MEC }
+        play_as = scope:MEC_scope
+    }
+    option = {
+        name = hre_events.3.j
+        trigger = { exists = c:TRG }
+        play_as = scope:TRG_scope
+    }
+    option = {
+        name = hre_events.3.k
+        trigger = { exists = c:KTN }
+        play_as = scope:KTN_scope
+    }
+    option = {
+        name = hre_events.3.l
+        trigger = { exists = c:MEN }
+        play_as = scope:MEN_scope
+    }
+    option = {
+        name = hre_events.3.m
+        trigger = { exists = c:SLA }
+        play_as = scope:SLA_scope
+    }
+    option = {
+        name = hre_events.3.n
+        trigger = { exists = c:SLV }
+        play_as = scope:SLV_scope
+    }
+    option = {
+        name = hre_events.3.o
     }
 }

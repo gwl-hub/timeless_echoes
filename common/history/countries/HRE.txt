@@ -24,5 +24,14 @@ COUNTRIES = {
 
         add_modifier = modifier_german_confederation
         add_modifier = modifier_unstable_confederation
+
+        set_immune_to_revolutions = yes
+
+        add_journal_entry = {
+            type = je_reform_confederation
+        }
+        trigger_event = {
+            id = hre_events.1
+        }
     }
 }

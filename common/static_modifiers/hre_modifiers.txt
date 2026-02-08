@@ -10,3 +10,25 @@ modifier_unstable_confederation = {
     state_bureaucracy_population_base_cost_factor_mult = -08
 
 }
+
+modifier_mutual_benefit_transactions = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_currency_positive.dds
+    country_tax_income_add = 15000
+    country_legitimacy_base_add = 10
+}
+
+modifier_holy_union = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_protestant_positive.dds
+    building_barrack_throughput_add = -1
+    building_group_bg_light_industry_throughput_add = -0.5
+    building_group_bg_heavy_industry_throughput_add = -0.5
+    state_market_access_price_impact = 1
+}
+
+modifier_reorganization_alliance = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds
+    country_improve_relations_speed_mult = 0.5
+    country_leverage_generation_add = 0.8
+    power_bloc_leader_can_spread_culture_to_pb_bool = yes
+}
+
