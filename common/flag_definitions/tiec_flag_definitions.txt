@@ -236,9 +236,7 @@ HRE = {
 		priority = 10
 		trigger = {
 			coa_def_monarchy_flag_trigger = yes
-			scope:actor ?= {
-				has_modifier = modifier_german_confederation
-			}
+			has_global_variable = tiec_hre_union_var
 		}
 	}
 	flag_definition = {

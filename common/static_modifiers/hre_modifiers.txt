@@ -32,3 +32,8 @@ modifier_reorganization_alliance = {
     power_bloc_leader_can_spread_culture_to_pb_bool = yes
 }
 
+modifier_holy_union_member = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_clergy_positive.dds
+    country_leverage_resistance_add = -1000
+}
+

@@ -22,3 +22,12 @@ border_region_color = {
         is_subject_type = subject_type_border_region
     }
 }
+
+HRE_GREMANY_COLOR = {
+    color = rgb { 181 178 162 }
+    possible = {
+        exists = c:HRE
+        THIS = c:HRE
+        has_global_variable = tiec_hre_union_var
+    }
+}

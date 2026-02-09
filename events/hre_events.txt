@@ -31,10 +31,11 @@ hre_events.1 = { # Hungarian Revolution Triumphant
         ai_chance = {
             base = 50
         }
-        hidden_effect = {
+        custom_tooltip = {
+            text = hre_vassals_break_tt
             hre_disintegration_effects = yes
+            change_tag = FRK
         }
-        change_tag = FRK
         remove_modifier = modifier_german_confederation
         remove_modifier = modifier_unstable_confederation
         hidden_effect = {
@@ -56,24 +57,28 @@ hre_events.1 = { # Hungarian Revolution Triumphant
         remove_modifier = modifier_german_confederation
         add_modifier = modifier_holy_union
         hidden_effect = { abandon_foreign_tribes = yes }
-        remove_primary_culture = cu:rhine
-        remove_primary_culture = cu:francoprovencal
-        remove_primary_culture = cu:north_italian
-        remove_primary_culture = cu:alemannic
-        cu:rhine = {
-            remove_tradition_trait = tradition_holy_empire
-        }
-        cu:francoprovencal = {
-            remove_tradition_trait = tradition_holy_empire
-        }
-        cu:north_italian = {
-            remove_tradition_trait = tradition_holy_empire
-        }
-        cu:alemannic = {
-            remove_tradition_trait = tradition_holy_empire
-        }
-        cu:slovene = {
-            remove_tradition_trait = tradition_holy_empire
+        custom_tooltip = {
+            text = hre_national_secession_tt
+            set_global_variable = tiec_hre_union_var
+            remove_primary_culture = cu:rhine
+            remove_primary_culture = cu:francoprovencal
+            remove_primary_culture = cu:north_italian
+            remove_primary_culture = cu:alemannic
+            cu:rhine = {
+                remove_tradition_trait = tradition_holy_empire
+            }
+            cu:francoprovencal = {
+                remove_tradition_trait = tradition_holy_empire
+            }
+            cu:north_italian = {
+                remove_tradition_trait = tradition_holy_empire
+            }
+            cu:alemannic = {
+                remove_tradition_trait = tradition_holy_empire
+            }
+            cu:slovene = {
+                remove_tradition_trait = tradition_holy_empire
+            }
         }
         every_state = {
             limit = {
@@ -108,6 +113,19 @@ hre_events.1 = { # Hungarian Revolution Triumphant
             change_relations = { country = c:VEN value = 100 }
             change_relations = { country = c:KTN value = 100 }
             change_relations = { country = scope:lth_scope value = 100 }
+            every_country = {
+                limit = {
+                    is_in_same_power_bloc = root
+                    root = { is_power_bloc_leader = yes }
+                    NOT = {
+                        this = root
+                    }
+                }
+                add_modifier = modifier_holy_union_member
+                root.power_bloc = {
+                    add_leverage = { target = prev value = 10000 }
+                }
+            }
         }
     }
 }
@@ -141,7 +159,7 @@ hre_events.2 = { # Hungarian Revolution Triumphant
         name = hre_events.2.a
         default_option = yes
         ai_chance = {
-            base = 50
+            base = 90
         }
         every_scope_state = {
             limit = {
@@ -162,12 +180,14 @@ hre_events.2 = { # Hungarian Revolution Triumphant
     option = {
         name = hre_events.2.b
         ai_chance = {
-            base = 40
+            base = 10
         }
         every_scope_state = {
             limit = {
-                state_region = s:STATE_NAHELAND
-                state_region = s:STATE_ALSACE
+                OR = {
+                    state_region = s:STATE_NAHELAND
+                    state_region = s:STATE_ALSACE
+                }
             }
             state_region = {
                 add_claim = c:HRE

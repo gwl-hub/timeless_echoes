@@ -36,3 +36,42 @@ je_reform_confederation = {
 
     should_be_pinned_by_default = yes
 }
+
+je_crystal_crown = {
+    icon = "gfx/interface/icons/war_goals/unify_germany.dds"
+
+    group = je_group_historical_content
+
+    is_shown_when_inactive = {}
+
+    possible = {}
+
+    status_desc = {
+        desc = je_reform_confederation_status_desc
+    }
+
+    scripted_button = reform_confederation_button_1
+
+    complete = {
+        hidden_trigger = {
+            always = no
+        }
+    }
+
+    immediate = {
+
+    }
+
+    fail = {
+        hidden_trigger = {
+            always = no
+        }
+    }
+
+    on_fail = {
+    }
+
+    weight = 6000
+
+    should_be_pinned_by_default = yes
+}
