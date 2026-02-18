@@ -5,3 +5,11 @@ tradition_baltic = {
 tradition_holy_empire = {
     type = tradition
 }
+
+tradition_iberian = {
+    type = tradition
+}
+
+tradition_al_andalus = {
+    type = tradition
+}

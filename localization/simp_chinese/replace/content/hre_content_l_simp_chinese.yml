@@ -6,6 +6,10 @@
  modifier_holy_union: "神圣联盟"
  modifier_reorganization_alliance: "重整联盟"
  modifier_holy_union_member: "神圣同盟成员国"
+ modifier_military_coup: "护国军政变"
+ modifier_coalition_of_compromise: "妥协的结局"
+
+ ig_patriotic_army: "护国军"
 
  hre_events.1.t: "一地鸡毛"
  hre_events.1.d: "皇冠的影子投影到德意志的地图上，酒杯中晃动着莱茵河的暗红，能掌握的仅仅是脚下的土地"
@@ -20,6 +24,10 @@
  hre_events.2.f: "法理上这两片地区并不属于我们，但是根据米兰条约我们得到了这两片地区的管理权，对于归属问题，确实应该商量一番"
  hre_events.2.a: "那好吧，不过我们需要一些补偿"
  hre_events.2.b: "休想！"
+ notification_rhe_accept_hre_claim_name: "[SCOPE.sCountry('rhe_taget').GetName]接受了我们的要求！"
+ notification_rhe_accept_hre_claim_desc: "[SCOPE.sCountry('rhe_taget').GetName]接受承认我们的宣称，决定将[SCOPE.sState('rhe_naheland_state').GetName]和[SCOPE.sState('rhe_alsace_state').GetName]交还给我们。"
+ notification_rhe_accept_hre_claim_tooltip: "#header $rhe_accept_hre_claim_name$#!\n$TOOLTIP_DELIMITER$\n$rhe_accept_hre_claim_desc$"
+
 
  hre_events.3.t: "更改扮演的国家"
  hre_events.3.d: "选择一个新的国家来扮演"
@@ -40,12 +48,22 @@
  hre_events.3.n: "扮演[SCOPE.sCountry('SLV_scope').GetName]"
  hre_events.3.o: "不更改国家"
 
+ hre_events.4.t: "主人"
+ hre_events.4.d: "德意志国家需要一个真正的主人，一个能带领整个德意志的人"
+ hre_events.4.f: "起初他们嘲笑德意志人松散不堪任何人都能干涉德意志的事务，德意志各诸侯瓜分国家的血肉...然而，搞笑的是，某些曾经嘲笑我们的人，令我们再度联合。就如曾经的奥托大帝，横扫一切，狠狠羞辱他们，将他们视为禁脔的皇帝拉下王座，将他们的领土变得和我们曾经一样，如今既已重新整个德意志，我们需要一位真正的掌舵者。\n 那么女士们先生们，让我们为德意志的皇帝诞生而欢呼，为我们所效忠的陛下欢庆吧！"
+ hre_events.4.a: "来自波西米亚的[SCOPE.sCharacter('boh_ruler_scope').GetFullName]"
+ hre_events.4.b: "来自巴伐利亚的[SCOPE.sCharacter('bav_ruler_scope').GetFullName]"
+ hre_events.4.c: "军队动手了，他们将终结一切"
+
  je_reform_confederation: "邦联的未来"
  je_reform_confederation_reason: "邦联的未来"
  je_reform_confederation_status_desc: "德意志邦联的未来阴云密布"
 
  je_crystal_crown: "琉璃王冠"
- je_crystal_crown_desc: "辉煌的背后是难以言述的苦楚，这个新生的国家，看似焕然一新，实际上暗藏危机。头顶着光彩夺目的琉璃王冠，没人知道王冠下那个人时刻小心翼翼，害怕摔碎头顶上的王冠。\n @divider_start!\n[ROOT.GetCountry.GetName]必须进行一场彻底的变革"
+ je_crystal_crown_reason: "辉煌的背后是难以言述的苦楚，这个看似新生却早已垂垂老矣的国家，它的主人头顶着光彩夺目的琉璃王冠，没人知道王冠下那个人更像一个表演马术的小丑，时刻小心翼翼，左支右绌地维护着头顶上的王冠，它害怕失去王冠，从而失去坐在那个位置上的理由。\n$TOOLTIP_DELIMITER$\n[ROOT.GetCountry.GetName]的皇帝陛下必须做出选择，革命或是改革，如果不想头颅出现在断头台上，[ROOT.GetCountry.GetRuler.GetFullName]最好答应他的臣民们一些要求，否则后果可能会让他后悔如此。"
+
+
+
 
 
 

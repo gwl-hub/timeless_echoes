@@ -2508,7 +2508,9 @@ south_italian= {
 	religion = catholic
 	heritage = heritage_italic
 	language = language_italian
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 
 	obsessions = {
 		wine
@@ -2687,7 +2689,9 @@ basque= {
 		wine
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 	male_common_first_names = {
 		Agustin
 		Aitor
@@ -2811,7 +2815,9 @@ spanish= {
 		liquor
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 	male_common_first_names = {
 		Agustin
 		Alberto
@@ -2997,7 +3003,9 @@ catalan= {
 		wine
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 	male_common_first_names = {
 		Albert
 		Alexandre
@@ -3150,7 +3158,9 @@ portuguese= {
 		wine
 	}
 
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 	male_common_first_names = {
 		Abel
 		Adriano
@@ -6650,7 +6660,9 @@ mashriqi= {
 	religion = shiite
 	heritage = heritage_arab
 	language = language_arabic
-	traditions = { }
+	traditions = {
+		tradition_al_andalus
+	}
 	obsessions = {
 		coffee
 	}
@@ -6840,7 +6852,9 @@ berber= { # Amazigh
 	religion = sunni
 	heritage = heritage_berber
 	language = language_berber
-	traditions = { }
+	traditions = {
+		tradition_al_andalus
+	}
 	male_common_first_names = {
 		Abd_al-Karim
 		Ahmed
@@ -23481,7 +23495,9 @@ asturleonese = {
 	religion = catholic
 	heritage = heritage_iberian
 	language = language_asturleonese
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 
 	male_common_first_names = {
 		Aureliu Adrianu AndrE_s AgustI_n Alexandru Alfredu AtenE_u A_ngel
@@ -23611,7 +23627,9 @@ aragonese = {
 	religion = catholic
 	heritage = heritage_iberian
 	language = language_aragonese
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 
 	male_common_first_names = {
 		Alifonso AgostI_n AntO_n AndrE_s Arnau Alonso
@@ -23734,7 +23752,9 @@ iberian = {
 	religion = atheist
 	heritage = heritage_iberian
 	language = language_esperanto
-	traditions = { }
+	traditions = {
+		tradition_iberian
+	}
 
 	male_common_first_names = {
         Abraham Andreo AU_gusto AU_relio AU_reliano Antonino Aleksandro Arkado Anastazio Aleksio Ambrozio AlbreH_to Adolfo Arturo

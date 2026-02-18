@@ -224,7 +224,7 @@ TRY_REPLACE:GRE = { # Greece
 	}
 }
 
-HRE = {
+TRY_REPLACE:HRE = {
 	flag_definition = {
 		coa = HRE
 		subject_canton = HRE

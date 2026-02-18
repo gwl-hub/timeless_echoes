@@ -1,0 +1,21 @@
+{
+	"id":
+	{
+		"steam": "529340",
+		"paradox": "dlc_tiec"
+	},
+	"displayName":
+	{
+		"en": "tiec"
+	},
+	"category":
+	{
+		"en": "dlc_tiec"
+	},
+	"description":
+	{
+		"en": "tiec"
+	},
+	"thumbnailPath": "thumbnail.png",
+	"thirdPartyContent": true
+}

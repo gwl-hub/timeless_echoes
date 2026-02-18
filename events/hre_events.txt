@@ -1,6 +1,6 @@
 namespace = hre_events
 
-hre_events.1 = { # Hungarian Revolution Triumphant
+hre_events.1 = {
     type = country_event
     placement = ROOT
 
@@ -24,6 +24,7 @@ hre_events.1 = { # Hungarian Revolution Triumphant
     immediate = {
 
     }
+    dlc = dlc_tiec
 
     option = {
         name = hre_events.1.a
@@ -130,7 +131,7 @@ hre_events.1 = { # Hungarian Revolution Triumphant
     }
 }
 
-hre_events.2 = { # Hungarian Revolution Triumphant
+hre_events.2 = {
     type = country_event
     placement = ROOT
 
@@ -148,11 +149,24 @@ hre_events.2 = { # Hungarian Revolution Triumphant
 
     duration = 3
 
+    dlc = dlc_tiec
+
     trigger = {
     }
 
     immediate = {
-
+        random_scope_state = {
+            limit = { state_region = s:STATE_NAHELAND }
+            save_scope_as = rhe_naheland_state
+        }
+        random_scope_state = {
+            limit = { state_region = s:STATE_ALSACE }
+            save_scope_as = rhe_alsace_state
+        }
+        random_scope_state = {
+            limit = { state_region = s:STATE_NAHELAND }
+            owner = { save_scope_as = rhe_taget }
+        }
     }
 
     option = {
@@ -175,6 +189,9 @@ hre_events.2 = { # Hungarian Revolution Triumphant
             months = 360
             is_decaying = yes
         }
+        c:HRE = {
+            post_notification = rhe_accept_hre_claim
+        }
     }
 
     option = {
@@ -196,7 +213,7 @@ hre_events.2 = { # Hungarian Revolution Triumphant
     }
 }
 
-hre_events.3 = { # Hungarian Revolution Triumphant
+hre_events.3 = {
     type = country_event
     placement = ROOT
 
@@ -213,6 +230,8 @@ hre_events.3 = { # Hungarian Revolution Triumphant
     icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
     duration = 3
+
+    dlc = dlc_tiec
 
     trigger = {
     }
@@ -307,5 +326,257 @@ hre_events.3 = { # Hungarian Revolution Triumphant
     }
     option = {
         name = hre_events.3.o
+    }
+}
+
+hre_events.4 = {
+    type = country_event
+    placement = ROOT
+
+    title = hre_events.4.t
+    desc = hre_events.4.d
+    flavor = hre_events.4.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    dlc = dlc_tiec
+
+    trigger = {
+    }
+
+    immediate = {
+        create_character = {
+            first_name = Adam_Jery
+            last_name = Czartoryski
+            culture = cu:czech
+            noble = yes
+            birth_date = 1770.1.14
+            interest_group = ig_landowners
+            ideology = ideology_reformer
+            save_scope_as = boh_ruler_scope
+            traits = {
+                experienced_diplomat
+                innovative
+            }
+            on_created = {
+                place_character_in_void = 10000
+                set_variable = is_married
+                set_variable = boh_ruler_var
+            }
+        }
+        create_character = {
+            first_name = Witold
+            last_name = Czartoryski
+            culture = cu:czech
+            noble = yes
+            birth_date = 1824.6.6
+            interest_group = ig_armed_forces
+            ideology = ideology_jingoist_leader
+            traits = {
+                brave
+            }
+            save_scope_as = boh_heir_scope
+            on_created = {
+                place_character_in_void = 10000
+                set_variable = boh_heir_var
+            }
+        }
+        create_character = {
+            first_name = "Ludwig_I"
+            last_name = "von_Wittelsbach"
+            culture = cu:south_german
+            birth_date = 1786.8.25
+            dna = dna_ludwig_von_bayern
+            interest_group = ig_landowners
+            ideology = ideology_humanitarian
+            traits = {
+                romantic
+            }
+            save_scope_as = bav_ruler_scope
+            on_created = {
+                place_character_in_void = 10000
+                set_variable = is_married
+                set_variable = bav_ruler_var
+            }
+        }
+        create_character = {
+            first_name = "Maximilian"
+            last_name = "von_Wittelsbach"
+            culture = cu:south_german
+            birth_date = 1811.11.28
+            dna = dna_maximillian_von_bayern
+            interest_group = ig_petty_bourgeoisie
+            ideology = ideology_authoritarian
+            traits = {
+                tactful
+            }
+            save_scope_as = bav_heir_scope
+            on_created = {
+                place_character_in_void = 10000
+                set_variable = bav_heir_var
+            }
+        }
+    }
+
+    option = {
+        name = hre_events.4.a
+        default_option = yes
+        scope:boh_ruler_scope = {
+            set_character_as_ruler = yes
+            free_character_from_void = yes
+        }
+        set_heir= scope:boh_heir_scope
+        scope:boh_heir_scope = { free_character_from_void = yes }
+    }
+    option = {
+        name = hre_events.4.b
+        scope:bav_ruler_scope = {
+            set_character_as_ruler = yes
+            free_character_from_void = yes
+        }
+        set_heir= scope:bav_heir_scope
+        scope:bav_heir_scope = { free_character_from_void = yes }
+    }
+    option = {
+        name = hre_events.4.c
+        add_modifier = {
+            name = modifier_military_coup
+            months = 360
+        }
+        add_modifier = {
+            name = modifier_coalition_of_compromise
+            months = 360
+        }
+        ig:ig_armed_forces = {
+            set_interest_group_name = ig_patriotic_army
+            leader = { set_character_as_ruler = yes }
+        }
+        set_ruling_interest_groups = { ig_devout ig_petty_bourgeoisie ig_armed_forces }
+        hidden_effect = {
+            activate_law = law_type:law_presidential_republic
+            activate_law = law_type:law_oligarchy
+            active_law:lawgroup_governance_principles ?= {
+                add_amendment = {
+                    type = amendment_protectorate_government
+                    sponsor = PREV.ig:ig_armed_forces
+                }
+            }
+        }
+    }
+}
+
+hre_events.5 = { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = hre_events.5.t
+    desc = hre_events.5.d
+    flavor = hre_events.5.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    dlc = dlc_tiec
+
+    trigger = {
+    }
+
+    immediate = {
+        create_character = {
+            first_name = Adam_Jery
+            last_name = Czartoryski
+            historical = yes
+            culture = cu:czech
+            noble = yes
+            birth_date = 1770.1.14
+            interest_group = ig_landowners
+            ideology = ideology_reformer
+            traits = {
+                experienced_diplomat
+                innovative
+            }
+            on_created = {
+                set_variable = is_married
+                ROOT = {
+                    set_variable = { name = boh_ruler_var value = prev }
+                }
+            }
+        }
+        create_character = {
+            first_name = Witold
+            last_name = Czartoryski
+            historical = yes
+            culture = cu:czech
+            noble = yes
+            birth_date = 1824.6.6
+            interest_group = ig_armed_forces
+            ideology = ideology_jingoist_leader
+            traits = {
+                brave
+            }
+            on_created = {
+                ROOT = {
+                    set_variable = { name = boh_heir_var value = prev }
+                }
+            }
+        }
+        create_character = {
+            first_name = "Ludwig_I"
+            last_name = "von_Wittelsbach"
+            historical = yes
+            culture = cu:south_german
+            birth_date = 1786.8.25
+            dna = dna_ludwig_von_bayern
+            interest_group = ig_landowners
+            ideology = ideology_humanitarian
+            traits = {
+                romantic
+            }
+            on_created = {
+                set_variable = is_married
+                ROOT = {
+                    set_variable = { name = bav_ruler_var value = prev }
+                }
+            }
+        }
+        create_character = {
+            first_name = "Maximilian"
+            last_name = "von_Wittelsbach"
+            historical = yes
+            culture = cu:south_german
+            birth_date = 1811.11.28
+            dna = dna_maximillian_von_bayern
+            interest_group = ig_petty_bourgeoisie
+            ideology = ideology_authoritarian
+            traits = {
+                tactful
+            }
+            on_created = {
+                ROOT = {
+                    set_variable = { name = bav_heir_var value = prev }
+                }
+            }
+        }
+    }
+
+    option = {
+        name = hre_events.5.a
+        default_option = yes
+
     }
 }

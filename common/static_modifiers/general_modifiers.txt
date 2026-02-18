@@ -32,6 +32,12 @@ modifier_religion_gap = {
 	state_tax_capacity_mult = 0.2
 }
 
+church_crisis_ongoing = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_protestant_negative.dds"
+	country_improve_relations_speed_mult = 0.15
+	country_infamy_decay_mult = -0.2
+}
+
 modifier_roma_order = {
 	icon = "gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_positive.dds"
 	power_bloc_cohesion_per_member_add = 25

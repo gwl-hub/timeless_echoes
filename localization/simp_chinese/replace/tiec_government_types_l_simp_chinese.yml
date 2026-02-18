@@ -5,3 +5,7 @@
  RULER_TITLE_AUGUSTA: "奥古斯塔"
  RULER_TITLE_CAESAR: "凯撒"
  RULER_TITLE_CAESAR1: "凯撒琳"
+
+ gov_order_state: "护国主秩序国"
+ gov_order_state_desc: "这种[concept_government_type]下，权力属于[Concept('concept_ruler','$PROTECTOR_OF_THE_REALM$')]。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+ PROTECTOR_OF_THE_REALM: "护国主"

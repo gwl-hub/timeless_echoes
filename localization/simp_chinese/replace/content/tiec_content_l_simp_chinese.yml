@@ -1,8 +1,10 @@
 ﻿l_simp_chinese:
  modifier_religion_gap: "弥合东西教会分裂"
+ church_crisis_ongoing: "分歧加剧"
 
 
  tiec_chr_gap_tt: "归于基督"
 
  je_East-West_Church: "弥合东西教会分裂"
+ je_East-West_Church_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n东方和西方的矛盾早就该解决了，在面对讨厌的异教徒时更应该放下彼此的芥蒂，毕竟我们同属基督徒，只是有些许分歧，或许应该坐下谈谈。"
  je_East-West_Church_reason: "东西教会分裂由来已久，长期以来，东西教会的对立严重影响了东西方的交流，现在是时候解决分歧了。"

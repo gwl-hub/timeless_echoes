@@ -385,7 +385,7 @@ types topbar_components
 
 						textbox = {
 							parentanchor = vcenter
-							text = "[Country.GetBattalions|v]+[Country.CalcConscriptableBattalions|v]"
+							text = "[Country.GetRegularBattalions|v]+[Country.CalcConscriptableBattalions|v]"
 							alpha = "[TransparentIfZero_int32(Country.GetBattalions)]"
 							autoresize = yes
 							align = left|nobaseline

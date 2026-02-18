@@ -1,6 +1,12 @@
 je_eternity_phoenix = {
     icon = "gfx/interface/icons/event_icons/eternity_phoenix.dds"
     group = je_group_internal_affairs
+    is_shown_in_lobby = {
+        OR = {
+            c:GRE ?= this
+            c:BYZ ?= this
+        }
+    }
     is_shown_when_inactive = {}
     possible = {}
     immediate = {
@@ -25,6 +31,7 @@ je_eternity_phoenix = {
             scope:journal_entry = { "scripted_bar_progress(reform_progress_bar)" >= 100 }
         }
     }
+    custom_on_completion_header = je_eternity_phoenix_header
     on_complete = {
         remove_modifier = modifier_Decaying_Empire
         hidden_effect = {
@@ -64,6 +71,12 @@ je_eternity_phoenix = {
 je_former_glory = {
     icon = "gfx/interface/icons/event_icons/event_protest.dds"
     group = je_group_historical_content
+    is_shown_in_lobby = {
+        OR = {
+            c:GRE ?= this
+            c:BYZ ?= this
+        }
+    }
     immediate = {
         set_variable = {
             name = byz_light
@@ -129,6 +142,12 @@ je_former_glory = {
 je_control_egypt = {
     icon = "gfx/interface/icons/event_icons/event_fire.dds"
     group = je_group_historical_content
+    is_shown_in_lobby = {
+        OR = {
+            c:GRE ?= this
+            c:BYZ ?= this
+        }
+    }
     is_shown_when_inactive = {}
     possible = {}
 
@@ -210,6 +229,12 @@ je_control_egypt = {
 je_eternal_city = {
     icon = "gfx/interface/icons/event_icons/event_fire.dds"
     group = je_group_historical_content
+    is_shown_in_lobby = {
+        OR = {
+            c:GRE ?= this
+            c:BYZ ?= this
+        }
+    }
     is_shown_when_inactive = {}
     possible = {}
 

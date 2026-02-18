@@ -1,0 +1,37 @@
+amendment_protectorate_government = {
+
+    parent = law_presidential_republic
+
+    allowed_laws = {
+        law_presidential_republic
+    }
+
+    modifier = {
+        country_block_government_reform_bool = yes
+        country_legitimacy_govt_total_clout_add = 10
+        interest_group_ig_landowners_pol_str_mult = -0.25
+        interest_group_ig_armed_forces_pol_str_mult = 0.25
+        interest_group_ig_petty_bourgeoisie_pol_str_mult = 0.1
+        interest_group_ig_devout_pol_str_mult = 0.1
+        country_aristocrats_pol_str_mult = -0.75
+        country_capitalists_pol_str_mult = -0.5
+    }
+
+    possible = {
+        has_modifier = modifier_military_coup
+    }
+
+    would_sponsor = {
+        always = no
+    }
+
+    ai_will_revoke = {
+        always = no
+    }
+
+    can_repeal = {
+        NOT = { has_modifier = modifier_military_coup }
+    }
+
+    amendment_activism_multiplier = 1
+}

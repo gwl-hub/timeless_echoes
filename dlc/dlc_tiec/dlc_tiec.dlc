@@ -1,0 +1,8 @@
+name = "tiec"
+path = "dlc/dlc_tiec"
+steam_id = "529340"
+pops_id = "dlc_tiec"
+mp_synced = yes
+affects_save_compatibility = yes
+localizable_name = "dlc_tiec"
+checksum = ""

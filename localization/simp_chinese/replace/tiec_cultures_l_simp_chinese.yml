@@ -20,11 +20,14 @@
  welsh: "坎布里亚"
  median_italian: "中意大利"
  venetian: "威尼斯"
+ andalusian: "安达卢斯"
 
  #传统
  tradition_russosphere: "东斯拉夫文化圈"
  tradition_baltic: "波罗的文化圈"
  tradition_holy_empire: "神圣罗马帝国文化圈"
+ tradition_iberian: "伊比利亚文化圈"
+ tradition_al_andalus: "安达卢斯文化圈"
 
  heritage_italic: "拉丁"
 

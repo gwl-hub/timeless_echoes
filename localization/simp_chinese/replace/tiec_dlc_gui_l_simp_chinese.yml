@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ MDF_MOD_DLC_BUTTON_TOOLTIP: "#T [Dlc.GetName]#!\n[Dlc.GetDesc]\n\n#low;emphasis @information! 此DLC被#blue;bold 模组#!#!启用"
+ dlc_tiec: "错落春秋"
+ dlc_tiec_desc: "错落春秋模组是是一个完全不同的世界，一系列的分歧点变化，导致1836年的整个世界都变得与现实不同。"
+

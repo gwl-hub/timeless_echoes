@@ -1,0 +1,62 @@
+accept_algerians = {
+    is_shown = {
+        exists = c:ANL
+        this = c:ANL
+    }
+
+    possible = {
+        trigger_if = {
+            limit = { is_ai = no }
+            exists = c:ALD
+            c:ALD  = {
+                is_subject_of = root
+                relations:root > 50
+            }
+        }
+        trigger_else = {
+            exists = c:ALD
+            c:ALD  = {
+                is_subject_of = root
+            }
+        }
+    }
+
+    when_taken = {
+        annex_with_incorporation = c:ALD
+        custom_tooltip = {
+            text = accept_algerians_tt
+            every_scope_state = {
+                limit = {
+                    state_region = {
+                        is_homeland = cu:spanish
+                    }
+                }
+                state_region = {
+                    remove_homeland = cu:spanish
+                    add_homeland = cu:andalusian
+                }
+            }
+            every_scope_pop = {
+                limit = {
+                    culture = cu:spanish
+                }
+                change_pop_culture = {
+                    target = cu:andalusian
+                    value = 1
+                }
+            }
+            every_scope_character = {
+                limit = {
+                    culture = cu:spanish
+                }
+                change_character_culture = cu:andalusian
+            }
+            remove_primary_culture = cu:spanish
+            add_primary_culture = cu:andalusian
+        }
+    }
+
+    ai_chance = {
+        value = 50
+    }
+}

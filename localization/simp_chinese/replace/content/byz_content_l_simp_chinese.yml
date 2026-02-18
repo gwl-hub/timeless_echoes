@@ -28,14 +28,18 @@
  byz_corruption_improve_tt: "自然腐败度增长"
  byz_finish_tt: "完成改革"
  reform_progress_complete_tt: "改革进度达到100%"
+ je_eternity_phoenix_header: "完成效果：\n$EFFECT$"
+ je_eternity_phoenix_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n旧的神明已然陨落，新的神明尚未诞生，诸神治下的子民啊，你们何时才能摆脱愚昧..."
 
  je_former_glory: "昔日荣光"
+ je_former_glory_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n昔日的荣光已成信仰，其必将带令她的子民回到盛世，回到那睥睨寰宇的时刻！"
  je_former_glory_reason: "罗马，一个熟悉又陌生的名字。尽管已经失去她很久，但我们无时无刻不思念她辉煌的过去。那时，从意大利到阿飞利加，从罗马到迦太基，周遭的蛮子绝不敢与我们正眼相视。苟延残喘不是一个罗马人该做的，曾经遭受的屈辱烙印在心中的痛从没有因岁月减少，相反，正愈加刻骨铭心。\n让那些蛮子体味下千年帝国的怒火，笑吧，或许用不了多时，那些土地便不属于你们了。向奥斯曼人了结这场仇怨，届时安纳托利亚、埃及和阿非利加都将回归。涅槃之时将至，罗马重临地中海！"
  te_complete_byz_light_tt: "发起一次圣战"
  je_byz_complete_tt: "复兴进度100%"
  je_byz_glory_constantine_status: "#bold 从希斯帕里亚到叙利亚，整个地中海无一不是我们的领土#!"
 
  je_control_egypt: "掌控埃及"
+ je_control_egypt_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n埃古普托斯创造了这片沃土，她静静的枕在尼罗河畔的黄沙中，勾起一片绿色，也勾动每一个向往她的人们。"
  je_control_egypt_status: "收复埃及进行中"
  egypt_occupied_by_other_powers_tt: "整个埃及被其他大国完全占领"
  je_control_egypt_reason: "#grey 埃及与我们唇齿相依，他们离开太久太久了，以至于被异端腐化，沦为恶魔的傀儡，以至于手足向残，这是何等的悲痛啊！#。 \n\n#bold 数次军事上的失利，奥斯曼人已经彻底失去了对埃及的掌控，收回埃及的时机到了 #。"
@@ -46,6 +50,7 @@
 
 
  je_eternal_city: "永恒之城的回归"
+ je_eternal_city_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n既是圣地也是信仰，每一个罗马人的信仰，无论罗马人去向何方，归来仍是这座永恒之城！"
  je_eternal_city_reason: "坐落于意大利地区的那座永恒之城，于罗马人眼中就如耶路撒冷一样神圣令人期许。曾经的多次尝试收复结局或许是那么不堪，几代人的努力在一代人的决策下顷刻烟消云散，现在不同，与以往任何时代都不同。\n我确信有机会也有实力，原上帝护佑罗马士兵们将“罗马”带回来。"
  owns_north_italian_state_tt: "拥有全部#tooltippable #tooltip:north_italy_region_tt #bold 北意大利地区#!#!#!"
  owns_south_italian_state_tt: "拥有全部#tooltippable #tooltip:south_italy_region_tt #bold 南意大利地区#!#!#!"
