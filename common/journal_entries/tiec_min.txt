@@ -1,14 +1,40 @@
 je_chinese_order = {
     icon = "gfx/interface/icons/invention_icons/democracy.dds"
-    group = je_group_internal_affairs
+    group = je_group_global_international_situations
+    is_shown_in_lobby = {
+        OR = {
+            country_definition = cd:MIN
+            country_definition = cd:MGL
+            country_definition = cd:PXK
+        }
+    }
     is_shown_when_inactive = {
         exists = c:MIN
         exists = c:MGL
         exists = c:PXK
+        exists = c:GBR
+        exists = c:POR
+    }
+    should_be_involved = {
         OR = {
-            THIS = c:MIN
-            THIS = c:MGL
-            THIS = c:PXK
+            country_definition = cd:MIN
+            country_definition = cd:MGL
+            country_definition = cd:PXK
+            country_definition = cd:GBR
+            country_definition = cd:POR
+        }
+    }
+    scripted_progress_bar = cn_pxk_progress_bar
+    scripted_progress_bar = cn_min_progress_bar
+    scripted_progress_bar = cn_mgl_progress_bar
+
+    should_show_when_not_involved = {
+        OR = {
+            country_definition = cd:MIN
+            country_definition = cd:MGL
+            country_definition = cd:PXK
+            country_definition = cd:GBR
+            country_definition = cd:POR
         }
     }
     possible = {
@@ -17,21 +43,38 @@ je_chinese_order = {
         }
     }
     immediate = {
-        c:GBR = {
+        c:GBR ?= {
             save_scope_as = gbr_scope
         }
-        c:POR = {
+        c:POR ?= {
             save_scope_as = por_scope
         }
-        c:MIN = {
+        c:MIN ?= {
             save_scope_as = min_scope
+            set_immune_to_revolutions = yes
         }
-        c:MGL = {
+        c:MGL ?= {
             save_scope_as = mgl_scope
+            set_immune_to_revolutions = yes
         }
-        c:PXK = {
+        c:PXK ?= {
             save_scope_as = pxk_scope
+            set_immune_to_revolutions = yes
         }
+        if = {
+            limit = {
+                OR = {
+                    c:POR ?= this
+                    c:GBR ?= this
+                }
+            }
+            scope:journal_entry = {
+                add_modifier = modifier_guarantor_state
+            }
+        }
+    }
+    immediate_all_involved = {
+
     }
     status_desc = {
         first_valid = {
@@ -47,30 +90,70 @@ je_chinese_order = {
     }
     weight = 1500
     should_be_pinned_by_default = yes
-    progress_desc = {
-        first_valid = {
-            triggered_desc = {
-                desc = je_chinese_order_desc
-                trigger = {
-                    always = yes
-                }
-            }
-        }
-    }
     complete = {
 
     }
     fail = {
         OR = {
-            infamy > 50
-            c:GBR = { relations:root < -30 }
-            c:POR = { relations:root < -30 }
+            custom_tooltip = {
+                text = cn_pxk_force_tt
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_pxk_progress_bar)" <= 0
+                }
+            }
+            custom_tooltip = {
+                text = cn_min_force_tt
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_min_progress_bar)" <= 0
+                }
+            }
+            custom_tooltip = {
+                text = cn_mgl_force_tt
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_mgl_progress_bar)" <= 0
+                }
+            }
         }
     }
     on_fail = {
-        add_modifier = {
-            name = modifer_chinese_order_2
-            months = 360
+        if = {
+            limit = {
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_pxk_progress_bar)" <= 0
+                }
+            }
+            c:PXK = {
+                add_modifier = {
+                    name = modifer_chinese_order_2
+                    months = 360
+                }
+            }
+        }
+        if = {
+            limit = {
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_min_progress_bar)" <= 0
+                }
+            }
+            c:MIN = {
+                add_modifier = {
+                    name = modifer_chinese_order_2
+                    months = 360
+                }
+            }
+        }
+        if = {
+            limit = {
+                scope:journal_entry = {
+                    "scripted_bar_progress(cn_mgl_progress_bar)" <= 0
+                }
+            }
+            c:MGL = {
+                add_modifier = {
+                    name = modifer_chinese_order_2
+                    months = 360
+                }
+            }
         }
         custom_tooltip = {
             text = te_min_set_up_var_tt
@@ -242,9 +325,13 @@ je_chinese_order = {
     }
 }
 
-TE_je_Heavenly_destiny = {#再造乾坤
+TE_je_Heavenly_destiny = {
     icon = "gfx/interface/icons/event_icons/tutorial_icon.dds"
     group = je_group_historical_content
+
+    is_shown_in_lobby = {
+        c:MIN ?= this
+    }
 
     is_shown_when_inactive = {
         c:MIN ?= this
@@ -326,6 +413,10 @@ TE_je_unification = {
     icon = "gfx/interface/icons/event_icons/event_scales.dds"
     group = je_group_historical_content
 
+    is_shown_in_lobby = {
+        c:MIN ?= this
+    }
+
     modifiers_while_active = {
 
     }
@@ -371,6 +462,9 @@ TE_republicans_monarchists = { #共和派与君主派之争
     icon = "gfx/interface/icons/event_icons/event_map.dds"
 
     group = je_group_historical_content
+    is_shown_in_lobby = {
+        c:MIN ?= this
+    }
 
     immediate = {
         set_variable = { name = republicans_progress_from_characters value = 0 }
@@ -578,6 +672,9 @@ TE_je_general_union = {#重整旗鼓
     icon = "gfx/interface/icons/event_icons/event_fire.dds"
     group = je_group_historical_content
 
+    is_shown_in_lobby = {
+        c:MIN ?= this
+    }
     modifiers_while_active = {
         modifier_min_6
     }

@@ -36,6 +36,10 @@ hre_events.1 = {
             text = hre_vassals_break_tt
             hre_disintegration_effects = yes
             change_tag = FRK
+            remove_primary_culture = cu:czech
+            remove_primary_culture = cu:north_italian
+            remove_primary_culture = cu:rhine
+            remove_primary_culture = cu:alemannic
         }
         remove_modifier = modifier_german_confederation
         remove_modifier = modifier_unstable_confederation

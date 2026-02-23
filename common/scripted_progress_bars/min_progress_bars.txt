@@ -408,3 +408,96 @@ frc_national_integration_progress_bar = {
 		}
 	}
 }
+
+
+###
+cn_pxk_progress_bar = {
+	name = "cn_pxk_progress_bar"
+	desc = "cn_pxk_progress_bar_desc"
+
+	start_value = 100
+	min_value = 0
+	max_value = 100
+
+	default_green = yes
+
+	monthly_progress = {
+		subtract = {
+			desc = "infamy"
+			if = {
+				limit = {
+					exists = c:PXK
+					c:PXK.infamy > 0
+				}
+				value = {
+					value = 10
+					multiply = c:PXK.infamy
+					divide = 33
+					max = 50
+				}
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}
+cn_min_progress_bar = {
+	name = "cn_min_progress_bar"
+	desc = "cn_min_progress_bar_desc"
+
+	start_value = 100
+	min_value = 0
+	max_value = 100
+
+	default_green = yes
+
+	monthly_progress = {
+		subtract = {
+			desc = "infamy"
+			if = {
+				limit = {
+					exists = c:MIN
+					c:MIN.infamy > 0
+				}
+				value = {
+					value = 10
+					multiply = c:MIN.infamy
+					divide = 33
+					max = 50
+				}
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}
+cn_mgl_progress_bar = {
+	name = "cn_mgl_progress_bar"
+	desc = "cn_mgl_progress_bar_desc"
+
+	start_value = 100
+	min_value = 0
+	max_value = 100
+
+	default_green = yes
+
+	monthly_progress = {
+		subtract = {
+			desc = "infamy"
+			if = {
+				limit = {
+					exists = c:MGL
+					c:MGL.infamy > 0
+				}
+				value = {
+					value = 10
+					multiply = c:MGL.infamy
+					divide = 33
+					max = 50
+				}
+			}
+		}
+	}
+	yearly_progress = {
+	}
+}

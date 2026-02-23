@@ -1,7 +1,7 @@
 {
     "name" : "TIMELESS_ECHOES",
 	"id" : "3259521827",
-    "version" : "6.0.12",
+    "version" : "6.0.14",
     "supported_game_version" : "1.12.4",
     "short_description": "",
     "tags": [],
@@ -16,6 +16,7 @@
             "common/history/treaties",
             "common/history/diplomacy",
             "common/history/countries",
+            "common/history/population",
             "common/ai_strategies",
             "common/country_definitions",
             "common/country_creation",

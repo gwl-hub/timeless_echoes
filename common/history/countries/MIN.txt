@@ -35,5 +35,6 @@
 		ig:ig_devout = {
 			add_ruling_interest_group = yes
 		}
+		add_modifier = modifer_chinese_order_1
 	}
 }

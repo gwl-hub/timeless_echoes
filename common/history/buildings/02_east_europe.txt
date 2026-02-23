@@ -363,12 +363,6 @@
 				building="building_trade_center"
 				add_ownership={
 					building={
-						type="building_company_basic_forestry"
-						country="c:USA"
-						levels=3
-						region="STATE_PENNSYLVANIA"
-					}
-					building={
 						type="building_financial_district"
 						country="c:LIT"
 						levels=2
@@ -377,7 +371,7 @@
 					building={
 						type="building_financial_district"
 						country="c:POL"
-						levels=1
+						levels=4
 						region="STATE_GREATER_POLAND"
 					}
 					building={

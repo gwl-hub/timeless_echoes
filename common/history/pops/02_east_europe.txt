@@ -237,11 +237,11 @@
 				size = 2000
 			}
 			create_pop = {
-				culture = east_german
+				culture = prusak
 				size = 52400
 			}
 			create_pop = {
-				culture = north_german
+				culture = east_german
 				religion = catholic
 				size = 8004
 			}
@@ -267,7 +267,7 @@
 		}
 		region_state:PRU = {
 			create_pop = {
-				culture = east_german
+				culture = prusak
 				pop_type = aristocrats
 				size = 425000
 			}

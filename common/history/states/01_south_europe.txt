@@ -486,6 +486,7 @@ STATES = {
 			}
 		}
 		add_homeland = cu:slovene
+		add_homeland = cu:south_german
 	}
 
 	s:STATE_DALMATIA = {

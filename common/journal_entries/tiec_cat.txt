@@ -3,7 +3,7 @@ je_crown_crisis = {
     icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 
     is_shown_in_lobby = {
-        c:CAT ?= THIS
+        c:ARN ?= THIS
     }
 
     should_be_pinned_by_default = yes

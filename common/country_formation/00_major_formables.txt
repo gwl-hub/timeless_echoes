@@ -241,5 +241,18 @@ MANE = {
 		}
 		NOT = { tier = hegemony }
 		has_technology_researched = nationalism
+		custom_tooltip = {
+			text = unified_process_initiated_tt
+			has_global_variable = cn_order_fail_var
+		}
+		NOT = {
+			has_modifier = modifer_chinese_order_1
+			has_modifier = modifer_chinese_order_2
+		}
+	}
+
+	max_num_formation_candidates = 3
+	can_be_formation_candidate = {
+		country_rank >= rank_value:major_power
 	}
 }

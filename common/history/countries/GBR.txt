@@ -53,6 +53,6 @@
 			level = 1
 		}
 		add_modifier = modifier_yamian_order
-
+		add_modifier = modifier_guarantor_state
 	}
 }

@@ -32,5 +32,6 @@
 		add_modifier = {
 			 name = modifer_fire_rise
 		}
+		add_modifier = modifer_chinese_order_1
 	}
 }

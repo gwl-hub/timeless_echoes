@@ -140,6 +140,9 @@ je_collaboration_of_iberia = {
     modifiers_while_active = {
         modifier_struggle_or_submission
     }
+    is_shown_in_lobby = {
+        c:POR ?= THIS
+    }
 
     immediate = {
         c:ANL ?= {

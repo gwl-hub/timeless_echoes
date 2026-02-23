@@ -50,5 +50,6 @@
 			years = 20
 			is_decaying = yes
 		}
+		add_modifier = modifier_guarantor_state
 	}
 }

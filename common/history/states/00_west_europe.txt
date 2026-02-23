@@ -298,7 +298,8 @@ STATES = {
 		}
 
 		add_homeland = cu:french
-		add_homeland = cu:occitan
+		add_homeland = cu:north_italian
+		add_homeland = cu:francoprovencal
 	}
 
 	s:STATE_ZEELAND = {
@@ -413,6 +414,7 @@ STATES = {
 			}
 		}
 		add_homeland = cu:francoprovencal
+		add_homeland = cu:alemannic
 	}
 
 	s:STATE_LORRAINE = {

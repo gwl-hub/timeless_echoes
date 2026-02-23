@@ -39,5 +39,6 @@
 		add_modifier = modifier_four_class_system
 		add_modifier = modifier_celestial_empire
 		add_modifier = modifier_han_suppression
+		add_modifier = modifer_chinese_order_1
 	}
 }

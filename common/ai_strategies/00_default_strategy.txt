@@ -7,7 +7,7 @@ ai_strategy_default = {
 	# If this trigger evaluates to true for any active strategy, the AI will try to form a power bloc
 	# Empty trigger counts as evaluating false in this specific case
 	will_form_power_bloc = {
-		always = yes
+
 	}
 
 	# 这些是AI将努力维持的税收水平，但在财政紧急情况下，其税收水平可能超过最高限额。

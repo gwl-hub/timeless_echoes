@@ -18,15 +18,15 @@ COUNTRIES = {
         set_tax_level = medium
 
         # Laws
-        activate_law = law_type:law_monarchy
-        activate_law = law_type:law_wealth_voting
+        activate_law = law_type:law_presidential_republic
+        activate_law = law_type:law_autocracy
         activate_law = law_type:law_freedom_of_conscience
         activate_law = law_type:law_women_own_property
         activate_law = law_type:law_per_capita_based_taxation
         activate_law = law_type:law_appointed_bureaucrats
         activate_law = law_type:law_right_of_assembly
         activate_law = law_type:law_national_supremacy
-        activate_law = law_type:law_protectionism # Corn Laws, babyyy
+        activate_law = law_type:law_mercantilism
         activate_law = law_type:law_interventionism
         activate_law = law_type:law_religious_schools
         activate_law = law_type:law_per_capita_based_taxation

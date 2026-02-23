@@ -1,14 +1,25 @@
-modifer_chinese_order_1 = {#镜海和约
+modifer_chinese_order_1 = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
     country_disallow_aggressive_plays_bool = yes
     country_initiator_war_goal_maneuver_cost_mult= 1
-    state_building_barracks_max_level_add = -200
+    state_building_barrack_max_level_add = -200
+    state_building_conscription_center_max_level_add = 100
+    country_loan_interest_rate_mult = -0.5
+    country_diplomatic_play_maneuvers_add = -50
 }
-modifer_chinese_order_2 = {#违反镜海和约
+
+modifer_chinese_order_2 = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
     country_diplomatic_play_maneuvers_add = -100
     country_infamy_decay_mult = -0.5
     country_radicals_from_legitimacy_mult = 0.75
+}
+
+modifier_guarantor_state = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+    country_infamy_decay_mult = 0.15
+    country_prestige_mult = 0.10
+    country_loan_interest_rate_mult = 0.5
 }
 
 modifier_lose_Heavenly_destiny = {#天命丧失

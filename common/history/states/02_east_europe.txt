@@ -17,6 +17,7 @@ STATES = {
 			}
 		}
 		add_homeland = cu:polish
+		add_homeland = cu:czech
 	}
 
 	s:STATE_UPPER_SILESIA = {

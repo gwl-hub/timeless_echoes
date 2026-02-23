@@ -1,0 +1,55 @@
+MILITARY_FORMATIONS = {
+    c:POL ?= {
+        create_military_formation = {
+            type = army
+            hq_region = sr:region_poland
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_POSEN
+                count = 12
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_GREATER_POLAND
+                count = 6
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_MAZOVIA
+                count = 4
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_WEST_PRUSSIA
+                count = 10
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_LESSER_POLAND
+                count = 6
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_EAST_GALICIA
+                count = 8
+            }
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_SANDOMIRENSIS
+                count = 4
+            }
+            save_scope_as = pol_army_1
+        }
+        create_character = {
+            is_general = yes
+            interest_group = ig:ig_intelligentsia
+            traits = { }
+            commander_rank = commander_rank_5
+            save_scope_as = pol_general_1
+        }
+        scope:pol_general_1 = {
+            transfer_to_formation = scope:pol_army_1
+        }
+    }
+}

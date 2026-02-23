@@ -2,6 +2,7 @@
  #modifiers
  modifer_chinese_order_1: "镜海条约"
  modifer_chinese_order_2: "违反镜海条约"
+ modifier_guarantor_state: "“镜海条约”担保国"
  modifier_lose_Heavenly_destiny: "天命丧失"
  modifier_min_1: "皇室叛乱"
  modifier_min_2: "腐化的官僚"
@@ -12,29 +13,38 @@
 
  #journal_entries
  je_chinese_order: "硝烟未灭"
+ je_chinese_order_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n“镜海条约”的签订并不意味着华夏数百年的硝烟画上句号，无论是明里或暗处，无论是庙堂或江湖，那些吸食人血生存的野兽，正想方设法挣脱这锁链！"
  je_chinese_order_tt: "华夏统一进行中"
- je_chinese_order_reason: "“镜海条约”的签订虽然暂时为那场近百年的硝烟画上了句号，累累白骨终究抵不过时间慢慢变成黄土，山河崩碎的苦痛又怎会轻易消散?\n尽管在英格兰人的调停下一切都似乎偃旗息鼓，但这一切都是建立于在三国之间的英格兰人有能力平息这一切。当这股压力消失的时候，这片和平又能维系多久呢？那些被蒙古人排挤的北方汉人还有南方的保皇派和复仇派又将如何掀起滔天巨浪呢？"
- je_chinese_order_desc: "\n#yeLlow 镜海条约#!缔约方 \n\n#v 缔约国：#! [ROOT.GetCountry.GetCustom('chinese_order_min_type')][SCOPE.GetRootScope.GetCountry.GetCustom('chinese_order_pxk_type')][SCOPE.GetRootScope.GetCountry.GetCustom('chinese_order_mgl_type')] \n\n #v 担保国：#![SCOPE.GetRootScope.GetCountry.GetCustom('chinese_order_por_type')][SCOPE.GetRootScope.GetCountry.GetCustom('chinese_order_gbr_type')]\n"
- chinese_order_min: "\n•#gold 朱吴国#!"
- chinese_order_pxk: "\n•#gold 汉川自由邦#!"
- chinese_order_mgl: "\n•#gold 蒙元帝国#!"
- chinese_order_por: "\n•#gold 卢西塔尼亚#!"
- chinese_order_gbr: "\n•#gold 北不列颠王国#!"
+ je_chinese_order_reason: "“镜海条约”的签订虽然暂时为那场华夏历史上近百年的硝烟画上了句号，累累白骨终究抵不过时间慢慢变成黄土，山河崩碎的苦痛又怎会轻易消散?\n尽管在英格兰人的调停下一切都似乎偃旗息鼓，但这一切都是建立于在三国之间的英格兰人有能力平息这一切。当这股压力消失的时候，这片和平又能维系多久呢？那些被蒙古人排挤的北方汉人还有南方的保皇派和复仇派又将如何掀起滔天巨浪呢？\n$TOOLTIP_DELIMITER$\n\n#yeLlow 镜海条约#!缔约方#indent_newline:3 \n#v 缔约国：#!\n•#gold [SCOPE.sCountry('min_scope').GetName]#!\n•#gold [SCOPE.sCountry('pxk_scope').GetName]#!\n•#gold [SCOPE.sCountry('mgl_scope').GetName]#!\n #v 担保国：#!\n•#gold [SCOPE.sCountry('gbr_scope').GetName]#!\n•#gold [SCOPE.sCountry('por_scope').GetName]#!"
+
  cob_modifier_change_tt: "“镜海条约”部分条款变动"
  order_passive_abolition_tt: "华夏风云将启，统一大势不可避免"
  je_chinese_order_button: "重议“镜海条约”"
  je_chinese_order_button_desc: "条约每五年可以重新谈判一次"
  chi_order_limit_tt: "“镜海条约”限制"
+ unified_process_initiated_tt: "统一进程已经开启"
+ cn_pxk_progress_bar: "“镜海条约”对[SCOPE.sCountry('pxk_scope').GetNameNoFormatting]约束力"
+ cn_pxk_progress_bar_desc: "对[SCOPE.sCountry('pxk_scope').GetNameNoFormatting]的约束力：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|;%0]#!"
+ cn_min_progress_bar: "“镜海条约”对[SCOPE.sCountry('min_scope').GetNameNoFormatting]约束力"
+ cn_min_progress_bar_desc: "对[SCOPE.sCountry('min_scope').GetNameNoFormatting]的约束力：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|;%0]#!"
+ cn_mgl_progress_bar: "“镜海条约”对[SCOPE.sCountry('mgl_scope').GetNameNoFormatting]约束力"
+ cn_mgl_progress_bar_desc: "对[SCOPE.sCountry('mgl_scope').GetNameNoFormatting]的约束力：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|;%0]#!"
+ cn_pxk_force_tt: "“镜海条约”对[SCOPE.sCountry('pxk_scope').GetNameNoFormatting]约束力为0"
+ cn_min_force_tt: "“镜海条约”对[SCOPE.sCountry('min_scope').GetNameNoFormatting]约束力为0"
+ cn_mgl_force_tt: "“镜海条约”对[SCOPE.sCountry('mgl_scope').GetNameNoFormatting]约束力为0"
 
  TE_je_Heavenly_destiny: "再造乾坤"
+ TE_je_Heavenly_destiny_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n国家承平日久，那场战争的硝烟早已化作黄土，对北方的感情也日渐消散，若不乘现在席卷中夏，他日一统怕是难如登天！"
  TE_je_Heavenly_destiny_goal: "日志进度达到100%"
  TE_je_Heavenly_destiny_reason: "至正二十三年(1463年)，鄱阳湖，爆发了一场旷日持久的大战，史称“鄱阳湖大战”。双方都是当时的枭雄，为了争夺天下这把交椅的小冲突，并持续了数年。然而，天不遂人意，就在两方打的火热的时候，元庭渐渐从农民起义的打击下恢复了部分元气，分化消灭了大部分的“叛贼”，虎视眈眈意图消灭这最后的两股农民军。\n面对共同的敌人，“鄱阳湖大战”双方不得不暂时止戈，共同对抗他们最大的敌人元庭。正如千年前的赤壁一样，元庭始终无法踏过天险，三方对峙就此形成，尽管战乱不断。\n承顺元年（1753年）在英格兰国和葡萄牙国调停下三方在镜海签署了“镜海条约”，划分了三方势力范围，止戈休战。\n\n这条约既是保护又是约束，那些功臣以其后裔渐渐老去，没有人记得我们是为何而战，可曾知，天下分久必合！"
  gain_china_claim_tt: "获得对汉文化本土的全部宣称"
 
  TE_je_unification: "统合全国"
+ TE_je_unification_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n他们以江河以山川大泽为锁链将我们牢牢困在江东一隅，若非他们从中作梗，百年前我们早已饮马黄河踏破紫禁，何来今日之辱。时局将变，这正是我们崛起的时机。"
  TE_je_unification_reason: "谈起强汉盛唐，无不令人扼腕叹息，自从唐朝灭亡后，这边大地便很少经历和平了？如今在外夷的帮助下得以残喘，如今那一纸条约不知何时破碎，如真如那时，便是万劫不复\n不若早些准备，以待其时，集全国之力或可争取那一线生机"
 
  TE_je_general_union: "重整旗鼓"
+ TE_je_general_union_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n条约既是桎梏，也是驱使我们不断发展的藤条；只有积蓄足够的力量才能横扫一切敌人。"
  TE_je_general_union_reason: "[ROOT.GetCountry.GetName]的科技以及不足以适应军队的发展，自从“镜海条约”签订后，国家迎来了久违的和平，军队发展因此陷入停滞，随着其他两国威胁日益加剧以及“不列颠”势力收缩，镜海条约已经是一张废纸，得赶紧行动起来了。"
 
 
@@ -80,6 +90,7 @@
  monarchists_progress_from_legitimacy: "[concept_government][concept_legitimacy]"
  monarchists_progress_from_effects: "事件和其他效果"
  TE_republicans_monarchists: "共和派系与君主派系之争"
+ TE_republicans_monarchists_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n愚昧是君主制度最好的帮手，开化是共和思想的助燃剂。专制也能带来秩序保证社会有序运作，自由平等带来也可能是无穷无尽的乱局。是放弃权力还是被人武力推翻，这是个难解的问题？"
  TE_republicans_monarchists_reason: "随着“延庆新政”的逐渐完成，国家开化逐渐完成，国内的政治势力开始悄然发生变化。共和派尝试彻底废除封建遗蜕，快速彻底的改革；君主派主张限制君主权力，国家目前还不能离开君主，他们主张温和的改变。"
  te_republicans_monarchists_tt: "国家被君主派别或共和派别掌控"
  te_scripted_bar_progress_tt: "新的政府将会成立"

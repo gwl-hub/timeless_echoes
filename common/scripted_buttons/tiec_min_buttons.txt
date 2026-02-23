@@ -3,18 +3,15 @@ je_chinese_order_button = {
     desc = "je_chinese_order_button_desc"
     visible = {
         NOT = { has_variable = cn_order_var }
-        je:je_chinese_order = {
-            has_modifier = modifer_chinese_order_1
-        }
+        has_modifier = modifer_chinese_order_1
+        c:MIN ?= this
     }
     ai_chance = {
         value = -20
     }
     possible = {
         NOT = { has_variable = cn_order_var }
-        je:je_chinese_order = {
-            has_modifier = modifer_chinese_order_1
-        }
+        has_modifier = modifer_chinese_order_1
     }
     effect = {
         hidden_effect = {
@@ -41,19 +38,15 @@ je_chinese_order_button = {
             text = cob_modifier_change_tt
             if = {
                 limit = { var:cn_order_var2 > 0 }
-                je:je_chinese_order = {
-                    remove_modifier = modifer_chinese_order_1
-                    add_modifier = {
-                        name = modifer_chinese_order_1
-                        multiplier = var:cn_order_var2
-                    }
+                remove_modifier = modifer_chinese_order_1
+                add_modifier = {
+                    name = modifer_chinese_order_1
+                    multiplier = var:cn_order_var2
                 }
             }
             if = {
                 limit = { var:cn_order_var2 <= 0 }
-                je:je_chinese_order = {
-                    remove_modifier = modifer_chinese_order_1
-                }
+                remove_modifier = modifer_chinese_order_1
             }
         }
     }

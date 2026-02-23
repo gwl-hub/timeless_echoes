@@ -328,3 +328,33 @@ CARE = {
     }
     ai_will_do = { always = yes }
 }
+
+HRE = {
+    geographic_region = geographic_region_holy_roma_empire
+
+    is_major_formation = yes
+
+    required_states_fraction = 0.75
+    unification_play = dp_unify_germany
+    leadership_play = dp_leadership_germany
+
+    ai_will_do = { has_technology_researched = nationalism }
+
+    possible = {
+        capital = {
+            is_in_geographic_region = geographic_region_holy_roma_empire
+        }
+    }
+
+    max_num_formation_candidates = 3
+    can_be_formation_candidate = {
+        country_rank >= rank_value:major_power
+    }
+
+    can_be_unification_target = {
+        NOR = {
+            has_government_type = gov_dual_monarchy
+            has_government_type = gov_triple_monarchy
+        }
+    }
+}

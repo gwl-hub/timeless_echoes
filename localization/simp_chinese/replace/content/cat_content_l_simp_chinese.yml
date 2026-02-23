@@ -13,6 +13,7 @@
  imperial_guards: "阿拉贡禁卫军"
 
  je_crown_crisis: "王冠危机"
+ je_crown_crisis_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n一个没落贵族的成员，偶然坐上了这无比辉煌的王座，他只想安静的当一个橡皮图章任人驱使，然而有的人却非要他当神，当那个拯救国家的神。一个毫无能力威望的国王，一个乱糟糟的王国，国王毫无权力，贵族争权夺利，这样的国家还能持续多久？"
  je_crown_crisis_reason: "[ROOT.GetCountry.GetRuler.GetFirstName]这位出生于西西里的贵族，因自称是巴塞罗纳家族的后裔受到军队的拥戴成为阿拉贡的国王，然而，他的血统并不完全被[ROOT.GetCountry.GetName]的臣民们所认可。\n就在昨天，也就是12月31日，自由派贵族占领了国民议会，要求国王通过共和制法律，这激起了保守贵族的的反对，一场暴乱由此产生。\n是拥抱自由以回应大众的期待，还是保留对阿拉贡王位的权力？"
  political_movement_low_tt: "政治运动活跃度较低"
  reconciliation_with_nobility_button: "向保守派屈服"

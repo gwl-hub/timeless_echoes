@@ -7,6 +7,7 @@
 
  #延续布拉干萨王朝
  je_braganca_dynasty: "延续联合王冠"
+ je_braganca_dynasty_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n法国的革命究竟带来了什么，看看这满目疮痍的伊比利亚吧，这难道救赎自由平等的代价？。对于伊比利亚来说葡萄牙大多数时候仅仅是一位旁观者，如今却要收拾他们留下来的烂摊子，还有可恶的摩尔人又卷土重来..."
  je_braganca_dynasty_reason: "自从#gold 西班牙王国#!崩溃后，其治下的土地一直处于纷争和战乱中，这里不乏有贵族尝试重新统一西班牙这片土地，但到最后，他们无一不惨淡收藏，秩序的崩坏使得那些阴暗处的虫子再无枷锁，异教徒，强盗，投机商他们欣然瓜分西班牙这块肥肉。\n\n面对日益严峻的的危机，[ROOT.GetCountry.GetCapital.GetCityHubName]政府作为曾经伊比利亚数百年唯二的合法统治者，确该担起统一的重担。\n\n#bold 伊比利亚乱局#!也该结束了，[ROOT.GetCountry.GetRuler.GetLastName]家族必将整个#B 伊比利亚#!纳入一个王冠之中。"
 
  owns_minimum_spanish_homelands_tt: "拥有#b 至少3块#!#tooltippable #tooltip:[GetPlayer.GetTooltipTag],spanish_homeland_states_tt[SCOPE.sCulture('spanish_culture_scope').GetName]本土#!#!"
@@ -52,6 +53,7 @@
 
 #联合天主教诸王国
  je_collaboration_of_iberia: "联合天主教诸王国"
+ je_collaboration_of_iberia_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n那个所谓的骑士团是丝毫不值得同情的，打的清除异端却如强盗般干着烧杀抢掠的事，现在有人却希望我们忍者恶心与他们合作。笑话，要是这样，与穆斯林合作有何妨，在两条蛆虫中选一条高地贵贱的吗？抱歉，做不到！还有那个阿拉贡，选了个名不见经传的人，估计连姓氏都是不知道从哪偷来的，有什么资格和我们合作。"
  je_collaboration_of_iberia_reason: "同为[ROOT.GetCountry.GetStateReligion.GetName]统治下的国家，争斗并不能带来和平。何况南边[SCOPE.sCountry('anl_scope').GetName]的#green 穆斯林#!异教徒还在虎视眈眈，他们出卖自己的灵魂，换来撒旦帮助，意图腐蚀整个[GetStrategicRegion('region_iberia').GetName]。为了灵魂的纯洁，为了我们的良善不被亵渎，也为了南方被恶魔侵蚀的土地，伊比利亚的[ROOT.GetCountry.GetStateReligion.GetName]徒联合起来！"
  has_war_iberia_tt: "与[GetStrategicRegion('region_iberia').GetName]的任意[ROOT.GetCountry.GetStateReligion.GetName]国家在外交博弈中#red 敌对#!或者#red 开战#!"
  change_relation_anl_tt: "大幅改善与[SCOPE.sCountry('anl_scope').GetName]关系"

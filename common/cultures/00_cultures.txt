@@ -10169,6 +10169,9 @@ han= {
 	traditions = { tradition_sinosphere }
 	name_format = last_first
 	obsessions = {
+		liquor
+	}
+	taboos = {
 		opium
 	}
 	male_common_first_names = {
