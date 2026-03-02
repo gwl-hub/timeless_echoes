@@ -7,8 +7,15 @@ modifier_german_confederation = {
 
 modifier_unstable_confederation = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_democracy_negative.dds
-    state_bureaucracy_population_base_cost_factor_mult = -08
+    state_bureaucracy_population_base_cost_factor_mult = -0.8
+}
 
+modifier_united_liberal = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_democracy_positive.dds
+    country_academics_voting_power_add = 100
+    country_bureaucrats_voting_power_add = 25
+    country_capitalists_voting_power_add = 10
+    country_clerks_voting_power_add = 5
 }
 
 modifier_mutual_benefit_transactions = {

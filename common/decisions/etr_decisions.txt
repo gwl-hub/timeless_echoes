@@ -1,0 +1,61 @@
+return_the_papal_territory = {
+    is_shown = {
+        OR = {
+            owns_entire_state_region = STATE_ROMAGNA
+            owns_entire_state_region = STATE_UMBRIA
+            owns_entire_state_region = STATE_LAZIO
+        }
+        NOT = {
+            c:PAP ?= this
+        }
+        c:PAP ?= {
+            has_law_or_variant = law_type:law_theocracy
+        }
+        trigger_if = {
+            limit = { country_has_state_religion = rel:catholic }
+            country_has_state_religion = rel:catholic
+        }
+        trigger_else_if = {
+            limit = { country_has_state_religion = rel:christianity }
+            country_has_state_religion = rel:christianity
+        }
+        trigger_else = {
+            always = no
+        }
+    }
+
+    possible = {
+        trigger_if = {
+            limit = { country_has_state_religion = rel:catholic }
+            country_has_state_religion = rel:catholic
+        }
+        trigger_else_if = {
+            limit = { country_has_state_religion = rel:christianity }
+            country_has_state_religion = rel:christianity
+        }
+        trigger_else = {
+            always = no
+        }
+    }
+
+    when_taken = {
+        custom_tooltip = {
+            text = return_the_papal_territory_tt
+            every_scope_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_ROMAGNA
+                        state_region = s:STATE_UMBRIA
+                        state_region = s:STATE_LAZIO
+                    }
+                }
+                set_state_owner = c:PAP
+            }
+            change_infamy = 0
+        }
+    }
+
+    ai_chance = {
+        value = 150
+    }
+}

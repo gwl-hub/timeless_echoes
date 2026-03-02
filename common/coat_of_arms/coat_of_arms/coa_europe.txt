@@ -1597,6 +1597,35 @@ HRE_communist = { # Holy Roman Empire - Nimbus variant
     }
 }
 HRE_confederation = {
+    pattern = "pattern_vertical_split_01.tga"
+    color1 = "red"
+    color2 = "white"
+
+    colored_emblem = {
+        texture = "ce_cross_germany_war_ensign.dds"
+        color1 = yellow_dark
+        color2 = rgb { 67 108 115 }
+        instance = {  position = { @[2/3] 0.5 } }
+        instance = {  position = { -0.2 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_eagle_double_headed.dds"
+        color1 = "white"
+        color2 = red_dark
+        color3 = "black"
+        instance = { scale = { 0.85 0.85 } position = { 0.5 0.5 } }
+        mask = { 1 }
+    }
+    colored_emblem = {
+        texture = "ce_eagle_double_headed.dds"
+        color1 = "black"
+        color2 = red_dark
+        color3 = "white"
+        instance = { scale = { 0.85 0.85 } position = { 0.5 0.5 } }
+        mask = { 2 }
+    }
+}
+HRE_monchary = {
     pattern = "pattern_solid.tga"
     color1 = "yellow"
     color2 = "yellow"
@@ -1622,34 +1651,57 @@ HRE_confederation = {
         instance = { scale = { 0.5 0.5 } position = { 0.75 0.75 } }
     }
     colored_emblem = {
-        texture = "ce_solid.dds"
+        texture = "ce_divider_quartered_flag_plc.dds"
         color1 = "black"
-        instance = { scale = { 0.025 1 } position = { 0.5 0.5 } }
-    }
-    colored_emblem = {
-        texture = "ce_solid.dds"
-        color1 = "black"
-        instance = { scale = { 1 0.04 } position = { 0.5 0.5 } }
+        instance = { position = { 0.5 0.5 } }
     }
     colored_emblem = {
         texture = "ce_frame_circle.dds"
         color1 = "black"
-        color2 = "yellow"
         instance = { scale = { 0.7 0.7 } position = { 0.5 0.5 } }
     }
     colored_emblem = {
         texture = "ce_frame_circle.dds"
         color1 = "white"
-        color2 = "yellow"
-        instance = { scale = { 0.63 0.63 } position = { 0.5 0.5 } }
+        instance = { scale = { 0.65 0.65 } position = { 0.5 0.5 } }
     }
+    textured_emblem = {
+        texture = "te_eagle_hre.dds"
+        instance = { scale = { 0.75 0.75 } position = { 0.5 0.5 } }
+    }
+}
+HRE_golden_fleece = {
+    pattern = "pattern_vertical_split_01.tga"
+    color1 = "blue_light"
+    color2 = "blue_light"
 
     colored_emblem = {
-        texture = "ce_eagle_double_headed.dds"
-        color1 = "black"
-        color2 = red
-        color3 = "white"
-        instance = { scale = { @[uru_canton_height*1.2] @[uru_canton_height*1.2] } position = { 0.5 0.5 } }
+        texture = "ce_border_checky.dds"
+        color1 = red
+        color2 = white
+        instance = {  position = { 0.5 0.5 } }
+    }
+    textured_emblem = {
+        texture = "te_bgd_3.dds"
+        instance = { scale = { 0.9 0.9 } position = { 0.5 0.5 } }
+    }
+}
+HRE_theocracy = {
+    pattern = "pattern_solid.tga"
+    color1 = "blue_light"
+
+    colored_emblem = {
+        texture = "ce_border_overlord.dds"
+        color1 = black
+        color2 = white
+        instance = { scale = { 1.0 1.0 } position = { 0.5 0.5 } }
+    }
+    colored_emblem = {
+        texture = "ce_agnus_dei.dds"
+        color1 = white
+        color2 = yellow
+        color3 = orange
+        instance = { scale = { 1.1 1.1 } position = { 0.5 0.5 } }
     }
 }
 

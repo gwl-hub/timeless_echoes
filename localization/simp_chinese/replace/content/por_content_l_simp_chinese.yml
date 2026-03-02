@@ -60,7 +60,7 @@
  not_guarantee_independence_cas_tt: "$guarantee_independence$"
  collaboration_of_iberia_1_button: "与[SCOPE.sCountry('cas_scope').GetNameNoFormatting]交好"
  collaboration_of_iberia_1_button_desc: "[SCOPE.sCountry('cas_scope').GetName]在#gold 教皇#![SCOPE.sCountry('pap_scope').GetRuler.GetFirstName]的支持下为[SCOPE.sCountry('anl_scope').GetName]#green 穆斯林#!的扩张，身为#yellow 天主教#!国家，我们应当对他们给与支持"
- cas_already_secularized_tt: "[SCOPE.sCountry('cas_scope').GetNameNoFlag]已经#v 世俗化#!"
+ cas_already_secularized_tt: "[SCOPE.sCountry('cas_scope').GetNameNoFlag]已经#v 世俗化#!，并成为你的[concept_subject]"
  cat_ensure_independence_tt: "以下所有：\n•[SCOPE.sCountry('cat_scope').GetName]处于独立地位\n•[SCOPE.sCountry('cat_scope').GetName]与[ROOT.GetCountry.GetName]的关系大于$relations_friendly$\n•[SCOPE.sCountry('cat_scope').GetName]没有失去[SCOPE.sCulture('catalan_culture_scope').GetName]的[Concept('concept_homeland','$concept_homelands$')]"
  collaboration_of_iberia_1_button_effect: "[ROOT.GetCountry.GetName]开始保障[SCOPE.sCountry('cas_scope').GetName]的#yellow 独立#!"
  not_issue_edict_of_santiago_tt: "没有颁布[GetStaticModifier('modifier_edict_of_santiago').GetName|v]\n[GetStaticModifier('modifier_edict_of_santiago').GetDesc]"

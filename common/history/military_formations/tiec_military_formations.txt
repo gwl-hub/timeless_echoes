@@ -52,4 +52,119 @@ MILITARY_FORMATIONS = {
             transfer_to_formation = scope:pol_army_1
         }
     }
+    c:POR ?= {
+        create_military_formation = {
+            type = army
+            hq_region = sr:region_iberia
+            name = Exercito_Portugues
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_GALICIA
+                count = 15
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_line_infantry
+                state_region = s:STATE_BEIRA
+                count = 6
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_hussars
+                state_region = s:STATE_ESTREMADURA
+                count = 2
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_dragoons
+                state_region = s:STATE_BEIRA
+                count = 2
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_cannon_artillery
+                state_region = s:STATE_ESTREMADURA
+                count = 1
+            }
+        }
+
+        create_military_formation = {
+            type = army
+            hq_region = sr:region_iberia
+            name = Divisao_Auxiliar_a_Espanha
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_EXTREMADURA
+                count = 14
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_line_infantry
+                state_region = s:STATE_ESTREMADURA
+                count = 7
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_dragoons
+                state_region = s:STATE_ESTREMADURA
+                count = 2
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_cannon_artillery
+                state_region = s:STATE_BEIRA
+                count = 1
+            }
+        }
+
+        create_military_formation = {
+            type = fleet
+            hq_region = sr:region_iberia
+            name = Marinha_Real_Portuguesa
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_man_o_war
+                state_region = s:STATE_ESTREMADURA
+                count = 2
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_frigate
+                state_region = s:STATE_ESTREMADURA
+                count = 1
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_man_o_war
+                state_region = s:STATE_BEIRA
+                count = 1
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_frigate
+                state_region = s:STATE_BEIRA
+                count = 2
+            }
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_frigate
+                state_region = s:STATE_AZORES
+                count = 1
+            }
+        }
+    }
+    c:LEO ?= {
+        create_military_formation = {
+            type = army
+            hq_region = sr:region_iberia
+
+            combat_unit = {
+                type = unit_type:combat_unit_type_irregular_infantry
+                state_region = s:STATE_LEON
+                count = 6
+            }
+        }
+    }
 }

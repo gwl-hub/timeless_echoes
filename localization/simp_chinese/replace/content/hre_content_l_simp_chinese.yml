@@ -2,6 +2,7 @@
 
  modifier_german_confederation: "德意志邦联"
  modifier_unstable_confederation: "脆弱的联盟"
+ modifier_united_liberal: "联合自由派"
  modifier_mutual_benefit_transactions: "互利的交易"
  modifier_holy_union: "神圣联盟"
  modifier_reorganization_alliance: "重整联盟"
@@ -16,6 +17,7 @@
  hre_events.1.f: "还记得查理曼的冬营吗？他的篝火能照亮半个欧洲的脸。而现在，我的宫廷里烧着银炭，却冷得需要披上三重貂皮。他们每次鞠躬时腰弯得越低，要求的更多权力的诉状就写得越长。诸侯们的觐见，都带着可笑的效忠条款——更多的权力更高的地位还有数以万计的补偿。"
  hre_events.1.a: "如果是这样的忠诚，那么不如亲手撕碎幻想？"
  hre_events.1.b: "死亡并不可怕，可怕的是失去所有希望"
+ hre_events.1.c: "姑且这样，稳定国家最重要"
  hre_national_secession_tt: "非神圣罗马帝国核心地区的民族将脱离帝国统治"
  hre_vassals_break_tt: "神圣罗马帝国的各诸侯国将脱离帝国统治"
 
@@ -55,12 +57,22 @@
  hre_events.4.b: "来自巴伐利亚的[SCOPE.sCharacter('bav_ruler_scope').GetFullName]"
  hre_events.4.c: "军队动手了，他们将终结一切"
 
- je_reform_confederation: "邦联的未来"
- je_reform_confederation_reason: "邦联的未来"
- je_reform_confederation_status_desc: "德意志邦联的未来阴云密布"
+ je_reform_confederation: "德意志邦联"
+ je_reform_confederation_reason: "1825年的法兰克福尽管在事实上确定了德意志邦联的边界，稳定了局势；但是，这实际上是一场瓜分的领土的分赃会议，在[concept_crown_war]中实力大增的那些德意志领主，趁机瓜分小邦国的土地。受到法国启蒙思想影响的知识分子，要求进行自由化改革，还有那些被无缘无故没收土地的小领主，要求归还领地，还有不满高额税收的佃农们...\n$TOOLTIP_DELIMITER$\n邦联议会权力对下面的影响实在是过于有限了，最多能辐射到首都周围，对于那些兵强马壮的领主，实在是无能为力！\n收紧权力无疑是十分困难的，不说改革法案能否被接受，单是提出来，那些保守的老顽固们都得吵上三天！局势已经容不得再犹豫了，再不做点什么，老鼠们怕是要啃食国家的梁柱了。"
+ reform_confederation_status_1_desc: "德意志邦联：改革未开始"
+ reform_confederation_status_2_desc: "德意志邦联：改革进行中"
+ reform_confederation_status_3_desc: "德意志邦联：邦联已解体"
+ reform_confederation_status_4_desc: "德意志邦联：改革已结束"
+ reform_confederation_1_button: "暂时稳定局势，进行改革"
+ reform_confederation_1_button_desc: "尝试接触#yellow 自由派#!，颁布一些利于国家的改革措施\n$TOOLTIP_DELIMITER$\n#italic 若不能在规定的一段时间内完成改革，可能会加剧国内动荡#!"
+ start_reform_confederation_tt: "#v 延缓国家崩溃速度#!，并开启改革日志"
+ reform_confederation_2_button: "将联合自由派的方针写进法律"
+ reform_confederation_2_button_desc: "现在的局势说明我们联合#yellow 自由派#!的做法无疑是正确，为了确保别人的非议，应当把[SCOPE.gsInterestGroup('ig_united_liberal').MakeScope.Var('amendment_united_liberal').GetAmendmentType.GetName]写进法律"
+ je_rc_modifier_tt: "[concept_journal_entry]#v $je_reform_confederation$#!没有修正:\n[GetStaticModifier('modifier_united_liberal').GetName|lore]\n[GetStaticModifier('modifier_united_liberal').GetDesc]"
+
 
  je_crystal_crown: "琉璃王冠"
- je_crystal_crown_reason: "辉煌的背后是难以言述的苦楚，这个看似新生却早已垂垂老矣的国家，它的主人头顶着光彩夺目的琉璃王冠，没人知道王冠下那个人更像一个表演马术的小丑，时刻小心翼翼，左支右绌地维护着头顶上的王冠，它害怕失去王冠，从而失去坐在那个位置上的理由。\n$TOOLTIP_DELIMITER$\n[ROOT.GetCountry.GetName]的皇帝陛下必须做出选择，革命或是改革，如果不想头颅出现在断头台上，[ROOT.GetCountry.GetRuler.GetFullName]最好答应他的臣民们一些要求，否则后果可能会让他后悔如此。"
+ je_crystal_crown_reason: "辉煌的背后是难以言述的苦楚，这个看似新生却早已垂垂老矣的国家，它的主人头顶着光彩夺目的琉璃王冠，没人知道王冠下那个人更像一个表演马术的小丑，时刻小心翼翼，左支右绌地维护着头顶上的王冠，它害怕失去王冠，从而失去坐在那个位置上的理由。\n$TOOLTIP_DELIMITER$\n[ROOT.GetCountry.GetName]的[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]必须做出选择，革命或是改革，如果不想头颅出现在断头台上，[ROOT.GetCountry.GetRuler.GetFullName]最好答应他的臣民们一些要求，否则后果可能会让他后悔如此。"
 
 
 

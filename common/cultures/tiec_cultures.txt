@@ -468,6 +468,7 @@ diris={#（Draco+Iris）
     heritage = heritage_han
     language = language_francophone
     traditions = { tradition_sinosphere }
+    name_format = last_first
     obsessions = {
         meat fruit
     }

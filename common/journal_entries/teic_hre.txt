@@ -8,10 +8,43 @@ je_reform_confederation = {
     possible = {}
 
     status_desc = {
-        desc = je_reform_confederation_status_desc
+        first_valid = {
+            triggered_desc = {
+                desc = reform_confederation_status_1_desc
+                trigger = {
+                    exists = c:HRE
+                    NOT = { exists = var:reform_confederation_var }
+                }
+            }
+            triggered_desc = {
+                desc = reform_confederation_status_2_desc
+                trigger = {
+                    exists = c:HRE
+                    exists = var:reform_confederation_var
+                    NOT = {
+                        has_variable = reform_confederation_end_var
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = reform_confederation_status_3_desc
+                trigger = {
+                    NOT = { exists = c:HRE }
+                }
+            }
+            triggered_desc = {
+                desc = reform_confederation_status_4_desc
+                trigger = {
+                    exists = c:HRE
+                    exists = var:reform_confederation_var
+                    has_variable = reform_confederation_end_var
+                }
+            }
+        }
     }
 
     scripted_button = reform_confederation_button_1
+    scripted_button = reform_confederation_button_2
 
     complete = {
         hidden_trigger = {
@@ -20,12 +53,20 @@ je_reform_confederation = {
     }
 
     immediate = {
-
+        random_possible_amendment_type = {
+            limit = {
+                type = amendment_united_liberal
+            }
+            save_scope_as = amendment_united_liberal
+        }
+        ig:ig_intelligentsia = {
+            save_scope_as = ig_united_liberal
+        }
     }
 
     fail = {
         hidden_trigger = {
-            always = no
+            has_global_variable = tiec_hre_union_var
         }
     }
 
@@ -33,7 +74,7 @@ je_reform_confederation = {
     }
 
     weight = 6000
-
+    can_deactivate = no
     should_be_pinned_by_default = yes
 }
 
@@ -58,7 +99,7 @@ je_crystal_crown = {
 
     }
 
-    scripted_button = reform_confederation_button_1
+    scripted_button = crystal_crown_button_1
 
     complete = {
         hidden_trigger = {

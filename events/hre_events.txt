@@ -29,6 +29,7 @@ hre_events.1 = {
     option = {
         name = hre_events.1.a
         default_option = yes
+        trigger = { NOT ={ has_variable = reform_confederation_var } }
         ai_chance = {
             base = 50
         }
@@ -44,6 +45,10 @@ hre_events.1 = {
         remove_modifier = modifier_german_confederation
         remove_modifier = modifier_unstable_confederation
         hidden_effect = {
+            set_variable = {
+                name = hre_disintegration_var
+                months = 3
+            }
             if = {
                 limit = { is_ai = no }
                 trigger_event = {
@@ -56,11 +61,16 @@ hre_events.1 = {
 
     option = {
         name = hre_events.1.b
+        trigger = { NOT ={ has_variable = reform_confederation_var } }
         ai_chance = {
             base = 50
         }
         remove_modifier = modifier_german_confederation
-        add_modifier = modifier_holy_union
+        add_modifier = {
+            name = modifier_holy_union
+            months = 30
+            is_decaying = yes
+        }
         hidden_effect = { abandon_foreign_tribes = yes }
         custom_tooltip = {
             text = hre_national_secession_tt
@@ -99,6 +109,7 @@ hre_events.1 = {
             identity = identity_trade_league
             principle = principle_market_unification_3
             principle = principle_defensive_cooperation_3
+            principle = principle_market_unification_2
         }
         hidden_effect = {
             c:HRE.power_bloc = {
@@ -132,6 +143,14 @@ hre_events.1 = {
                 }
             }
         }
+    }
+
+    option = {
+        name = hre_events.1.c
+        ai_chance = {
+            base = 0
+        }
+        trigger = { has_variable = reform_confederation_var }
     }
 }
 
@@ -353,6 +372,12 @@ hre_events.4 = {
 
     dlc = dlc_tiec
 
+    cancellation_trigger = {
+        NOT = {
+            has_law_or_variant = law_type:law_monarchy
+        }
+    }
+
     trigger = {
     }
 
@@ -394,7 +419,7 @@ hre_events.4 = {
             }
         }
         create_character = {
-            first_name = "Ludwig_I"
+            first_name = "Ludwig"
             last_name = "von_Wittelsbach"
             culture = cu:south_german
             birth_date = 1786.8.25

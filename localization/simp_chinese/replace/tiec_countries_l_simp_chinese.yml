@@ -101,6 +101,10 @@
  BEJ: "柏加联盟"
  BEJ_ADJ: "柏加"
 
+ #----非-洲----#
+ IBL: "伊比比奥兰"
+ IBL_ADJ: "伊比比奥兰"
+
 ##------------欧洲-修改---------##
  ANL: "安达卢斯"
  ANL_ADJ: "安达卢斯"
@@ -145,6 +149,10 @@
  ##------------动态名称-修改---------##
  dyn_c_hre_monarchy_atheist: "德意志帝国"
  dyn_c_hre_monarchy_atheist_adj: "德意志"
+ dyn_c_hre_theocracy: "神圣帝国"
+ dyn_c_hre_theocracy_adj: "帝国"
+ dyn_c_hre_theocracy_atheist: "金羊毛大骑士团"
+ dyn_c_hre_theocracy_atheist_adj: "金羊毛大骑士团"
  dyn_c_hre_republic: "德意志共和国"
  dyn_c_hre_republic_adj: "德意志"
  dyn_c_hre_communist: "斯巴达克同盟"
@@ -216,6 +224,18 @@
  dyn_c_mane_theocracy_adj: "$MANE_ADJ$"
  dyn_c_mane_council: "九州社会主义共和国联盟"
  dyn_c_mane_council_adj: "$MANE_ADJ$"
+ dyn_c_mane_1: "大明帝国"
+ dyn_c_mane_1_adj: "大明"
+ dyn_c_mane_2: "大汉帝国"
+ dyn_c_mane_2_adj: "大汉"
+ dyn_c_mane_3: "大元帝国"
+ dyn_c_mane_3_adj: "大元"
+ dyn_c_mane_4: "大唐帝国"
+ dyn_c_mane_4_adj: "大唐"
+ dyn_c_mane_5: "大辽帝国"
+ dyn_c_mane_5_adj: "大辽"
+ dyn_c_mane_6: "大金帝国"
+ dyn_c_mane_6_adj: "大金"
 
  dyn_c_roman_republic: "拉丁姆共和国"
 

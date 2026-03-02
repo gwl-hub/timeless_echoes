@@ -19,5 +19,6 @@ COUNTRIES = {
         activate_law = law_type:law_professional_army
         activate_law = law_type:law_censorship
 
+        add_modifier = modifier_krakow_treaty_2
     }
 }

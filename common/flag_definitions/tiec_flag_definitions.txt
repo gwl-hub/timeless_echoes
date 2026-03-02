@@ -236,7 +236,19 @@ TRY_REPLACE:HRE = {
 		priority = 10
 		trigger = {
 			coa_def_monarchy_flag_trigger = yes
-			has_global_variable = tiec_hre_union_var
+			scope:actor ?= { has_modifier = modifier_german_confederation }
+		}
+	}
+	flag_definition = {
+		coa = HRE_monchary
+		subject_canton = HRE_monchary
+		priority = 10
+		trigger = {
+			coa_def_monarchy_flag_trigger = yes
+			scope:actor ?= {
+				NOT = { has_modifier = modifier_german_confederation }
+				has_global_variable = tiec_hre_union_var
+			}
 		}
 	}
 	flag_definition = {
@@ -245,6 +257,29 @@ TRY_REPLACE:HRE = {
 		priority = 10
 		trigger = {
 			coa_def_republic_flag_trigger = yes
+		}
+	}
+	flag_definition = {
+		coa = HRE_theocracy
+		subject_canton = HRE_theocracy
+		priority = 10
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_law_or_variant = law_type:law_theocracy
+			}
+		}
+	}
+	flag_definition = {
+		coa = HRE_golden_fleece
+		subject_canton = HRE_golden_fleece
+		priority = 15
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_law_or_variant = law_type:law_theocracy
+				has_global_variable = tiec_hre_union_var
+			}
 		}
 	}
 	flag_definition = {

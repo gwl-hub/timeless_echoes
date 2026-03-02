@@ -95,7 +95,6 @@ byz_events.3 = {
         s:STATE_LIBYA = { add_claim = root }
         s:STATE_SINAI = { add_claim = root }
     }
-    }
 }
 byz_events.4 = {
     title = byz_events.4.t

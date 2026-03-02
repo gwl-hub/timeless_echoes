@@ -312,7 +312,7 @@ DEI = {
 
 	tier = principality
 
-	cultures = { dutch }
+	cultures = { portuguese }
 	capital = STATE_WEST_JAVA
 }
 

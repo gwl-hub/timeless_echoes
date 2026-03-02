@@ -1,0 +1,111 @@
+INJECT:assign_state_hub_dynamic_names = {
+    if = {
+        limit = {
+            region = sr:region_indonesia
+        }
+        tiec_assign_state_name_region_indonesia = yes
+    }
+}
+tiec_assign_state_name_region_indonesia  = {
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_LUZON ?= this
+            }
+        }
+        tiec_STATE_LUZON_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_VISAYAS ?= this
+            }
+        }
+        tiec_STATE_VISAYAS_state_name_assign = yes
+    }
+}
+#----###
+tiec_STATE_LUZON_state_name_assign = {
+    if = { # Han
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_mandarin
+                }
+            }
+        }
+
+        #set_state_name = STATE_LUZON_han
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_LUZON_city_han
+        }
+
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_LUZON_farm_han
+        }
+
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_LUZON_wood_han
+        }
+
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_LUZON_mine_han
+        }
+
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_LUZON_port_han
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+tiec_STATE_VISAYAS_state_name_assign = {
+    if = { # Han
+        limit = {
+            owner = {
+                any_primary_culture = {
+                    has_discrimination_trait = language_mandarin
+                }
+            }
+        }
+
+        #set_state_name = STATE_VISAYAS_han
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_VISAYAS_city_han
+        }
+
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_VISAYAS_farm_han
+        }
+
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_VISAYAS_wood_han
+        }
+
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_VISAYAS_mine_han
+        }
+
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_VISAYAS_port_han
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}

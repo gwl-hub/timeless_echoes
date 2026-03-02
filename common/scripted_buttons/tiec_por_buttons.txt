@@ -3,7 +3,7 @@ consolidation_of_the_spanish_crown_button = {
     desc = consolidation_of_the_spanish_crown_button_desc
 
     visible = {
-        c:LEO = {
+        c:LEO ?= {
             OR = {
                 is_subject_type = subject_type_personal_union
                 is_subject_type = subject_type_crown_land
@@ -42,7 +42,7 @@ consolidation_of_the_spanish_crown_button = {
     ai_chance = {
         value = 10
         if = {
-            limit = { # Will not annex players until their liberty desire is below 5.
+            limit = {
                 any_subject_or_below = {
                     is_subject_type = subject_type_crown_land
                     is_player = yes
@@ -175,11 +175,19 @@ collaboration_of_iberia_2_button = {
     desc = collaboration_of_iberia_2_button_desc
 
     visible = {
-        always = yes
+        c:CAS ?= { has_law_or_variant = law_type:law_theocracy }
+        hidden_trigger = {
+            NOT = { has_variable = collaboration_of_iberia_2_button_cooldown_var }
+        }
     }
 
     possible = {
-        relations:scope:pap_scope >= relations_threshold:amicable
+        trigger_if = {
+            limit = {
+                c:PAP ?= { has_law_or_variant = law_type:law_theocracy }
+            }
+            c:PAP ?= { relations:root >= relations_threshold:amicable }
+        }
         any_scope_treaty = {
             binds = scope:cas_scope
             any_scope_article = {
@@ -236,6 +244,12 @@ collaboration_of_iberia_2_button = {
                         add = -49
                     }
                 }
+            }
+        }
+        hidden_effect = {
+            set_variable = {
+                name = collaboration_of_iberia_2_button_cooldown_var
+                months = 12
             }
         }
     }

@@ -1,5 +1,6 @@
 rhe_accept_hre_claim = {
     type = country
+    group = "diplo_play_start_notification_group"
     texture = "gfx/interface/icons/notification_icons/interest.dds"
-    notification_type = feed
+    notification_type = toast
 }

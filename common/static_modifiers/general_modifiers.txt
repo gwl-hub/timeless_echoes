@@ -44,3 +44,9 @@ modifier_roma_order = {
 	power_bloc_trade_advantage_add = 500
 	country_military_wages_mult = -0.75
 }
+
+modifier_start_powerbloc = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_positive.dds"
+	power_bloc_cohesion_per_member_add = 100
+	country_leverage_resistance_mult = -0.8
+}

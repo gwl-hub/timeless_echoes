@@ -1,7 +1,7 @@
 {
     "name" : "TIMELESS_ECHOES",
 	"id" : "3259521827",
-    "version" : "6.0.14",
+    "version" : "6.0.15",
     "supported_game_version" : "1.12.4",
     "short_description": "",
     "tags": [],
@@ -26,6 +26,8 @@
             "common/geographic_regions",
             "common/themes",
             "common/cultures",
+            "common/parties",
+            "common/interest_groups",
             "common/strategic_regions",
             "map_data/state_regions"
         ]

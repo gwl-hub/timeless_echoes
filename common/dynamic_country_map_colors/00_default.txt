@@ -580,7 +580,7 @@ algeria_ait_abbas = {
 }
 
 hre_atheist = {
-	color = "sacrilegious_blue"
+	color = rgb { 123 135 156 }
 
 	possible = {
 		exists = c:HRE

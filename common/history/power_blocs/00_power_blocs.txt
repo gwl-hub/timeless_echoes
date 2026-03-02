@@ -4,10 +4,15 @@
             name = CROSS_UNION
             map_color = hsv { 0.588 0.609 0.522 }
 
-            founding_date = 1802.1.16 # Treaty of Paris (1783) comes into effect
+            founding_date = 1802.1.16
             identity = identity_sovereign_empire
             principle = principle_vassalization_3
-
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
         }
         if = {
             limit = {
@@ -24,8 +29,14 @@
             map_color = hsv { 0.969 0.609 0.522 }
 
             identity = identity_cultural
-            principle = principle_market_unification_1
-
+            principle = principle_freedom_of_movement_3
+            principle = principle_market_unification_2
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
         }
     }
     c:RUS ?= {
@@ -39,12 +50,107 @@
             principle = principle_vassalization_1
 
         }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
+        }
         if = {
             limit = {
                 has_dlc_feature = power_bloc_features
             }
             power_bloc = {
                 add_principle = principle_defensive_cooperation_1
+            }
+        }
+    }
+    c:POL ?= {
+        create_power_bloc = {
+            name = intermarium
+
+            map_color = rgb { 103 52 87 }
+
+            identity = identity_trade_league
+            principle = principle_internal_trade_3
+
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
+        }
+        if = {
+            limit = {
+                has_dlc_feature = power_bloc_features
+            }
+            power_bloc = {
+                add_principle = principle_defensive_cooperation_3
+                add_principle = principle_market_unification_2
+            }
+        }
+    }
+    c:MEX ?= {
+        create_power_bloc = {
+            name = EMPIRE_CONVENTION
+
+            map_color = rgb { 186 151 57 }
+
+            identity = identity_trade_league
+            principle = principle_external_trade_3
+
+            member = c:FRC
+            member = c:CSA
+
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
+        }
+        if = {
+            limit = {
+                has_dlc_feature = power_bloc_features
+            }
+            power_bloc = {
+                add_principle = principle_defensive_cooperation_3
+            }
+        }
+    }
+    c:USA ?= {
+        create_power_bloc = {
+            name = league_of_liberty
+
+            map_color = rgb { 57 141 186 }
+
+            identity = identity_trade_league
+            principle = principle_internal_trade_1
+
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
+            }
+        }
+    }
+    c:ANL ?= {
+        create_power_bloc = {
+            name = ALLAH_ABOVE_ALL
+
+            map_color = rgb { 64 101 49 }
+
+            identity = identity_ideological_union
+            principle = principle_divine_economics_3
+            principle = principle_ideological_truth_3
+
+        }
+        power_bloc = {
+            add_modifier = {
+                name = modifier_start_powerbloc
+                months = 360
             }
         }
     }

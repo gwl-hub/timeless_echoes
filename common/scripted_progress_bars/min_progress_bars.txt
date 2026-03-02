@@ -419,7 +419,7 @@ cn_pxk_progress_bar = {
 	min_value = 0
 	max_value = 100
 
-	default_green = yes
+	default_bad = yes
 
 	monthly_progress = {
 		subtract = {
@@ -449,7 +449,7 @@ cn_min_progress_bar = {
 	min_value = 0
 	max_value = 100
 
-	default_green = yes
+	default_bad = yes
 
 	monthly_progress = {
 		subtract = {
@@ -479,7 +479,7 @@ cn_mgl_progress_bar = {
 	min_value = 0
 	max_value = 100
 
-	default_green = yes
+	default_bad = yes
 
 	monthly_progress = {
 		subtract = {

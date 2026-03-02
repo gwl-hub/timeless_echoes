@@ -204,7 +204,7 @@ ITA = {
 
 	tier = empire
 
-	cultures = { north_italian south_italian }
+	cultures = { median_italian south_italian }
 	capital = STATE_LAZIO
 }
 
@@ -2380,7 +2380,7 @@ BIC = {
 	tier = principality
 	social_hierarchy = british_indian_caste_system
 
-	cultures = { british }
+	cultures = { portuguese }
 	capital = STATE_WEST_BENGAL
 }
 
@@ -3644,7 +3644,7 @@ SAV = {
 }
 
 RHE = {
-	color = rgb { 17 119 92 }
+	color = rgb { 75 128 94 }
 
 	country_type = recognized
 
@@ -3964,6 +3964,7 @@ HRE = {
 	country_type = recognized
 
 	tier = empire
+	religion = catholic
 
 	cultures = { north_german south_german czech rhine alemannic north_italian }
 	capital = STATE_FRANCONIA

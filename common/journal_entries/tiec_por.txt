@@ -135,8 +135,6 @@ je_collaboration_of_iberia = {
     group = je_group_crises
     icon = "gfx/interface/icons/alert_icons/active_peace_deal.dds"
 
-    scripted_progress_bar = control_eastern_crisis_bar
-
     modifiers_while_active = {
         modifier_struggle_or_submission
     }
@@ -182,7 +180,8 @@ je_collaboration_of_iberia = {
             }
         }
         trigger_else = {
-            owns_entire_state_region = STATE_CASTILE
+            owns_entire_state_region = STATE_NEW_CASTILE
+            owns_entire_state_region = STATE_OLD_CASTILE
         }
         custom_tooltip = {
             text = cat_ensure_independence_tt

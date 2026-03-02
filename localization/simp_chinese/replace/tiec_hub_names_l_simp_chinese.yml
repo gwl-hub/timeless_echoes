@@ -662,3 +662,17 @@
  #North Rhine - German
  STATE_NORTH_RHINE_german: "北莱茵"
  HUB_NAME_STATE_NORTH_RHINE_city_german: "亚琛"
+
+#--------------动态地名------------#
+ HUB_NAME_STATE_LUZON_city_han: "天"
+ HUB_NAME_STATE_LUZON_farm_han: "地"
+ HUB_NAME_STATE_LUZON_port_han: "日"
+ HUB_NAME_STATE_LUZON_mine_han: "玄"
+ HUB_NAME_STATE_LUZON_wood_han: "黄"
+
+ HUB_NAME_STATE_VISAYAS_city_han: "宇"
+ HUB_NAME_STATE_VISAYAS_farm_han: "宙"
+ HUB_NAME_STATE_VISAYAS_port_han: "月"
+ HUB_NAME_STATE_VISAYAS_mine_han: "洪"
+ HUB_NAME_STATE_VISAYAS_wood_han: "荒"
+

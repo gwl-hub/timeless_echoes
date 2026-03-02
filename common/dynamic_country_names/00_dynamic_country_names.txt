@@ -3476,10 +3476,7 @@ HRE = {
 		trigger = {
 			exists = scope:actor
 			scope:actor ?= {
-				OR = {
-					has_law = law_type:law_monarchy
-					has_law_or_variant = law_type:law_theocracy
-				}
+				has_law_or_variant = law_type:law_monarchy
 			}
 		}
 	}
@@ -3493,10 +3490,36 @@ HRE = {
 		trigger = {
 			exists = scope:actor
 			scope:actor ?= {
-				OR = {
-					has_law = law_type:law_monarchy
-					has_law_or_variant = law_type:law_theocracy
-				}
+				has_law_or_variant = law_type:law_monarchy
+				has_global_variable = tiec_hre_union_var
+			}
+		}
+	}
+	dynamic_country_name = {
+		name = dyn_c_hre_theocracy
+		adjective = dyn_c_hre_theocracy_adj
+
+		is_main_tag_only = yes
+		priority = 10
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_law_or_variant = law_type:law_theocracy
+			}
+		}
+	}
+	dynamic_country_name = {
+		name = dyn_c_hre_theocracy_atheist
+		adjective = dyn_c_hre_theocracy_atheist_adj
+
+		is_main_tag_only = yes
+		priority = 15
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_law_or_variant = law_type:law_theocracy
 				has_global_variable = tiec_hre_union_var
 			}
 		}

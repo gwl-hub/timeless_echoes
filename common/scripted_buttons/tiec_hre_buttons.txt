@@ -1,0 +1,73 @@
+reform_confederation_button_1 = {
+    name = "reform_confederation_1_button"
+    desc = "reform_confederation_1_button_desc"
+    visible = {
+        NOT = {
+            has_variable = reform_confederation_var
+            has_variable = hre_disintegration_var
+            has_global_variable = tiec_hre_union_var
+        }
+    }
+    ai_chance = {
+        value = 0
+    }
+    possible = {
+        hidden_trigger = { NOT = { has_variable = reform_confederation_var } }
+    }
+    effect = {
+        custom_tooltip = {
+            text = start_reform_confederation_tt
+            if = {
+                limit = { NOT = { has_variable = reform_confederation_var } }
+                set_variable = {
+                    name = reform_confederation_var
+                }
+            }
+            else = { remove_variable = reform_confederation_var }
+            remove_modifier = modifier_german_confederation
+            remove_modifier = modifier_unstable_confederation
+            add_modifier = {
+                name = modifier_german_confederation
+                months = 360
+                is_decaying = yes
+            }
+            je:je_reform_confederation = {
+                add_modifier = {
+                    name = modifier_united_liberal
+                    months = 60
+                    is_decaying = yes
+                }
+            }
+        }
+    }
+}
+
+reform_confederation_button_2 = {
+    name = "reform_confederation_2_button"
+    desc = "reform_confederation_2_button_desc"
+    visible = {
+        has_variable = reform_confederation_var
+        NOT = { has_variable = reform_confederation_law}
+    }
+    ai_chance = {
+        value = 0
+    }
+    possible = {
+        hidden_trigger = { NOT = { has_variable = reform_confederation_law } }
+        custom_tooltip = {
+            text = je_rc_modifier_tt
+            je:je_reform_confederation = {
+                save_temporary_scope_as = je_reform_confederation
+            }
+            je:je_reform_confederation = { NOT = { has_modifier = modifier_united_liberal } }
+        }
+    }
+    effect = {
+        active_law:lawgroup_distribution_of_power ?= {
+            add_amendment = {
+                type = amendment_united_liberal
+                sponsor = PREV.ig:ig_intelligentsia
+            }
+        }
+    }
+}
