@@ -228,6 +228,19 @@
 					is_pop_type = clerks
 				}
 			}
+			AND = {
+				exists = c:PXK
+				owner ?= c:PXK
+				OR = {
+					owner ?= {
+						has_modifier = modifer_fire_rise
+					}
+					is_pop_type = bureaucrats
+					is_pop_type = clerks
+					is_pop_type = clergymen
+					is_pop_type = aristocrats
+				}
+			}
 		}
 	}
 
@@ -400,6 +413,17 @@
 				value = pop_radical_fraction
 				divide = 4
 				add = 1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_modifier = modifer_fire_rise
+				}
+			}
+			add = {
+				desc = "POP_RADICALS"
+				value = 500
 			}
 		}
 	}

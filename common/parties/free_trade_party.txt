@@ -705,5 +705,22 @@ free_trade_party = {
 				desc = "from_two_party_system"
 			}
 		}
+		if = {
+			limit = {
+				owner = {
+					c:PXK ?= this
+					has_modifier = modifer_fire_rise
+				}
+				OR = {
+					is_interest_group_type = ig_industrialists
+					is_interest_group_type = ig_intelligentsia
+					is_interest_group_type = ig_petty_bourgeoisie
+				}
+			}
+			add = {
+				value = 100
+				desc = "tiec_break_control"
+			}
+		}
 	}
 }

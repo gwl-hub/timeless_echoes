@@ -130,3 +130,64 @@ je_crystal_crown = {
 }
 
 #下一个日志：星火燎原
+
+je_government_breakdown = {
+    icon = "gfx/interface/icons/alert_icons/bureaucracy_shortage.dds"
+
+    group = je_group_internal_affairs
+
+    is_shown_in_lobby = {
+        c:HRE = THIS
+    }
+    is_shown_when_inactive = {
+        bureaucracy > 0
+        country_is_in_holy_roma_empire = yes
+    }
+    possible = {
+        country_is_in_holy_roma_empire = yes
+    }
+
+    on_monthly_pulse = {
+        effect = {
+            if = {
+                limit = {
+                    bureaucracy > 0
+                }
+                change_variable = {
+                    name = government_breakdown_var
+                    add = 1
+                }
+            }
+        }
+    }
+
+    complete = {
+        scope:journal_entry = { is_goal_complete = yes }
+        custom_tooltip = {
+            text = save_government_breakdown_tt
+            bureaucracy > 0
+        }
+        is_at_war = no
+    }
+
+    on_complete = {
+        remove_variable = government_breakdown_var
+        trigger_event = {
+            id = hre_events.6
+        }
+    }
+
+    current_value = {
+        value = root.var:government_breakdown_var
+    }
+
+    goal_add_value = {
+        add = 60
+    }
+
+    progressbar = yes
+    display_progressbar_as_months = yes
+
+    weight = 10000
+    should_be_pinned_by_default = yes
+}

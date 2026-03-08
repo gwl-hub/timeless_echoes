@@ -423,19 +423,17 @@ cn_pxk_progress_bar = {
 
 	monthly_progress = {
 		subtract = {
-			desc = "infamy"
-			if = {
-				limit = {
-					exists = c:PXK
-					c:PXK.infamy > 0
-				}
-				value = {
-					value = 10
-					multiply = c:PXK.infamy
-					divide = 33
-					max = 50
-				}
-			}
+			desc = "natural_decrease_tt"
+			value = 0.01
+			multiply = c:PXK.prestige
+		}
+		subtract = {
+			desc = "progerss_infamy_tt"
+			value = pxk_order_value_infamy
+		}
+		subtract = {
+			desc = "progerss_army_tt"
+			value = pxk_order_value_army
 		}
 	}
 	yearly_progress = {
@@ -445,27 +443,25 @@ cn_min_progress_bar = {
 	name = "cn_min_progress_bar"
 	desc = "cn_min_progress_bar_desc"
 
-	start_value = 100
+	start_value = 500
 	min_value = 0
-	max_value = 100
+	max_value = 500
 
 	default_bad = yes
 
 	monthly_progress = {
 		subtract = {
-			desc = "infamy"
-			if = {
-				limit = {
-					exists = c:MIN
-					c:MIN.infamy > 0
-				}
-				value = {
-					value = 10
-					multiply = c:MIN.infamy
-					divide = 33
-					max = 50
-				}
-			}
+			desc = "natural_decrease_tt"
+			value = 0.01
+			multiply = c:MIN.prestige
+		}
+		subtract = {
+			desc = "progerss_infamy_tt"
+			value = min_order_value_infamy
+		}
+		subtract = {
+			desc = "progerss_army_tt"
+			value = min_order_value_army
 		}
 	}
 	yearly_progress = {
@@ -483,19 +479,17 @@ cn_mgl_progress_bar = {
 
 	monthly_progress = {
 		subtract = {
-			desc = "infamy"
-			if = {
-				limit = {
-					exists = c:MGL
-					c:MGL.infamy > 0
-				}
-				value = {
-					value = 10
-					multiply = c:MGL.infamy
-					divide = 33
-					max = 50
-				}
-			}
+			desc = "natural_decrease_tt"
+			value = 0.002
+			multiply = c:MGL.prestige
+		}
+		subtract = {
+			desc = "progerss_infamy_tt"
+			value = mgl_order_value_infamy
+		}
+		subtract = {
+			desc = "progerss_army_tt"
+			value = mgl_order_value_army
 		}
 	}
 	yearly_progress = {

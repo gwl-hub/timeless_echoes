@@ -1,0 +1,52 @@
+pxk_order_value_infamy = {
+    value = 0
+    add = {
+        min = 0.01
+        value = c:PXK.infamy
+        divide = 50
+        max = 2
+    }
+}
+min_order_value_infamy = {
+    value = 0
+    add = {
+        min = 0.01
+        value = c:MIN.infamy
+        divide = 50
+        max = 2
+    }
+}
+mgl_order_value_infamy = {
+    value = 0
+    add = {
+        min = 0.01
+        value = c:MIN.infamy
+        divide = 50
+        max = 2
+    }
+}
+
+pxk_order_value_army = {
+    value = c:PXK.army_size
+    min = 1
+    divide = 20
+    divide = c:PXK.num_generals
+    min = 0
+    max = 1
+}
+min_order_value_army = {
+    value = c:MIN.army_size
+    min = 1
+    divide = 20
+    divide = c:MIN.num_generals
+    min = 0
+    max = 1
+}
+mgl_order_value_army = {
+    value = c:MGL.army_size
+    min = 1
+    divide = 20
+    divide = c:MGL.num_generals
+    min = 0
+    max = 1
+}

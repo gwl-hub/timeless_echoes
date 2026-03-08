@@ -86,7 +86,7 @@ je_chinese_order = {
     scripted_button = je_chinese_order_button
     scripted_button = pap_pxk_union_button
     modifiers_while_active = {
-        modifer_chinese_order_1
+        #modifer_chinese_order_1
     }
     weight = 1500
     should_be_pinned_by_default = yes
@@ -116,6 +116,14 @@ je_chinese_order = {
         }
     }
     on_fail = {
+        hidden_effect = {
+            every_country = {
+                limit = {
+                    has_modifier = modifer_chinese_order_1
+                }
+                remove_modifier = modifer_chinese_order_1
+            }
+        }
         if = {
             limit = {
                 scope:journal_entry = {
@@ -314,9 +322,7 @@ je_chinese_order = {
         effect = {
             if = {
                 limit ={
-                    je:je_chinese_order = {
-                        NOT = { has_modifier = modifer_chinese_order_1 }
-                    }
+                    NOT = { has_modifier = modifer_chinese_order_1
                     NOT = { has_variable = tiec_remove_order }
                 }
                 set_variable = tiec_remove_order

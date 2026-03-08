@@ -3,3 +3,16 @@ country_is_in_iberia = {
         region = sr:region_iberia
     }
 }
+country_is_in_holy_roma_empire = {
+    OR = {
+        country_has_primary_culture = cu:south_german
+        country_has_primary_culture = cu:north_german
+        country_has_primary_culture = cu:czech
+        country_has_primary_culture = cu:rhine
+        country_has_primary_culture = cu:alemannic
+        country_has_primary_culture = cu:north_italian
+    }
+    capital = {
+        is_in_geographic_region = geographic_region_holy_roma_empire
+    }
+}

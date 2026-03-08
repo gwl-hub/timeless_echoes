@@ -9,9 +9,9 @@ CHARACTERS = {
             culture = pwun
             birth_date = 1802.7.14
             interest_group = ig_armed_forces
-            ideology = ideology_stratocratic
+            ideology = ideology_jingoist_leader
             traits = {
-                rme_augustus
+                #rme_augustus
                 pious
             }
         }

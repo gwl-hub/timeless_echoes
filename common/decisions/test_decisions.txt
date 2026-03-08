@@ -1,0 +1,36 @@
+test_decision_1 = {
+    is_shown = {
+        is_ai = no
+        always = no
+    }
+
+    possible = {
+        #is_ai = no
+        always = no
+        #var:tiec_ig_weight > 1
+    }
+
+    when_taken = {
+        ordered_interest_group = {
+            limit = { is_in_government = yes }
+            order_by = ig_clout
+            position = 0
+            check_range_bounds = no
+            save_scope_as = test_ruler_ig
+            ROOT = {
+                set_variable = { name = tiec_ig_weight value = prev.ig_clout }
+            }
+        }
+        change_variable = {
+            name = tiec_ig_weight
+            multiply = 10000
+        }
+        ruler = {
+            set_interest_group = scope:test_ruler_ig
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}

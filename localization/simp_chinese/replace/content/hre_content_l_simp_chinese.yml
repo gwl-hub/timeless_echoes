@@ -9,6 +9,8 @@
  modifier_holy_union_member: "神圣同盟成员国"
  modifier_military_coup: "护国军政变"
  modifier_coalition_of_compromise: "妥协的结局"
+ modifier_national_cohesion: "凝聚国家"
+ modifier_connect_country: "链接全国"
 
  ig_patriotic_army: "护国军"
 
@@ -74,6 +76,17 @@
  je_crystal_crown: "琉璃王冠"
  je_crystal_crown_reason: "辉煌的背后是难以言述的苦楚，这个看似新生却早已垂垂老矣的国家，它的主人头顶着光彩夺目的琉璃王冠，没人知道王冠下那个人更像一个表演马术的小丑，时刻小心翼翼，左支右绌地维护着头顶上的王冠，它害怕失去王冠，从而失去坐在那个位置上的理由。\n$TOOLTIP_DELIMITER$\n[ROOT.GetCountry.GetName]的[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]必须做出选择，革命或是改革，如果不想头颅出现在断头台上，[ROOT.GetCountry.GetRuler.GetFullName]最好答应他的臣民们一些要求，否则后果可能会让他后悔如此。"
 
+ je_government_breakdown: "行政崩溃"
+ je_government_breakdown_reason: "国家的行政能力因为多种因素已然崩溃，崩溃的影响严重影响到了国家稳定和税收，这得解决。"
+ je_government_breakdown_goal: "以下条件必须满足5年（可以中断）："
+ save_government_breakdown_tt: "[ROOT.GetCountry.GetName]的[concept_bureaucracy]大于0"
+ je_government_breakdown_lobby: "崩溃的行政能力严重影响了国家运转的能力，还要在稳定局势的同时，警惕那些旧时代臭虫反扑。"
+
+ hre_events.6.t: "行政能力恢复"
+ hre_events.6.d: "[ROOT.GetCountry.GetName]的行政能力恢复"
+ hre_events.6.f: "还好，一切如愿以偿，从东边到西边，毫无疑问我们掌控了我们应当能掌握的一切，国家的触手控制着一切"
+ hre_events.6.a: "行政能力的恢复，有利于加强对地方的控制力"
+ hre_events.6.b: "恢复的政局更加利于国家经济发展"
 
 
 

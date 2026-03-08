@@ -1,0 +1,29 @@
+CHARACTERS = {
+    c:ETR ?= {
+        create_character = {
+            first_name = Giuseppe
+            last_name = Garibaldi
+            historical = yes
+            culture = cu:north_italian
+            religion = rel:catholic
+            interest_group = ig_armed_forces
+            is_agitator = no
+            ig_leader = yes
+            female = no
+            noble = yes
+            birth_date = 1807.7.4
+            dna = dna_giuseppe_garibaldi
+            ideology = ideology_reformer
+            traits = {
+                brave
+                basic_offensive_planner
+            }
+            on_created = {
+                set_global_variable = garibaldi_is_alive_global_var
+            }
+        }
+        create_character = {
+            template = agitator_giuseppe_mazzini
+        }
+    }
+}

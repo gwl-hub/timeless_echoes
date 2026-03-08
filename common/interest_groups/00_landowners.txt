@@ -537,6 +537,17 @@
 				add = 1
 			}
 		}
+		if = {
+			limit = {
+				owner = {
+					has_modifier = modifer_fire_rise
+				}
+			}
+			add = {
+				desc = "POP_RADICALS"
+				value = -500
+			}
+		}
 	}
 
 	monarch_weight = {

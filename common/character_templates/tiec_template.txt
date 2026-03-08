@@ -8,7 +8,7 @@ agv_queen_eilidh_template = {
     noble = yes
     birth_date = 1810.2.16
     dna = dna_queen_victoria
-    culture = cu:british
+    culture = cu:french
     interest_group = ig_industrialists
     ideology = ideology_market_liberal
     traits = {
@@ -17,7 +17,7 @@ agv_queen_eilidh_template = {
 }
 
 #意大利邦联（伊特鲁里亚）
-garibaldi_character_template = {
+TRY_REPLACE:garibaldi_character_template = {
 	first_name = Giuseppe
 	last_name = Garibaldi
 	historical = yes
@@ -40,7 +40,7 @@ garibaldi_character_template = {
 	}
 }
 
-agitator_giuseppe_mazzini = {
+TRY_REPLACE:agitator_giuseppe_mazzini = {
 	first_name = Giuseppe
 	last_name = Mazzini
 	historical = yes

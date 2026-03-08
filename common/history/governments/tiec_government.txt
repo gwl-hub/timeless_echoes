@@ -1,0 +1,8 @@
+GOVERNMENT = {
+    c:PXK ?= {
+        py:free_trade_party ?= {
+            set_ruling_party = yes
+            add_momentum = 2.5
+        }
+    }
+}

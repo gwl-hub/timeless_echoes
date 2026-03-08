@@ -4,10 +4,6 @@
 			template = agv_queen_eilidh_template
 		}
 
-		#create_character = {
-		#	template = gbr_queen_victoria_template
-		#}
-
 		create_character = {
 			first_name = William
 			last_name = Lamb
@@ -140,39 +136,6 @@
 			}
 			#Not known for diplomacy
 		}
-
-		#		create_character = {
-		#			is_general = yes
-		#			first_name = John_Fox
-		#			last_name = Burgoyne
-		#			age = 54
-		#			traits = {
-		#		#		trench_designer
-		#			}
-		#
-		#		}
-		#
-		#		create_character = {
-		#			is_general = yes
-		#			first_name = FitzRoy
-		#			last_name = Somerset
-		#			age = 48
-		#			traits = {
-		#
-		#			}
-		#  		#Lost an arm in battle
-		#		}
-		#
-		#		create_character = {
-		#			is_general = yes
-		#			first_name = Sir_George
-		#			last_name = Brown
-		#			age = 46
-		#			traits = {
-		#				meticulous
-		#			}
-		#
-		#		}
 
 		create_character = { # GBR, Admiral
 			is_admiral = yes
