@@ -1,0 +1,37 @@
+﻿gov_theocratic_feudalism = {
+	transfer_of_power = dictatorial
+
+	male_ruler = "RULER_TITLE_PRINCE_BISHOP"
+	female_ruler = "" # Empty on purpose
+
+	possible = {
+		has_law = law_type:law_theocratic_feudalism
+	}
+
+	on_government_type_change = {
+		change_to_dictatorial = yes
+	}
+	on_post_government_type_change = {
+		post_change_to_dictatorial = yes
+	}
+}
+
+gov_knights_nation = {
+	transfer_of_power = dictatorial
+
+	male_ruler = "RULER_TITLE_GRAND_MASTER"
+	female_ruler = "" # Empty on purpose
+
+	possible = {
+		has_law = law_type:law_knightage
+		exists = c:CAS
+		c:CAS = ROOT
+	}
+
+	on_government_type_change = {
+		change_to_dictatorial = yes
+	}
+	on_post_government_type_change = {
+		post_change_to_dictatorial = yes
+	}
+}

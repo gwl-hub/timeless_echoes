@@ -9,3 +9,14 @@
  gov_order_state: "护国主秩序国"
  gov_order_state_desc: "这种[concept_government_type]下，权力属于[Concept('concept_ruler','$PROTECTOR_OF_THE_REALM$')]。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
  PROTECTOR_OF_THE_REALM: "护国主"
+
+ gov_economic_republic: "商业共和国"
+ gov_economic_republic_desc: "这种[concept_government_type]下，国家由[Concept('concept_ruler','$RULER_TITLE_VICEROY$')]统治。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+
+ gov_theocratic_feudalism: "采邑主教区"
+ gov_theocratic_feudalism_desc: "这种[concept_government_type]下，[Concept('concept_ruler','$RULER_TITLE_PRINCE_BISHOP$')]对领地行使世俗和宗教权力。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+
+ gov_knights_nation: "骑士团"
+ gov_knights_nation_desc: "这种[concept_government_type]下，[Concept('concept_ruler','$RULER_TITLE_GRAND_MASTER$')]对领地行使世俗和宗教权力。\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+ RULER_TITLE_GRAND_MASTER: "大团长"
+

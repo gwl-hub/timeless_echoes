@@ -446,12 +446,12 @@ STATES = {
 	s:STATE_ORLEANS = {
 		create_state = {
 			country = c:FRA
-			owned_provinces = { x47B641 x50CE72 x6E4717 x886277 x90A0C0 x90E000 xD8BA95 xE13BC2 xE3E249 xF0E39E xF522D9 }
+			owned_provinces = { x47B641 x50CE72 x886277 x90A0C0 x90E000 xD8BA95 xE13BC2 xE3E249 xF0E39E xF522D9 }
 		}
 		create_state = {
 			country = c:OCC
 			owned_provinces = {
-				x14F855 xE7B296
+				x14F855 xE7B296 x6E4717
 			}
 		}
 

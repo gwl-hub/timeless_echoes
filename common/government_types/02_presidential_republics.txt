@@ -20,6 +20,25 @@ gov_order_state = {
     }
 }
 
+gov_economic_republic = {
+    transfer_of_power = hereditary
+    new_leader_on_reform_government = no
+
+    male_ruler = "RULER_TITLE_VICEROY"
+    female_ruler = "RULER_TITLE_VICEROY"
+
+    #male_heir = ""
+    #female_heir = ""
+
+    possible = {
+        has_law = law_type:law_economic_republic
+    }
+
+    on_government_type_change = {
+        change_to_presidential_elective = yes
+    }
+}
+
 gov_francocracia = {
     transfer_of_power = hereditary
     new_leader_on_reform_government = no

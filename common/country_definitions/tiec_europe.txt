@@ -174,6 +174,17 @@ TRG = {
     capital = STATE_THURINGEN
 }
 
+TLS = {
+    color = rgb { 158 189 198 }
+
+    country_type = recognized
+
+    tier = principality
+
+    cultures = { occitan }
+    capital = STATE_LANGUEDOC
+}
+
 RME = {
     color = rgb{ 63  0  7 }
     country_type = recognized

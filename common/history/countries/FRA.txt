@@ -46,6 +46,23 @@
 		add_modifier = {
 			name = modifier_haitian_independence_payments_4
 		}
+
+		add_modifier = {#战争创伤
+			name = modifier_agv_1
+			months = -1
+		}
+		add_modifier = {#王国内部不和
+			name = modifier_agv_2
+			months = -1
+		}
+		add_modifier = {#拿破仑的政治遗产
+			name = modifier_agv_3
+			months = 120
+		}
+		add_modifier = {#革命党人作乱
+			name = modifier_agv_4
+			months = -1
+		}
 		
 		add_company = company_type:company_dmc
 		company:company_dmc = {

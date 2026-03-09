@@ -1,0 +1,64 @@
+namespace = occ_events
+
+occ_events.1= { # Hungarian Revolution Triumphant
+    type = country_event
+    placement = ROOT
+
+    title = occ_events.1.t
+    desc = occ_events.1.d
+    flavor = occ_events.1.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    dlc = dlc_tiec
+
+    trigger = {
+    }
+
+    immediate = {
+        create_country = {
+            tag = TLS
+            origin = root
+            province = p:xECF077
+            on_created = {
+                s:STATE_GUYENNE = {
+                    set_owner_of_provinces = {
+                        country = prev
+                        provinces = {
+                            x061121 x106080 x30E000 x7BCDC4 xA2BBE9 xAF89BC xF3D359
+                        }
+                    }
+                }
+                s:STATE_LANGUEDOC = {
+                    set_owner_of_provinces = {
+                        country = prev
+                        provinces = {
+                            x106040 x1727F7 x306080 x5615DD x906080 xB0E000 xBBB6AD xCF9FBF xF0C060
+                        }
+                    }
+                }
+                s:STATE_AUVERGNE_LIMOUSIN = {
+                    set_owner_of_provinces = {
+                        country = prev
+                        provinces = {
+                            xABE045 x70C060
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    option = {
+        name = occ_events.1.a
+        default_option = yes
+    }
+}

@@ -1,0 +1,39 @@
+modifier_agv_1 = {#战争创伤
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
+    building_training_rate_mult = -0.2
+    character_advancement_speed_mult = -0.15
+    character_supply_route_cost_mult = 0.05
+}
+
+modifier_agv_2 = {#王国内部不和
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+    country_tax_income_add = -10000
+    country_revolution_progress_mult = 0.5
+    country_legitimacy_base_add = -5
+}
+
+modifier_agv_3 = {#拿破仑的政治遗产
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+    country_legitimacy_base_add = 10
+    country_prestige_add = 50
+}
+
+modifier_agv_4 = {#革命党人作乱
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
+    interest_group_ig_intelligentsia_pol_str_mult = 0.25
+    country_legitimacy_base_add = -5
+    country_law_enactment_stall_mult = 0.05
+    country_law_enactment_time_mult = 0.1
+}
+
+modifier_agv_5 = {#动乱频发
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
+    country_diplomatic_play_maneuvers_add = -100
+}
+
+modifier_treaty_of_lens = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_influence_negative.dds
+    country_disallow_aggressive_plays_bool = yes
+    country_forbid_monopoly_bool = yes
+    country_disable_nationalization_bool = yes
+}

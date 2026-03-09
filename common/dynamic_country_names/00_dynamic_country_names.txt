@@ -3398,6 +3398,20 @@ ALD = {
 
 FRA = {
 	dynamic_country_name = {
+		name = dyn_c_french_crown
+		adjective = FRA
+
+		is_main_tag_only = yes
+		priority = 5
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_law_or_variant = law_type:law_monarchy
+			}
+		}
+	}
+	dynamic_country_name = {
 		name = dyn_c_french_empire
 		adjective = dyn_c_french_empire_adj
 

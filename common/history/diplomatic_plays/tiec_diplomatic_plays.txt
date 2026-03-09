@@ -1,0 +1,38 @@
+DIPLOMATIC_PLAYS = {
+    c:FRA ?= {
+        create_diplomatic_play = {
+            name = first_crown_war
+
+            target_state = c:ENG.capital
+
+            war = yes
+            annex_as_civil_war = yes
+
+            type = dp_revolution
+            add_target_backers = {
+                c:OCC
+                c:BRI
+            }
+            add_war_goal = {
+                holder = c:FRA
+                type = annex_country
+                target_country = c:BRI
+            }
+            add_war_goal = {
+                holder = c:FRA
+                type = annex_country
+                target_country = c:OCC
+            }
+            add_war_goal = {
+                holder = c:BRI
+                type = humiliation
+                target_country = c:FRA
+            }
+            add_war_goal = {
+                holder = c:OCC
+                type = humiliation
+                target_country = c:FRA
+            }
+        }
+    }
+}

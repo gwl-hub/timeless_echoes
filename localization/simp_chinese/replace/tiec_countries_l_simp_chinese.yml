@@ -31,6 +31,8 @@
  NOV_ADJ: "诺夫哥罗德"
  RME: "罗马"
  RME_ADJ: "罗马"
+ TLS: "图卢兹"
+ TLS_ADJ: "图卢兹"
  WFK: "西法兰克"
  WFK_ADJ: "西法兰克"
  WRE: "拉丁"
@@ -240,3 +242,5 @@
  dyn_c_roman_republic: "拉丁姆共和国"
 
  dyn_c_tbi_border_region: "图姆巴边区"
+
+ dyn_c_french_crown: "法兰西王冠"
