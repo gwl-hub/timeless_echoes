@@ -52,19 +52,19 @@ mgl_order_value_army = {
 }
 
 #替换&添加
-INJECT:battle_victory_score = {
-    if = {
-        limit = {
-            province = {
-                owner = {
-                    is_involved_in_journal_entry = je_war_of_the_crown
-                    has_global_variable = tiec_war_skirmish_phase
-                }
-            }
-        }
-        max = {
-            value = 0
-            desc = "CARLIST_WAR_TEST_OCCUPATION_SCORE"
-        }
-    }
-}
+#INJECT:battle_victory_score = {
+#    if = {
+#        limit = {
+#            province = {
+#                owner = {
+#                    has_journal_entry = je_war_of_the_crown
+#                    has_global_variable = tiec_war_skirmish_phase
+#                }
+#            }
+#        }
+#        max = {
+#            value = 0
+#            desc = "CARLIST_WAR_TEST_OCCUPATION_SCORE"
+#        }
+#    }
+#}

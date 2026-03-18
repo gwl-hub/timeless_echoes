@@ -1,4 +1,6 @@
 ﻿l_simp_chinese:
+ #value
+ ARN_CROWN: "阿拉贡王冠"
 
  concept_border_region: "边区"
  border_region: "边区"

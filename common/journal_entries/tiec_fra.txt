@@ -61,6 +61,7 @@ je_war_of_the_crown = {
 
     immediate_all_involved = {
         set_variable = coup_immunity #免受革命
+        set_immune_to_revolutions = yes
     }
 
     status_desc = {

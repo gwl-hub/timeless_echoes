@@ -21,6 +21,8 @@
  ##------------欧洲-新增---------##
  CARE: "法兰克"
  CARE_ADJ: "法兰克"
+ AQU: "阿基坦"
+ AQU_ADJ: "阿基坦"
  ETR: "伊特鲁里亚"
  ETR_ADJ: "伊特鲁里亚"
  EFK: "东法兰克"
@@ -208,7 +210,7 @@
  dyn_c_byz_empire: "东罗马帝国"
  dyn_c_byz_empire_adj: "拜占庭"
 
- dyn_c_confederate_state_of_america: "阿巴拉契亚共和国"
+ dyn_c_confederate_state_of_america: "阿卡迪亚共和国" #阿巴拉契亚共和国
  dyn_c_confederated_sovereigns_of_america: "亚美利戈君主国"
  dyn_c_communist_states_of_america: "自由公社"
  dyn_c_confederate_synods_of_america: "大陆主教团"

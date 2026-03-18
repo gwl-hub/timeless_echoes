@@ -46,13 +46,15 @@ je_East-West_Church = {
 
     complete = {
         any_country = {
-            OR = {
-                country_has_state_religion = rel:orthodox
-                country_has_state_religion = rel:catholic
+            hidden_trigger = {
+                OR = {
+                    country_has_state_religion = rel:orthodox
+                    country_has_state_religion = rel:catholic
+                }
             }
             OR = {
                 country_or_subject_owns_entire_state_region = STATE_EASTERN_THRACE
-                owns_entire_state_region = STATE_LAZIO
+                country_or_subject_owns_entire_state_region = STATE_LAZIO
             }
             calc_true_if = {
                 amount >= 2

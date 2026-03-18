@@ -38,6 +38,9 @@
 		ig:ig_intelligentsia = {
 			add_ruling_interest_group = yes
 		}
+		add_journal_entry = {
+			type = je_giant_downfall
+		}
 
 		add_modifier = modifier_four_class_system
 		add_modifier = modifier_celestial_empire

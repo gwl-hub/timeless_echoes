@@ -1,3 +1,15 @@
+AQU = {
+    color = rgb { 110 46 37 }
+
+    country_type = recognized
+
+    tier = kingdom
+
+    cultures = { occitan }
+
+    capital = STATE_AQUITAINE
+}
+
 ETR = {
     color = rgb { 79 69 108 }
 

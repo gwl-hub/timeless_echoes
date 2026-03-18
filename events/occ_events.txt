@@ -60,5 +60,6 @@ occ_events.1= { # Hungarian Revolution Triumphant
     option = {
         name = occ_events.1.a
         default_option = yes
+        change_tag = AQU
     }
 }

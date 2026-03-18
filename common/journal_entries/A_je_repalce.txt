@@ -328,3 +328,78 @@ REPLACE:je_confederation_of_the_rhine = {
 
     weight = 100
 }
+
+#01_french_monarchism.txt
+REPLACE:je_divided_monarchists = {}
+
+#01_algeria.txt
+REPLACE:je_conquest_of_algeria = {
+    icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+
+    group = je_group_france_expansion
+
+    is_shown_in_lobby = {
+        #has_dlc_feature = voice_of_the_people_content #France DLC
+        #c:FRA = THIS
+    }
+
+    complete = {
+        country_or_subject_owns_entire_state_region = STATE_ORAN
+        country_or_subject_owns_entire_state_region = STATE_ALGIERS
+        country_or_subject_owns_entire_state_region = STATE_CONSTANTINE
+        trigger_if = {
+            limit = {
+                exists = c:TUG
+            }
+            c:TUG ?= {
+                OR = {
+                    is_country_alive = no
+                    is_subject_of = root
+                }
+            }
+        }
+    }
+
+    on_complete = {
+        custom_tooltip = je_conquest_of_algeria_tt
+        trigger_event = algeria_events.1
+        show_as_tooltip = {
+            every_scope_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_ORAN
+                        state_region = s:STATE_ALGIERS
+                        state_region = s:STATE_CONSTANTINE
+                    }
+                }
+                add_modifier = {
+                    name = crushed_algerian_resistance
+                    days = very_long_modifier_time
+                }
+            }
+        }
+    }
+
+    fail = {
+        NOT = { has_state_in_state_region = STATE_ORAN }
+        NOT = { has_state_in_state_region = STATE_ALGIERS }
+        NOT = { has_state_in_state_region = STATE_CONSTANTINE }
+    }
+
+    on_fail = {
+        trigger_event = algeria_events.3
+    }
+
+    on_monthly_pulse = {
+        random_events = {
+            90 = 0
+            10 = algeria_events.5 # Raid Event
+        }
+    }
+
+    transferable = no
+
+    should_be_pinned_by_default = yes
+
+    weight = 5000
+}

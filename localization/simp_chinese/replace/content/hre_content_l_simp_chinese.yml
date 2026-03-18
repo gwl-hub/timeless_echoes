@@ -22,6 +22,9 @@
  hre_events.1.c: "姑且这样，稳定国家最重要"
  hre_national_secession_tt: "非神圣罗马帝国核心地区的民族将脱离帝国统治"
  hre_vassals_break_tt: "神圣罗马帝国的各诸侯国将脱离帝国统治"
+ not_hre_reform_tt: "[ROOT.GetCountry.GetName]没有开启改革"
+ start_hre_reform_tt: "[ROOT.GetCountry.GetName]已经开启改革"
+ start_hre_reform_tt1: "[ROOT.GetCountry.GetName]开启改革事务"
 
  hre_events.2.t: "德意志领土归属"
  hre_events.2.d: "德意志邦联希望我们归还德意志邦联的地区"

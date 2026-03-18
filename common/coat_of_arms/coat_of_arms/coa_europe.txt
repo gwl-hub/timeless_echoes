@@ -809,24 +809,6 @@ SCA = {
     }
 }
 
-#永暮
-FIN = {
-    pattern = "pattern_solid.tga"
-    color1 = "white"
-    color2 = "blue"
-
-    colored_emblem = {
-        texture = "ce_waves_latvia.dds"
-        color1 = blue
-        color2 = blue_light
-    }
-    colored_emblem = {
-        texture = "ce_viking_raven_01.dds"
-        color1 = black
-        instance = { scale = { 0.66 0.7 } position = { 0.35 0.35 } }
-    }
-}
-
 #阿斯加德
 DEN = {
     pattern = "pattern_solid.tga"
@@ -2129,5 +2111,65 @@ FRA_communist_canton = {
         color1 = color2
         color2 = color2
         instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+    }
+}
+
+#图卢兹
+TLS = { # Toulouse
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_cross_occitan.dds"
+        color1 = color2
+        color2 = color2
+        instance = { position = { 0.5 0.5 } scale = { @[2/3] @[1] } }
+    }
+}
+
+#阿基坦
+AQU = {
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "yellow"
+    color3 = "blue_secondary"
+
+    colored_emblem = {
+        texture = "ce_lion_passant_guardant_wide.dds"
+        color1 = color2
+        color2 = color3
+        color3 = color1
+        instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+    }
+}
+
+#波西米亚调整
+BOH = { # Bohemia
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "white"
+    color3 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_lion_queue_forchee_crowned_wide.dds"
+        color1 = color2
+        color2 = color3
+        color3 = color3
+        instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+    }
+}
+BOH_hussite = { # 胡斯派
+    pattern = "pattern_solid.tga"
+    color1 = "red"
+    color2 = "white"
+    color3 = "yellow"
+
+    colored_emblem = {
+        texture = "ce_lion_boh_hussite.dds"
+        color1 = color2
+        color2 = color3
+        color3 = color3
+        instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
     }
 }

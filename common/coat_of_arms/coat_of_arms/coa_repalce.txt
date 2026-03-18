@@ -333,7 +333,7 @@ FIN = {
     colored_emblem = {
         texture = "ce_viking_raven_01.dds"
         color1 = black
-        instance = { scale = { 0.66 0.7 } position = { 0.35 0.35 } }
+        instance = { scale = { @[(2.4)/5] 0.72 } position = { 0.35 0.35 } }
     }
 }
 

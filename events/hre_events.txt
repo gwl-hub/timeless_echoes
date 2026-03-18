@@ -28,8 +28,14 @@ hre_events.1 = {
 
     option = {
         name = hre_events.1.a
+        show_as_unavailable = { always = yes }
         default_option = yes
-        trigger = { NOT ={ has_variable = reform_confederation_var } }
+        trigger = {
+            custom_tooltip = {
+                text = not_hre_reform_tt
+                NOT ={ has_variable = reform_confederation_var }
+            }
+        }
         ai_chance = {
             base = 50
         }
@@ -61,7 +67,13 @@ hre_events.1 = {
 
     option = {
         name = hre_events.1.b
-        trigger = { NOT ={ has_variable = reform_confederation_var } }
+        show_as_unavailable = { always = yes }
+        trigger = {
+            custom_tooltip = {
+                text = not_hre_reform_tt
+                NOT ={ has_variable = reform_confederation_var }
+            }
+        }
         ai_chance = {
             base = 50
         }
@@ -150,7 +162,16 @@ hre_events.1 = {
         ai_chance = {
             base = 0
         }
-        trigger = { has_variable = reform_confederation_var }
+        show_as_unavailable = { always = yes }
+        trigger = {
+            custom_tooltip = {
+                text = start_hre_reform_tt
+                has_variable = reform_confederation_var
+            }
+        }
+        custom_tooltip = {
+            text = start_hre_reform_tt1
+        }
     }
 }
 
@@ -532,7 +553,7 @@ hre_events.5 = {
     option = {
         name = hre_events.5.a
         default_option = yes
-
+        
     }
 }
 

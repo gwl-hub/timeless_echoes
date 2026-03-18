@@ -1,0 +1,46 @@
+je_giant_downfall = {
+    icon = "gfx/interface/icons/lens_toolbar_icons/unused/diplomatic_plays.dds"
+
+    group = je_group_historical_content
+
+    is_shown_when_inactive = { }
+
+    possible = {}
+
+    is_shown_in_lobby = {
+        c:MGL ?= this
+    }
+
+    status_desc = {
+
+    }
+
+    scripted_button = crystal_crown_button_1
+
+    complete = {
+        hidden_trigger = {
+            always = no
+        }
+    }
+
+    immediate = {
+        trigger_event = {
+            id = hre_events.4
+            popup = yes
+        }
+    }
+
+    fail = {
+        hidden_trigger = {
+            NOT = { this = c:HRE }
+        }
+    }
+
+    on_fail = {
+
+    }
+
+    weight = 6000
+
+    should_be_pinned_by_default = yes
+}
