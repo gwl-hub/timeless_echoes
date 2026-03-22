@@ -71,6 +71,19 @@
 				add_ideology = ideology_egalitarian_modern
 			}
 		}
+
+		#TIEC-朱吴
+		if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_trade_unions ?= {
+				set_interest_group_name = ig_labour_league
+			}
+		}
 	}
 
 	on_disable = {}

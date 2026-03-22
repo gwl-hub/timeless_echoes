@@ -372,7 +372,7 @@ ENG = {
 
 	tier = kingdom
 
-	cultures = { british }
+	cultures = { british french }
 	capital = STATE_HOME_COUNTIES
 }
 
@@ -3279,7 +3279,7 @@ OCC = {
 	country_type = recognized
 	tier = principality
 	cultures = { occitan }
-	capital = STATE_LANGUEDOC
+	capital = STATE_AQUITAINE
 
 }
 

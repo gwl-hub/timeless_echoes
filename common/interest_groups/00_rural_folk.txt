@@ -176,6 +176,18 @@ ig_rural_folk = {
 				set_interest_group_name = ig_kisanharu
 			}
 		}
+		#TIEC-朱吴
+		else_if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_rural_folk ?= {
+				set_interest_group_name = ig_qianshou
+			}
+		}
 	}
 	on_disable = {}
 	priority_cultures = { #Country scope

@@ -49,11 +49,11 @@
 
 		add_modifier = {#战争创伤
 			name = modifier_agv_1
-			months = -1
+			months = 240
 		}
 		add_modifier = {#王国内部不和
 			name = modifier_agv_2
-			months = -1
+			months = 60
 		}
 		add_modifier = {#拿破仑的政治遗产
 			name = modifier_agv_3

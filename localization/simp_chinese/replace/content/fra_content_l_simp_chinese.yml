@@ -5,11 +5,21 @@
  modifier_agv_3: "拿破仑皇帝的政治遗产"
  modifier_agv_4: "雅各宾派死灰复燃"
  modifier_agv_5: "不稳定的政府"
- modifier_treaty_of_lens: ""
+ modifier_treaty_of_lens: "兰斯条约"
 
 
+ return_england_claim_button: "归还英格兰的宣称"
+ return_england_claim_button_desc: "我们在战争中的失利迫使我们必须寻找一些外援，为了对抗英格兰，我们必须向北不列颠出让一些利益"
 
+ fra_events.1.t: "被策反"
+ fra_events.1.d: "曼恩地区的居民策动一场暴乱，脱离了我们"
+ fra_events.1.f: "他们不满税收，不满高额的物价，街边总有人埋怨着今天的面包又涨价了，工钱却没有涨一分，除开花销简直是一分不剩下。可恶，他们坐在市政厅整天吵来吵去，然后心安理得的领着我们的税收，对于城市的改善对于我们的福祉不闻不问，受够了，那不如为他们的倒塌再推一把！"
+ fra_events.1.a: "会让他们付出代价的"
 
+ fra_events.2.t: "盟友的背叛"
+ fra_events.2.d: "曾经亲密作战的战友，竟然暗中谋划我们的领土"
+ fra_events.2.f: "我们是那么相信奥克人，相信以上帝之名的联盟，然而，我们错落，大错特错。面对背叛，只能无奈接受，希望他们继续与我们在一起。"
+ fra_events.2.a: "不合格的盟友，不敢交予后背的敌人"
 
 
  #journal_entries

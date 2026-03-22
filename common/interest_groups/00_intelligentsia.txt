@@ -147,6 +147,18 @@
 				add_ideology = ideology_constitutionalist
 			}
 		}
+		#TIEC-朱吴
+		if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_intelligentsia ?= {
+				set_interest_group_name = ig_scholar_nation
+			}
+		}
 		# Britain and other Constitutionalists
 		if = {
 			limit = {

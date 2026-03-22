@@ -159,6 +159,18 @@
 				add_ideology = ideology_sikh_militancy
 			}
 		}
+		#TIEC-朱吴
+		else_if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_armed_forces ?= {
+				set_interest_group_name = ig_guards_cardia
+			}
+		}
 	}
 	on_disable = {}
 

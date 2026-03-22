@@ -22,3 +22,15 @@ modifier_han_suppression = {
     state_lower_strata_standard_of_living_add = -2
     state_upper_strata_standard_of_living_add = 2
 }
+
+modifier_regain_support = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue2_positive.dds
+    state_incorporation_speed_mult = 0.5
+    state_radicals_and_loyalists_from_sol_change_mult = 0.2
+}
+
+modifier_shackles_loosened = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_positive.dds
+    country_infamy_generation_mult = -0.2
+    country_law_enactment_success_add = 0.15
+}

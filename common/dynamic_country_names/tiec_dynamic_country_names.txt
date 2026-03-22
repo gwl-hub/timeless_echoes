@@ -300,3 +300,20 @@ TBI = {
     }
 }
 
+ENG = {
+    dynamic_country_name = {
+        name = dyn_c_angland
+        adjective = dyn_c_angland_adj
+
+        is_main_tag_only = yes
+        priority = 10
+
+        trigger = {
+            exists = scope:actor
+            scope:actor ?= {
+                country_has_primary_culture = cu:french
+            }
+        }
+    }
+}
+

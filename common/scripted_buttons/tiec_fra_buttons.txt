@@ -1,0 +1,50 @@
+return_england_claim_button = {
+    name = return_england_claim_button
+    desc = return_england_claim_button_desc
+
+    visible = {
+        any_scope_war = {
+            has_war_support = {
+                target = ROOT
+                value <= 0
+            }
+        }
+    }
+
+    possible = {
+        c:FRA ?= this
+        any_scope_war = {
+            is_war_participant = c:ENG
+        }
+    }
+
+    effect = {
+        set_global_variable = fra_gbr_transaction
+        every_scope_war = {
+            join_war = {
+                target = c:GBR
+                side = root
+            }
+        }
+        random_diplomatic_play = {
+            limit = {
+                AND = {
+                    target = c:ENG
+                    initiator = ROOT
+                }
+            }
+            remove_war_goal = {
+                who = ROOT
+                war_goal = annex_country
+            }
+            add_war_goal = {
+                holder = c:GBR
+                target_country = c:ENG
+                type = annex_country
+            }
+        }
+    }
+    ai_chance = {
+        value = 10
+    }
+}

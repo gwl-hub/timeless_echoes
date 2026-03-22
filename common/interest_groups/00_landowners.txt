@@ -349,6 +349,18 @@
 				set_interest_group_name = ig_boyars
 			}
 		}
+		#TIEC-朱吴
+		else_if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_landowners ?= {
+				set_interest_group_name = ig_zhumentanguan
+			}
+		}
 	}
 	on_disable = {}
 

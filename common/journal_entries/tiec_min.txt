@@ -321,11 +321,13 @@ je_chinese_order = {
     on_weekly_pulse = {
         effect = {
             if = {
-                limit ={
-                    NOT = { has_modifier = modifer_chinese_order_1
-                    NOT = { has_variable = tiec_remove_order }
+                limit = {
+                    NOT = {
+                        has_modifier = modifer_chinese_order_1
+                        NOT = { has_variable = tiec_remove_order }
+                    }
+                    set_variable = tiec_remove_order
                 }
-                set_variable = tiec_remove_order
             }
         }
     }

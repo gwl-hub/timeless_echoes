@@ -1,0 +1,89 @@
+namespace = fra_events
+fra_events.1 = {
+    type = country_event
+    placement = ROOT
+
+    cooldown = { years = 99 }
+
+    duration = 3
+
+    title = fra_events.1.t
+    desc = fra_events.1.d
+    flavor = fra_events.1.f
+
+    dlc = dlc_tiec
+
+    event_image = {
+        video = "europenorthamerica_before_the_battle"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_carlist_beret.dds"
+
+    trigger = {}
+
+    immediate = {}
+
+    option = {
+        name = fra_events.1.a
+        default_option = yes
+        s:STATE_MAINE_ANJOU.region_state:FRA = { set_state_owner = c:AQU }
+
+        ai_chance = {
+            base = 1
+        }
+    }
+
+    cancellation_trigger = {
+        is_at_war = no
+    }
+}
+fra_events.2 = {
+    type = country_event
+    placement = ROOT
+
+    cooldown = { years = 99 }
+
+    duration = 3
+
+    title = fra_events.2.t
+    desc = fra_events.2.d
+    flavor = fra_events.2.f
+
+    dlc = dlc_tiec
+
+    event_image = {
+        video = "europenorthamerica_before_the_battle"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_carlist_beret.dds"
+
+    trigger = {}
+
+    immediate = {}
+
+    option = {
+        name = fra_events.2.a
+        default_option = yes
+        s:STATE_NORMANDY.region_state:ENG = { set_state_owner = c:AQU }
+        s:STATE_PICARDY.region_state:ENG = { set_state_owner = c:AQU }
+        hidden_effect = {
+            remove_global_variable = tiec_war_skirmish_phase
+            c:FRA = {
+                je:je_war_of_the_crown = {
+                    remove_modifier = carlist_war_guerilla_warfare
+                }
+            }
+        }
+        ai_chance = {
+            base = 1
+        }
+    }
+
+    cancellation_trigger = {
+        is_at_war = no
+    }
+}

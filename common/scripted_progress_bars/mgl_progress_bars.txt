@@ -1,0 +1,17 @@
+crystal_crown_progress_bar = {
+    name = "crystal_crown_progress_bar"
+    desc = "crystal_crown_progress_bar_desc"
+
+    start_value = 120
+    min_value = 0
+    max_value = 200
+
+    default = yes
+
+    monthly_progress = {
+        subtract = {
+            desc = "crystal_crown_progress_bar_natural_decline_tt"
+            value = 1
+        }
+    }
+}

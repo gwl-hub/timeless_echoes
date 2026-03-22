@@ -7,6 +7,12 @@ pap_pxk_union_button = {
     }
     ai_chance = {
         value = 0
+        if = {
+            limit = {
+                game_date > 1840.1.1
+            }
+            add = 50
+        }
     }
     possible = {
         NOT = { has_variable = pxk_union_var }
@@ -16,7 +22,12 @@ pap_pxk_union_button = {
         hidden_effect = {
             set_variable = pxk_union_var
         }
+        remove_modifier = modifer_chinese_order_1
         activate_law = law_type:law_theocratic_feudalism
+        add_modifier = {
+            name = modifer_knights_led
+            months = 120
+        }
         change_relations = {
             country = c:PAP
             value = 100

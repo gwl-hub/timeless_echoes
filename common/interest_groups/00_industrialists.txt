@@ -118,6 +118,18 @@
 				set_ig_trait = ig_trait:ig_trait_job_creators
 			}
 		}
+		#TIEC-朱吴
+		if = {
+			limit = {
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_industrialists ?= {
+				set_interest_group_name = ig_tycoon_merchants
+			}
+		}
 	}
 
 	on_disable = {}

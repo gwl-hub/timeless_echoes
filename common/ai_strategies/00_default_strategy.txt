@@ -1646,20 +1646,6 @@ ai_strategy_default = {
 
 			if = {
 				limit = {
-					has_journal_entry = je_conquer_oregon
-					scope:target_state = {
-						OR = {
-							state_region = s:STATE_WASHINGTON
-							state_region = s:STATE_IDAHO
-							state_region = s:STATE_OREGON
-						}
-					}
-				}
-				add = 50
-			}
-
-			if = {
-				limit = {
 					has_journal_entry = je_alaska
 					scope:target_state = {
 						state_region = s:STATE_ALASKA

@@ -15,7 +15,7 @@
  je_chinese_order: "硝烟未灭"
  je_chinese_order_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n“镜海条约”的签订并不意味着华夏数百年的硝烟画上句号，无论是明里或暗处，无论是庙堂或江湖，那些吸食人血生存的野兽，正想方设法挣脱这锁链！"
  je_chinese_order_tt: "华夏统一进行中"
- je_chinese_order_reason: "[ROOT.GetCountry.MakeScope.Var('tiec_ig_weight').GetValue]“镜海条约”的签订虽然暂时为那场华夏历史上近百年的硝烟画上了句号，累累白骨终究抵不过时间慢慢变成黄土，山河崩碎的苦痛又怎会轻易消散?\n尽管在英格兰人的调停下一切都似乎偃旗息鼓，但这一切都是建立于在三国之间的英格兰人有能力平息这一切。当这股压力消失的时候，这片和平又能维系多久呢？那些被蒙古人排挤的北方汉人还有南方的保皇派和复仇派又将如何掀起滔天巨浪呢？\n$TOOLTIP_DELIMITER$\n\n#yeLlow 镜海条约#!缔约方#indent_newline:3 \n#v 缔约国：#!\n•#gold [SCOPE.sCountry('min_scope').GetName]#!\n•#gold [SCOPE.sCountry('pxk_scope').GetName]#!\n•#gold [SCOPE.sCountry('mgl_scope').GetName]#!\n #v 担保国：#!\n•#gold [SCOPE.sCountry('gbr_scope').GetName]#!\n•#gold [SCOPE.sCountry('por_scope').GetName]#!"
+ je_chinese_order_reason: "[ROOT.GetCountry.MakeScope.Var('tiec_ig_weight').GetValue]“镜海条约”的签订虽然暂时为那场华夏历史上近百年的硝烟画上了句号，累累白骨终究抵不过时间慢慢变成黄土，山河崩碎的苦痛又怎会轻易消散?\n尽管在英格兰人的调停下一切都似乎偃旗息鼓，但这一切都是建立于在三国之间的英格兰人有能力平息这一切。当这股压力消失的时候，这片和平又能维系多久呢？那些被蒙古人排挤的北方汉人还有南方的保皇派和复仇派又将如何掀起滔天巨浪呢？\n$TOOLTIP_DELIMITER$\n#yeLlow 镜海条约#!缔约方#indent_newline:3 \n#v 缔约国：#!\n•#gold [SCOPE.sCountry('min_scope').GetName]#!\n•#gold [SCOPE.sCountry('pxk_scope').GetName]#!\n•#gold [SCOPE.sCountry('mgl_scope').GetName]#!\n #v 担保国：#!\n•#gold [SCOPE.sCountry('gbr_scope').GetName]#!\n•#gold [SCOPE.sCountry('por_scope').GetName]#!"
 
  cob_modifier_change_tt: "“镜海条约”部分条款变动"
  order_passive_abolition_tt: "华夏风云将启，统一大势不可避免"

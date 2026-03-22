@@ -13,3 +13,10 @@ modifer_fire_rise = {
     building_group_bg_manufacturing_throughput_add = -0.9
     state_turmoil_effects_mult = 0.85
 }
+
+modifer_knights_led = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_clergy_positive.dds
+    country_enactment_success_chance_law_monarchy_add = -0.5
+    country_enactment_success_chance_law_presidential_republic_add = -0.5
+    country_enactment_success_chance_law_parliamentary_republic_add = -0.5
+}

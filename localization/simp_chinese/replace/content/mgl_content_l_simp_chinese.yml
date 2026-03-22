@@ -3,6 +3,8 @@
  modifier_four_class_system: "四等人制"
  modifier_celestial_empire: "天朝上国"
  modifier_han_suppression: "打压汉人"
+ modifier_regain_support: "重新获得民心"
+ modifier_shackles_loosened: "枷锁松动"
 
  #text
  FOUR_TIER_SYSTEM_OF_OPPRESSION: "四等人制压制"
@@ -10,6 +12,34 @@
 
  je_giant_downfall: "巨人的崩溃"
  je_giant_downfall_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n一鲸落而万物生，蒙古这个巨人的倒下真的能给这片土地带来什么吗？希望还是更无助的绝望？那，只有天知道！"
- je_giant_downfall_reason: "没有人能够永生，甚至是一个国家。最开始的时候，蒙古确实是一个巨人，西边的基督徒把它称作“上帝之鞭”，在那个时候它确实有那个实力。正如人无法避免生老病死，几百年前的那次大病，差点了结了巨人的生命。经过，无数良医企图医治他的躯体，可这满是附骨之疽身体，治疗起来谈何容易。\n蒙古贵族的一些革新，虽然一定程度上延续了帝国的生命，然而，那些娇生惯养的贵族又怎会了结那些底层的苦难。依然是，蒙古人高高在上，汉人低人一等。愈演愈烈的局势，怒火即将彻底爆发..."
+ je_giant_downfall_reason: "#lore 长生天并不会带来幸福，恰如现在所信奉的佛陀，一样如此。自始至终，它便是皇帝愚弄人民的工具，上面的人嗤之以鼻，底下的人奉若圭臬。当愚民不再愚昧，当他们走投无路。这层束缚在他们身上的锁链，反而成为送葬的悼钟。\n几百年来，不乏有些蒙古贵族的想要改革弊政，但作为统治阶级的他们，毫无疑问不可能也不能撼动他们统治的根基，虽然这些缝缝补补一定程度上延续了帝国的生命，可巨人积重难返的躯体又怎会是寻常药石能医。唯有烈火烧尽腐肉，加以良药向佐。巨人的生命终将走到尽头，这场闹剧也到了完结的时候了......#!\n$TOOLTIP_DELIMITER$\n@information!#gold 国家稳定度#!代表了[ROOT.GetCountry.GetNameNoFlag]崩溃的进度，当稳定度变成#v 0#!国家就会崩溃。"
+ je_giant_downfall_complete: "#title #b 帝国崩溃#!结局条件：#!\n"
+ je_giant_downfall_on_complete: "#title 如果#b 帝国崩溃#!：#!\n$EFFECT$"
+ je_giant_downfall_fail: "#title #b 帝国新生#!结局条件：#!\n"
+ je_giant_downfall_complete_tt: "#gold 国家稳定度#!变为0"
+
+ crystal_crown_progress_bar: "国家稳定度"
+ crystal_crown_progress_bar_desc: "国家稳定度：#v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%0]#!（[JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/200）"
+ crystal_crown_progress_bar_natural_decline_tt: "国家稳定度基础减少"
+
+ mgl_events.1.t: "注定陨落的结局"
+ mgl_events.1.d: "当愚民觉醒的时候就是[ROOT.GetCountry.GetRuler.GetLastNameNoFormatting]家族毁灭的时刻"
+ mgl_events.1.f: "王朝的衰败并非无迹可寻，蒙古人入住中原那么长的时间，依然我行我素，毫不注重他的子民，特别是占人口绝大多数的汉人，实行严酷的打压政策。他们将汉人视作牛羊，视作可任意欺辱的牲畜。\n这样的统治政策，注定了不会长久，若不是招抚了一部分的汉人贵族维系统治，这场劫难早就爆发了。\n现今要么屈服，要么死亡，没有别的选择。"
+ mgl_events.1.a: "一个注定的结局？"
+
+
+ bizarre_compromise: "无奈的和解"
+ bizarre_compromise_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n当一个外强中干的国家面对它的叛军，该如何呢?尽力安抚亦或武力绞杀？"
+ bizarre_compromise_reason: "[ROOT.GetCountry.GetNameNoFlag]表面上看起来实力很强雄踞中原，然而对于那些汉人起义军，我们却是无能为力。\n\n出于稳定考虑必须想办法招安他们，否则南方那两只恶狼反应过来，后果不堪设想。必须改善与他们的关系，尽量满足他们所需要的一切条件，先这么办吧，尽量维持国家的完整，无论如何。"
+
+
+
+
+
+
+
+
+
+
 
 

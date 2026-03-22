@@ -16,23 +16,33 @@ je_giant_downfall = {
     }
 
     scripted_button = crystal_crown_button_1
+    scripted_progress_bar = crystal_crown_progress_bar
 
+    custom_completion_header = je_giant_downfall_complete
     complete = {
-        hidden_trigger = {
-            always = no
+        custom_tooltip = {
+            text = je_giant_downfall_complete_tt
+            scope:journal_entry = {
+                "scripted_bar_progress(crystal_crown_progress_bar)" <= 0
+            }
         }
     }
-
-    immediate = {
+    custom_on_completion_header = je_giant_downfall_on_complete
+    on_complete = {
         trigger_event = {
-            id = hre_events.4
+            id = mgl_events.1
             popup = yes
         }
     }
 
+    immediate = {
+
+    }
+
+    custom_failure_header = je_giant_downfall_fail
     fail = {
         hidden_trigger = {
-            NOT = { this = c:HRE }
+            always = no
         }
     }
 
@@ -44,3 +54,204 @@ je_giant_downfall = {
 
     should_be_pinned_by_default = yes
 }
+
+bizarre_compromise = {
+    icon = "gfx/interface/icons/ai_attitude_icons/cooperative.dds"
+
+    group = je_group_technology
+
+    is_shown_in_lobby = {
+        c:MGL ?= this
+    }
+
+    immediate = {
+        every_state = {
+            limit = {
+                state_region = s:STATE_NORTHERN_ANHUI
+            }
+            owner = {
+                save_scope_as = scope_torch_alliance
+            }
+        }
+        every_state = {
+            limit = {
+                state_region = s:STATE_XIAN
+            }
+            owner = {
+                save_scope_as = scope_qinchuan_region
+            }
+        }
+        every_state = {
+            limit = {
+                state_region = s:STATE_SHENGJING
+            }
+            owner = {
+                save_scope_as = scope_jurchen_tribe
+            }
+        }
+    }
+
+    complete = {
+        scope:scope_torch_alliance ?= { relations:root >= 50 }
+        scope:scope_qinchuan_region ?= { relations:root >= 50 }
+        scope:scope_jurchen_tribe ?= { relations:root >= 50 }
+        trigger_if = {
+            limit = {
+                scope:scope_torch_alliance = {
+                    is_subject_of = root
+                }
+            }
+            any_scope_treaty = {
+                binds = scope:scope_torch_alliance
+                any_scope_article = {
+                    has_type = defensive_pact
+                }
+            }
+        }
+        trigger_if = {
+            limit = {
+                scope:scope_qinchuan_region = {
+                    is_subject_of = root
+                }
+            }
+            any_scope_treaty = {
+                binds = scope:scope_qinchuan_region
+                any_scope_article = {
+                    has_type = defensive_pact
+                }
+            }
+        }
+        trigger_if = {
+            limit = {
+                scope:scope_jurchen_tribe = {
+                    is_subject_of = root
+                }
+            }
+            any_scope_treaty = {
+                binds = scope:scope_jurchen_tribe
+                any_scope_article = {
+                    has_type = defensive_pact
+                }
+            }
+        }
+    }
+
+    on_complete = {
+        annex = scope:scope_torch_alliance
+        annex = scope:scope_qinchuan_region
+        annex = scope:scope_jurchen_tribe
+        add_primary_culture = cu:han
+        add_modifier = {
+            name = modifier_regain_support
+            months = 360
+        }
+        remove_modifier = modifier_four_class_system
+        remove_modifier = modifier_han_suppression
+    }
+    on_monthly_pulse = {
+        effect = {
+            if = {
+                limit = {
+                    is_ai = yes
+                    NOT = { has_diplomatic_pact = { who = scope:scope_torch_alliance type = increase_relations } }
+                    scope:scope_torch_alliance ?= { relations:root <= 50 }
+                }
+                create_diplomatic_pact = {
+                    country = scope:scope_torch_alliance
+                    type = increase_relations
+                }
+            }
+            if = {
+                limit = {
+                    is_ai = yes
+                    NOT = { has_diplomatic_pact = { who = scope:scope_qinchuan_region type = increase_relations } }
+                    scope:scope_qinchuan_region ?= { relations:root <= 50 }
+                }
+                create_diplomatic_pact = {
+                    country = scope:scope_qinchuan_region
+                    type = increase_relations
+                }
+            }
+            if = {
+                limit = {
+                    is_ai = yes
+                    NOT = { has_diplomatic_pact = { who = scope:scope_jurchen_tribe type = increase_relations } }
+                    scope:scope_jurchen_tribe ?= { relations:root <= 50 }
+                }
+                create_diplomatic_pact = {
+                    country = scope:scope_jurchen_tribe
+                    type = increase_relations
+                }
+            }
+            if = {
+                limit = {
+                    is_ai = yes
+                    scope:scope_torch_alliance ?= { relations:root >= 50 }
+                }
+                create_treaty = {
+                    first_country = root
+                    second_country = scope:scope_torch_alliance
+
+                    is_draft = no
+                    binding_period = { years = 99 }
+
+                    articles_to_create = {
+                        {
+                            article = defensive_pact
+                        }
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    is_ai = yes
+                    scope:scope_qinchuan_region ?= { relations:root >= 50 }
+                }
+                create_treaty = {
+                    first_country = root
+                    second_country = scope:scope_qinchuan_region
+
+                    is_draft = no
+                    binding_period = { years = 99 }
+
+                    articles_to_create = {
+                        {
+                            article = defensive_pact
+                        }
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    is_ai = yes
+                    scope:scope_jurchen_tribe ?= { relations:root >= 50 }
+                }
+                create_treaty = {
+                    first_country = root
+                    second_country = scope:scope_jurchen_tribe
+
+                    is_draft = no
+                    binding_period = { years = 99 }
+
+                    articles_to_create = {
+                        {
+                            article = defensive_pact
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    invalid = {
+        NOT = {
+            c:MGL ?= this
+        }
+    }
+
+    weight = 1000
+    transferable = no
+    should_be_pinned_by_default = yes
+}
+
+

@@ -821,6 +821,50 @@ DEFAULT = {
 			}
 		}
 	}
+
+	#tiec
+	dynamic_country_name = {
+		name = torch_alliance
+		adjective = torch_alliance_adj
+		use_overlord_prefix = yes
+
+		priority = 100
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_variable = torch_alliance_var
+			}
+		}
+	}
+	dynamic_country_name = {
+		name = qinchuan_region
+		adjective = qinchuan_region_adj
+		use_overlord_prefix = yes
+
+		priority = 100
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_variable = qinchuan_region_var
+			}
+		}
+	}
+	dynamic_country_name = {
+		name = jurchen_tribe
+		adjective = jurchen_tribe_adj
+		use_overlord_prefix = yes
+
+		priority = 100
+
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				has_variable = jurchen_tribe_var
+			}
+		}
+	}
 }
 
 SWE = {

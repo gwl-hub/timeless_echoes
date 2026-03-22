@@ -302,7 +302,6 @@
 			}
 		}
 
-
 		### Generic
 
 		# Catholic Church
@@ -471,6 +470,42 @@
 				add_ideology = ideology_corporatist
 			}
 		}
+		#TIEC-罗马
+		if = {
+			limit = {
+				OR = {
+					c:RME ?= this
+					c:BYZ ?= this
+				}
+				country_has_state_religion = rel:catholic
+			}
+			ig:ig_devout ?= {
+				set_interest_group_name = ig_er_catholic_church
+			}
+		}
+		#TIEC-汉川
+		if = {
+			limit = {
+				c:PXK ?= this
+				country_has_state_religion = rel:catholic
+			}
+			ig:ig_devout ?= {
+				set_interest_group_name = ig_eastern_knights
+			}
+		}
+		#TIEC-朱吴
+		if = {
+			limit = {
+				country_has_state_religion = rel:confucian
+				OR = {
+					c:MIN ?= this
+					was_formed_from = MIN
+				}
+			}
+			ig:ig_devout ?= {
+				set_interest_group_name = ig_confucian_scholar
+			}
+		}
 	}
 	on_disable = {}
 
@@ -545,6 +580,15 @@
 			}
 			cultures = {
 				spanish filipino_hispanophone
+			}
+		}
+		rule = {
+			trigger = {
+				country_has_state_religion = rel:catholic
+				c:PXK ?= this
+			}
+			cultures = {
+				median_italian
 			}
 		}
 	}

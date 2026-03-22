@@ -1,6 +1,6 @@
 namespace = occ_events
 
-occ_events.1= { # Hungarian Revolution Triumphant
+occ_events.1= {
     type = country_event
     placement = ROOT
 
@@ -18,9 +18,12 @@ occ_events.1= { # Hungarian Revolution Triumphant
 
     duration = 3
 
+    cooldown = { years = 99 }
+
     dlc = dlc_tiec
 
     trigger = {
+        has_global_variable = fra_gbr_transaction
     }
 
     immediate = {
@@ -61,5 +64,56 @@ occ_events.1= { # Hungarian Revolution Triumphant
         name = occ_events.1.a
         default_option = yes
         change_tag = AQU
+    }
+}
+
+occ_events.2= {
+    type = country_event
+    placement = ROOT
+
+    title = occ_events.2.t
+    desc = occ_events.2.d
+    flavor = occ_events.2.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    cooldown = { years = 99 }
+
+    dlc = dlc_tiec
+
+    trigger = {
+        has_global_variable = fra_gbr_transaction
+    }
+
+    immediate = {
+
+    }
+
+    option = {
+        name = occ_events.2.a
+        default_option = yes
+        add_primary_culture = cu:breton
+        hidden_effect = {
+            c:FRA = {
+                trigger_event = {
+                    id = fra_events.1
+                    popup = yes
+                }
+            }
+            c:ENG = {
+                trigger_event = {
+                    id = fra_events.2
+                    popup = yes
+                }
+            }
+        }
     }
 }
