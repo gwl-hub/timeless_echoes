@@ -64,6 +64,13 @@ occ_events.1= {
         name = occ_events.1.a
         default_option = yes
         change_tag = AQU
+        hidden_effect = {
+            trigger_event = {
+                id = occ_events.2
+                popup = yes
+                days = 24
+            }
+        }
     }
 }
 
@@ -90,7 +97,7 @@ occ_events.2= {
     dlc = dlc_tiec
 
     trigger = {
-        has_global_variable = fra_gbr_transaction
+        #has_global_variable = fra_gbr_transaction
     }
 
     immediate = {
@@ -100,18 +107,21 @@ occ_events.2= {
     option = {
         name = occ_events.2.a
         default_option = yes
+        annex_with_incorporation = c:BRI
         add_primary_culture = cu:breton
         hidden_effect = {
             c:FRA = {
                 trigger_event = {
                     id = fra_events.1
                     popup = yes
+                    days = 30
                 }
             }
             c:ENG = {
                 trigger_event = {
                     id = fra_events.2
                     popup = yes
+                    days = 36
                 }
             }
         }

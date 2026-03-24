@@ -72,6 +72,10 @@ fra_events.2 = {
         s:STATE_PICARDY.region_state:ENG = { set_state_owner = c:AQU }
         hidden_effect = {
             remove_global_variable = tiec_war_skirmish_phase
+            set_global_variable = {
+                name = tiec_war_skirmish_phase
+                months = 18
+            }
             c:FRA = {
                 je:je_war_of_the_crown = {
                     remove_modifier = carlist_war_guerilla_warfare

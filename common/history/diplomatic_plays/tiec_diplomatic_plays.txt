@@ -3,14 +3,14 @@ DIPLOMATIC_PLAYS = {
         create_diplomatic_play = {
             name = first_crown_war
 
-            target_state = c:ENG.capital
+            target_state = c:OCC.capital
 
             war = yes
             annex_as_civil_war = yes
 
             type = dp_revolution
             add_target_backers = {
-                c:OCC
+                c:ENG
                 c:BRI
             }
             add_war_goal = {
@@ -20,8 +20,8 @@ DIPLOMATIC_PLAYS = {
             }
             add_war_goal = {
                 holder = c:FRA
-                type = annex_country
-                target_country = c:OCC
+                type = reduce_autonomy
+                target_country = c:ENG
             }
             add_war_goal = {
                 holder = c:BRI
@@ -30,7 +30,12 @@ DIPLOMATIC_PLAYS = {
             }
             add_war_goal = {
                 holder = c:OCC
-                type = humiliation
+                type = annex_country
+                target_country = c:FRA
+            }
+            add_war_goal = {
+                holder = c:ENG
+                type = independence
                 target_country = c:FRA
             }
         }

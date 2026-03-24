@@ -4,3 +4,7 @@ modifier_jihad = {
     tax_heathen_add = 1
     state_conscription_rate_add = 0.25
 }
+
+modifier_khalifa = {#哈里发头衔
+
+}

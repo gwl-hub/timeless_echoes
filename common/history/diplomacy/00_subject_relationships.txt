@@ -61,6 +61,13 @@
 			type = chartered_company
 		}
 	}
+
+	c:FRA ?= {
+		create_diplomatic_pact = {
+			country = c:ENG
+			type = protectorate
+		}
+	}
 	c:POL ?= {
 		create_diplomatic_pact = {
 			country = c:LIT

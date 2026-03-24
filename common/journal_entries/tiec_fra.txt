@@ -33,7 +33,12 @@ je_war_of_the_crown = {
     }
 
     immediate = {
-
+        if = {
+            limit = {
+                NOT = { has_global_variable = tiec_war_skirmish_phase }
+            }
+            set_global_variable = tiec_war_skirmish_phase
+        }
     }
 
     immediate_all_involved = {
@@ -62,9 +67,13 @@ je_war_of_the_crown = {
         effect = {
             c:OCC ?= {
                 random_list = {
-                    10 = {}
-                    1 = { trigger_event = occ_events.1 }
-                    1 = { trigger_event = occ_events.2 }
+                    5 = {}
+                    1 = {
+                        trigger_event = {
+                            id = occ_events.1
+                            popup = yes
+                        }
+                    }
                 }
             }
         }
