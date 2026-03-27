@@ -56,7 +56,8 @@ types objective_types
             }
 
             widget = {
-                position = { 1540 676 }
+                parentanchor = right|bottom
+                position = { 0 0 }
                 size = { 320 400 }
                 name = "bottom_panel_not_selected"
                 using = default_fade_in_out
@@ -67,7 +68,8 @@ types objective_types
             }
 
             widget = {
-                position = { 1540 56 }
+                parentanchor = right|top
+                position = { 0 56 }
                 size = { 320 608 }
                 background = {
                     texture = "gfx/interface/icons/objectives/sandbox.dds"
@@ -158,6 +160,7 @@ types objective_types
             }
 
             widget = {
+                parentanchor = left|top
                 size = { 1520 1020 }
                 position = { 0 56 }
 
@@ -365,6 +368,7 @@ types objective_types
 
     								scrollwidget = {
     									flowcontainer = {
+    										parentanchor = hcenter|top
     										position = { 0 45 }
     										direction = vertical
     										margin = { 10 10 }
