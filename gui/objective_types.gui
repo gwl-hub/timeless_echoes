@@ -3,30 +3,10 @@ types objective_types
 	type objective_selection_menu = widget {
 		size = { 100% 100% }
 
-		### HEADER
-		icon = {
-            texture = "gfx/interface/new_game_panel/frame_start_menu_top.dds"
-            size = { 450 56 }
-            parentanchor = hcenter
-            spriteType = Corneredtiled
-            spriteborder = { 100 0 }
-            texture_density = 2
-
-            textbox = {
-                using = header_font_fancy
-                using = header_font_fancy_size
-                align = center|nobaseline
-                text = "SELECT_OBJECTIVE_TITLE"
-                size = { 100% 100% }
-                elide = right
-                fontsize_min = 14
-                margin = { 75 0 }
-                margin_bottom = 5
-            }
-        }
         #返回按钮
         button_standard_back = {
-            position = { 1% 93% }
+            parentanchor = left|bottom
+            position = { 1% -20 }
             size = { 300 55 }
             name = "back_button"
             shortcut = "close_window"
@@ -36,119 +16,152 @@ types objective_types
             clicksound = "event:/SFX/UI/Global/close"
         }
 
-        widget = {
-            position = { 1598 678 }
-            size = { 320 400 }
-            name = "bottom_panel_not_selected"
-            using = default_fade_in_out
-
-            game_rules_hbox = {
-                parentanchor = hcenter|vcenter
-            }
+        start_game_buttons = {
+            parentanchor = right|bottom
+            position = { -1% -20 }
         }
 
         widget = {
-            position = { 1598 58 }
-            size = { 320 608 }
-            background = {
-                texture = "gfx/interface/icons/objectives/sandbox.dds"
-                fittype = centercrop
-                using = frame_small_mask
-            }
-            default_header_clean = {
-                blockoverride "text" {
-                    text = "SANDBOX"
-                }
-                blockoverride "header_mask" {
-                    using = frame_small_mask_top
-                }
-                blockoverride "size" {
-                    size = { 100% 42 }
+            name = "objective_selection_shell"
+            parentanchor = hcenter|top
+            position = { 0 5% }
+            size = { 1860 1076 }
+
+            icon = {
+                texture = "gfx/interface/new_game_panel/frame_start_menu_top.dds"
+                size = { 450 56 }
+                parentanchor = hcenter|top
+                position = { 0 0 }
+                spriteType = Corneredtiled
+                spriteborder = { 100 0 }
+                texture_density = 2
+
+                textbox = {
+                    using = header_font_fancy
+                    using = header_font_fancy_size
+                    align = center|nobaseline
+                    text = "SELECT_OBJECTIVE_TITLE"
+                    size = { 100% 100% }
+                    elide = right
+                    fontsize_min = 14
+                    margin = { 75 0 }
+                    margin_bottom = 5
                 }
             }
 
             widget = {
-                size = { 100% 100 }
-                parentanchor = hcenter|bottom
-                vbox = {
-                    background = {
-                        using = dark_area
-                        alpha = 0.7
-                        using = frame_small_mask
+                position = { 1540 676 }
+                size = { 320 400 }
+                name = "bottom_panel_not_selected"
+                using = default_fade_in_out
 
-                        modify_texture = {
-                            texture = "gfx/interface/masks/fade_horizontal_center.dds"
-                            spriteType = Corneredstretched
-                            spriteborder = { 0 0 }
-                            blend_mode = alphamultiply
+                game_rules_hbox = {
+                    parentanchor = hcenter|vcenter
+                }
+            }
+
+            widget = {
+                position = { 1540 56 }
+                size = { 320 608 }
+                background = {
+                    texture = "gfx/interface/icons/objectives/sandbox.dds"
+                    fittype = centercrop
+                    using = frame_small_mask
+                }
+                default_header_clean = {
+                    blockoverride "text" {
+                        text = "SANDBOX"
+                    }
+                    blockoverride "header_mask" {
+                        using = frame_small_mask_top
+                    }
+                    blockoverride "size" {
+                        size = { 100% 42 }
+                    }
+                }
+
+                widget = {
+                    size = { 100% 100 }
+                    parentanchor = hcenter|bottom
+                    vbox = {
+                        background = {
+                            using = dark_area
+                            alpha = 0.7
+                            using = frame_small_mask
+
+                            modify_texture = {
+                                texture = "gfx/interface/masks/fade_horizontal_center.dds"
+                                spriteType = Corneredstretched
+                                spriteborder = { 0 0 }
+                                blend_mode = alphamultiply
+                            }
+                        }
+                        textbox = {
+                            text = "START_GAME"
+                            margin_top = 2
+                            align = center|nobaseline
+                            minimumsize = { 280 -1 }
+                            maximumsize = { 280 -1 }
+                            autoresize = yes
+                            multiline = yes
+                            using = fontsize_xxl
+                        }
+                        textbox = {
+                            text = "START_GAME_NO_OBJECTIVE_NO_TAG"
+                            align = hcenter|nobaseline
+                            default_format = "#instruction"
+                            margin_bottom = 15
+                            minimumsize = { 260 -1 }
+                            maximumsize = { 260 -1 }
+                            fontsize_min = 10
+                            autoresize = yes
+                            multiline = yes
+                            using = fontsize_medium
                         }
                     }
-                    textbox = {
-                        text = "START_GAME"
-                        margin_top = 2
-                        align = center|nobaseline
-                        minimumsize = { 280 -1 }
-                        maximumsize = { 280 -1 }
-                        autoresize = yes
-                        multiline = yes
-                        using = fontsize_xxl
+                }
+
+                button = {
+                    using = glow_button_border
+                    size = { 100% 100% }
+                    onclick = "[GameSetup.OnStart]"
+                    using = frame_small_mask
+                    using = start_game_button_sound
+
+                    state = {
+                        trigger_on_create = yes
+                        name = 1
+                        next = 2
+                        alpha = 0.3
+                        duration = 0.5
+                        using = Animation_Curve_Default
                     }
-                    textbox = {
-                        text = "START_GAME_NO_OBJECTIVE_NO_TAG"
-                        align = hcenter|nobaseline
-                        default_format = "#instruction"
-                        margin_bottom = 15
-                        minimumsize = { 260 -1 }
-                        maximumsize = { 260 -1 }
-                        fontsize_min = 10
-                        autoresize = yes
-                        multiline = yes
-                        using = fontsize_medium
+                    state = {
+                        name = 2
+                        next = 1
+                        alpha = 1
+                        duration = 0.5
+                        using = Animation_Curve_Default
                     }
                 }
-            }
 
-            button = {
-                using = glow_button_border
-                size = { 100% 100% }
-                onclick = "[GameSetup.OnStart]"
-                using = frame_small_mask
-                using = start_game_button_sound
-
-                state = {
-                    trigger_on_create = yes
-                    name = 1
-                    next = 2
-                    alpha = 0.3
-                    duration = 0.5
-                    using = Animation_Curve_Default
-                }
-                state = {
-                    name = 2
-                    next = 1
-                    alpha = 1
-                    duration = 0.5
-                    using = Animation_Curve_Default
+                icon = {
+                    size = { 100% 100% }
+                    using = frame_small
                 }
             }
 
-            icon = {
-                size = { 100% 100% }
-                using = frame_small
-            }
-        }
+            widget = {
+                size = { 1520 1020 }
+                position = { 0 56 }
 
-        widget = {
-            size = { 1520 1020 }
-            position = { 4% 5% }
+                background = {
+                    using = dark_area
+                    alpha = 0.5
+                    using = frame_small_mask
+                }
 
-            background = {
-                using = dark_area
-                alpha = 0.5
-                using = frame_small_mask
-            }
-
-            hbox = {
+                hbox = {
             	#推荐
             	widget = {
             		size = { 460 1000 }
@@ -274,127 +287,124 @@ types objective_types
 						}
 					}
             	}
-            	expand = {}
-            	#占位
-            	widget = {
-            		visible = "[Not(GameSetup.HasSelectedObjective)]"
-            	 	size = {1050 1018}
-            	 	icon = {
-            	 		size = {1030 908}
-            	 		position = { 0% 5% }
-            	 		texture = "gfx/object_load.dds"
-            	 	}
-            	}
-            	#国家
-            	widget = {
-            		layoutpolicy_vertical = expanding
-                    layoutpolicy_horizontal = expanding
-						visible = "[GameSetup.HasSelectedObjective]"
+                    expand = {}
+                    #占位
+                    widget = {
+                    	visible = "[Not(GameSetup.HasSelectedObjective)]"
+                    	 	size = {1050 1018}
+                    	 	icon = {
+                    	 		size = {1030 908}
+                    	 		position = { 0% 5% }
+                    	 		texture = "gfx/object_load.dds"
+                    	 	}
+                    }
+                    #国家
+                    widget = {
+                    	layoutpolicy_vertical = expanding
+                        layoutpolicy_horizontal = expanding
+    						visible = "[GameSetup.HasSelectedObjective]"
 
-						background = {
-							using = entry_bg_unit
-						}
-						state = {
-							name = _show
-							size = { 1050 1018 }
-							duration = 0.3
-							alpha = 1
-							using = Animation_Curve_Default
-							on_finish = "[PdxGuiWidget.AccessChild('content').TriggerAnimation('show')]"
-						}
-						state = {
-							name = _hide
-							next = 2
-							size = { 1050 1018 }
-							duration = 0
-							alpha = 1
-							on_start = "[PdxGuiWidget.AccessChild('content').TriggerAnimation('hide')]"
-						}
-						state = {
-							name = 2
-							size = { 1050 0 }
-							duration = 0.3
-							alpha = 0
-							using = Animation_Curve_Default
-						}
+    						background = {
+    							using = entry_bg_unit
+    						}
+    						state = {
+    							name = _show
+    							size = { 1050 1018 }
+    							duration = 0.3
+    							alpha = 1
+    							using = Animation_Curve_Default
+    							on_finish = "[PdxGuiWidget.AccessChild('content').TriggerAnimation('show')]"
+    						}
+    						state = {
+    							name = _hide
+    							next = 2
+    							size = { 1050 1018 }
+    							duration = 0
+    							alpha = 1
+    							on_start = "[PdxGuiWidget.AccessChild('content').TriggerAnimation('hide')]"
+    						}
+    						state = {
+    							name = 2
+    							size = { 1050 0 }
+    							duration = 0.3
+    							alpha = 0
+    							using = Animation_Curve_Default
+    						}
 
-						widget = {
-							name = "content"
-							size = { 100% 100% }
+    						widget = {
+    							name = "content"
+    							size = { 100% 100% }
 
-							state = {
-								name = show
-								duration = 0.3
-								using = Animation_Curve_Default
-								alpha = 1
-							}
-							state = {
-								name = hide
-								duration = 0
-								alpha = 0
-							}
+    							state = {
+    								name = show
+    								duration = 0.3
+    								using = Animation_Curve_Default
+    								alpha = 1
+    							}
+    							state = {
+    								name = hide
+    								duration = 0
+    								alpha = 0
+    							}
 
-							scrollarea = {
-								parentanchor = hcenter
-								size = { 100% 100% }
+    							scrollarea = {
+    								parentanchor = hcenter
+    								size = { 100% 100% }
 
-								scrollbarpolicy_horizontal = always_off
+    								scrollbarpolicy_horizontal = always_off
 
-								scrollbar_vertical = {
-									using = vertical_scrollbar
-								}
+    								scrollbar_vertical = {
+    									using = vertical_scrollbar
+    								}
 
-								scrollwidget = {
-									flowcontainer = {
-										position = { 0 45 }
-										direction = vertical
-										margin = { 10 10 }
+    								scrollwidget = {
+    									flowcontainer = {
+    										position = { 0 45 }
+    										direction = vertical
+    										margin = { 10 10 }
 
-										background = {
-											using = default_background
-										}
+    										background = {
+    											using = default_background
+    										}
 
-										textbox = {
-											text = "SELECT_OBJECTIVE_TAG_TITLE"
-											autoresize = yes
-											using = fontsize_large
-											margin = { 10 10 }
-											align = nobaseline
-										}
+    										textbox = {
+    											text = "SELECT_OBJECTIVE_TAG_TITLE"
+    											autoresize = yes
+    											using = fontsize_large
+    											margin = { 10 10 }
+    											align = nobaseline
+    										}
 
-										dynamicgridbox = {
-											parentanchor = hcenter
-											datamodel_wrap = 3
-											flipdirection = yes
-											datamodel = "[GameSetup.GetSelectedObjective.GetRecommendedTags]"
+    										dynamicgridbox = {
+    											parentanchor = hcenter
+    											datamodel_wrap = 3
+    											flipdirection = yes
+    											datamodel = "[GameSetup.GetSelectedObjective.GetRecommendedTags]"
 
-											item = {
-												flowcontainer = {
-													direction = vertical
+    											item = {
+    												flowcontainer = {
+    													direction = vertical
 
-													recommended_country = {
-														visible = "[LessThanOrEqualTo_int32(GetDataModelSize(GameSetup.GetSelectedObjective.GetRecommendedTags), '(int32)3')]"
-														size = { 320 320 }
-													}
+    													recommended_country = {
+    														visible = "[LessThanOrEqualTo_int32(GetDataModelSize(GameSetup.GetSelectedObjective.GetRecommendedTags), '(int32)3')]"
+    														size = { 320 320 }
+    													}
 
-													recommended_country = {
-														visible = "[GreaterThan_int32(GetDataModelSize(GameSetup.GetSelectedObjective.GetRecommendedTags), '(int32)3')]"
-														size = { 320 320 }
-													}
-												}
-											}
-										}
-									}
-								}
-							}
+    													recommended_country = {
+    														visible = "[GreaterThan_int32(GetDataModelSize(GameSetup.GetSelectedObjective.GetRecommendedTags), '(int32)3')]"
+    														size = { 320 320 }
+    													}
+    												}
+    											}
+    										}
+    									}
+    								}
+    							}
 
-							start_game_buttons = {
-								parentanchor = hcenter|bottom
-								position = { 0 8 }
-							}
-						}
-						expand = {}
-					}
+    						}
+    						expand = {}
+    					}
+                }
             }
         }
 	}
@@ -624,15 +634,15 @@ types objective_types
 	type start_game_buttons = widget {
 		
 		### BUTTONS BOTTOM RIGHT
-		size = { 680 80 }
+		size = { 300 55 }
 		visible = "[GameSetup.HasSelectedObjective]"
 		using = default_fade_in_out
 		
 		# select any country
 		button = {
 			using = default_button_primary_big_action
-			parentanchor = left|vcenter
-			size = { 330 60 }
+			parentanchor = hcenter|vcenter
+			size = { 300 55 }
 			enabled = "[And(Not(GameSetup.HasSelectedTag), GameSetup.GetSelectedObjective.IsAvailableForAllCountries)]"
 			visible = no
 			onclick = "[GameSetup.OnStart]"
@@ -647,18 +657,18 @@ types objective_types
 				size = { 100% 100% }
 				text = "SELECT_ANY_COUNTRY"
 				align = center|nobaseline
-				using = fontsize_xl
+				using = fontsize_large
 				fontsize_min = 14
 				elide = right
-				margin = { 20 0 }
+				margin = { 15 0 }
 			}
 		}
 		
 		# start game
 		button = {
 			using = default_button_primary_big_action
-			parentanchor = right|vcenter
-			size = { 330 60 }
+			parentanchor = hcenter|vcenter
+			size = { 300 55 }
 			enabled = "[GameSetup.HasSelectedTag]"
 			visible = "[GameSetup.HasSelectedObjective]"
 			onclick = "[GameSetup.OnStart]"
@@ -687,10 +697,10 @@ types objective_types
 				size = { 100% 100% }
 				text = "START_GAME_TOOLTIP_FROM_SELECT_COUNTRY"
 				align = center|nobaseline
-				using = fontsize_xxl
+				using = fontsize_large
 				fontsize_min = 14
 				elide = right
-				margin = { 20 0 }
+				margin = { 15 0 }
 			}
 		}
 	}
