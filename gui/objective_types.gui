@@ -3,22 +3,28 @@ types objective_types
 	type objective_selection_menu = widget {
 		size = { 100% 100% }
 
-        #返回按钮
-        button_standard_back = {
-            parentanchor = left|bottom
-            position = { 1% -20 }
-            size = { 300 55 }
-            name = "back_button"
-            shortcut = "close_window"
-            using = fontsize_large
-            onclick = "[GameSetup.OnBack]"
-            oversound = "event:/SFX/UI/Global/pointer_over"
-            clicksound = "event:/SFX/UI/Global/close"
-        }
+        widget = {
+            name = "objective_selection_bottom_buttons"
+            parentanchor = hcenter|bottom
+            position = { 0 -20 }
+            size = { 1860 55 }
 
-        start_game_buttons = {
-            parentanchor = right|bottom
-            position = { -1% -20 }
+            button_standard_back = {
+                parentanchor = left|top
+                position = { 0 0 }
+                size = { 300 55 }
+                name = "back_button"
+                shortcut = "close_window"
+                using = fontsize_large
+                onclick = "[GameSetup.OnBack]"
+                oversound = "event:/SFX/UI/Global/pointer_over"
+                clicksound = "event:/SFX/UI/Global/close"
+            }
+
+            start_game_buttons = {
+                parentanchor = right|top
+                position = { 0 0 }
+            }
         }
 
         widget = {
