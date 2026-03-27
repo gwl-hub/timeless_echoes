@@ -1,0 +1,271 @@
+tiec_pol_integrate_prussia_button = {
+    name = tiec_pol_integrate_prussia_button
+    desc = tiec_pol_integrate_prussia_button_desc
+
+    visible = {
+        has_journal_entry = je_tiec_prussian_question
+        NOT = { has_variable = tiec_pol_prussia_resolved_var }
+        c:PRU ?= {
+            is_subject_of = ROOT
+        }
+    }
+
+    possible = {
+        legitimacy >= 75
+        authority >= 150
+        custom_tooltip = {
+            text = tiec_pol_prussia_integrate_possible_tt
+            c:PRU ?= {
+                is_subject_of = ROOT
+                liberty_desire < 20
+                relations:ROOT >= relations_threshold:amicable
+            }
+        }
+    }
+
+    effect = {
+        custom_tooltip = {
+            text = tiec_pol_integrate_prussia_effect_tt
+        }
+        set_variable = tiec_pol_prussia_integrated_var
+        set_variable = tiec_pol_prussia_resolved_var
+        annex_with_incorporation = c:PRU
+        add_modifier = {
+            name = modifier_tiec_pol_prussian_settlement
+            months = 120
+        }
+        add_prestige = 10
+        if = {
+            limit = {
+                c:LIT ?= {
+                    is_subject_of = ROOT
+                }
+            }
+            c:LIT ?= {
+                add_liberty_desire = 10
+            }
+        }
+    }
+
+    ai_chance = {
+        value = 20
+    }
+}
+
+tiec_pol_buffer_prussia_button = {
+    name = tiec_pol_buffer_prussia_button
+    desc = tiec_pol_buffer_prussia_button_desc
+
+    visible = {
+        has_journal_entry = je_tiec_prussian_question
+        NOT = { has_variable = tiec_pol_prussia_resolved_var }
+        c:PRU ?= {
+            is_subject_of = ROOT
+        }
+    }
+
+    possible = {
+        c:PRU ?= {
+            is_subject_of = ROOT
+        }
+    }
+
+    effect = {
+        custom_tooltip = {
+            text = tiec_pol_buffer_prussia_effect_tt
+        }
+        set_variable = tiec_pol_prussia_buffer_var
+        set_variable = tiec_pol_prussia_resolved_var
+        add_modifier = {
+            name = modifier_tiec_pol_prussian_buffer
+            months = 180
+        }
+        c:PRU ?= {
+            add_modifier = {
+                name = modifier_tiec_pol_prussian_punishment
+                months = 240
+            }
+            add_liberty_desire = -15
+        }
+        change_relations = {
+            country = c:PRU
+            value = 20
+        }
+        add_prestige = 5
+    }
+
+    ai_chance = {
+        value = 10
+    }
+}
+
+tiec_pol_punish_prussia_button = {
+    name = tiec_pol_punish_prussia_button
+    desc = tiec_pol_punish_prussia_button_desc
+
+    visible = {
+        has_journal_entry = je_tiec_prussian_question
+        NOT = { has_variable = tiec_pol_prussia_resolved_var }
+        c:PRU ?= {
+            is_subject_of = ROOT
+        }
+    }
+
+    possible = {
+        legitimacy >= 60
+        authority >= 150
+        c:PRU ?= {
+            is_subject_of = ROOT
+        }
+    }
+
+    effect = {
+        custom_tooltip = {
+            text = tiec_pol_punish_prussia_effect_tt
+        }
+        set_variable = tiec_pol_prussia_punished_var
+        set_variable = tiec_pol_prussia_resolved_var
+        add_modifier = {
+            name = modifier_tiec_pol_prussian_settlement
+            months = 120
+        }
+        c:PRU ?= {
+            add_modifier = {
+                name = modifier_tiec_pol_prussian_punishment
+                months = 240
+            }
+            add_liberty_desire = 15
+            change_relations = {
+                country = ROOT
+                value = -40
+            }
+        }
+        if = {
+            limit = {
+                c:LIT ?= {
+                    is_subject_of = ROOT
+                }
+            }
+            c:LIT ?= {
+                add_liberty_desire = 10
+            }
+        }
+        add_loyalists = {
+            value = 0.03
+        }
+    }
+
+    ai_chance = {
+        value = 70
+    }
+}
+
+tiec_pol_continue_dynastic_union_button = {
+    name = tiec_pol_continue_dynastic_union_button
+    desc = tiec_pol_continue_dynastic_union_button_desc
+
+    visible = {
+        has_journal_entry = je_tiec_future_of_the_union
+        NOT = { has_variable = tiec_pol_dynastic_union_var }
+        NOT = { has_variable = tiec_pol_lublin_path_var }
+    }
+
+    possible = {
+        legitimacy >= 60
+        custom_tooltip = {
+            text = tiec_pol_continue_dynastic_union_tt
+            c:LIT ?= {
+                is_subject_of = ROOT
+                is_subject_type = subject_type_personal_union
+                liberty_desire < 35
+            }
+        }
+    }
+
+    effect = {
+        custom_tooltip = {
+            text = tiec_pol_continue_dynastic_union_effect_tt
+        }
+        set_variable = tiec_pol_dynastic_union_var
+        remove_modifier = modifier_krakow_treaty_2
+        add_modifier = {
+            name = modifier_tiec_pol_dynastic_union
+            months = 240
+        }
+        c:LIT ?= {
+            remove_modifier = modifier_krakow_treaty_1
+            add_modifier = {
+                name = modifier_tiec_pol_dynastic_union_subject
+                months = 240
+            }
+            add_liberty_desire = -10
+        }
+        change_relations = {
+            country = c:LIT
+            value = 30
+        }
+    }
+
+    ai_chance = {
+        value = 15
+        if = {
+            limit = {
+                c:LIT ?= {
+                    liberty_desire > 20
+                }
+            }
+            add = 20
+        }
+    }
+}
+
+tiec_pol_reforge_lublin_button = {
+    name = tiec_pol_reforge_lublin_button
+    desc = tiec_pol_reforge_lublin_button_desc
+
+    visible = {
+        has_journal_entry = je_tiec_future_of_the_union
+        NOT = { has_variable = tiec_pol_dynastic_union_var }
+        NOT = { has_variable = tiec_pol_lublin_path_var }
+    }
+
+    possible = {
+        has_technology_researched = nationalism
+        legitimacy >= 75
+        authority >= 150
+        is_at_war = no
+        custom_tooltip = {
+            text = tiec_pol_reforge_lublin_tt
+            c:LIT ?= {
+                is_subject_of = ROOT
+                is_subject_type = subject_type_personal_union
+                liberty_desire < 25
+                relations:ROOT >= relations_threshold:amicable
+            }
+        }
+    }
+
+    effect = {
+        custom_tooltip = {
+            text = tiec_pol_reforge_lublin_effect_tt
+        }
+        set_variable = tiec_pol_lublin_path_var
+        remove_modifier = modifier_krakow_treaty_2
+        add_modifier = {
+            name = modifier_tiec_pol_lublin_campaign
+            months = 120
+        }
+        c:LIT ?= {
+            remove_modifier = modifier_krakow_treaty_1
+            add_liberty_desire = 5
+        }
+        change_relations = {
+            country = c:LIT
+            value = 20
+        }
+    }
+
+    ai_chance = {
+        value = 35
+    }
+}

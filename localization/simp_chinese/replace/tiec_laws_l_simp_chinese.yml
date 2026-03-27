@@ -2,6 +2,9 @@
  law_economic_republic: "商业共和制"
  law_economic_republic_desc: "一种由商人和小市民组成的委员会，以公民选举产生总督或市长为首管理国家的政治制度。"
 
+ law_royal_sangha_guardianship: "王室僧伽护持"
+ law_royal_sangha_guardianship_desc: "一种由暹罗君主以护法者身份统摄上座部僧伽的制度。王室通过赞助寺院、整饬僧纪与裁定教法正统来维系国家秩序，使僧团威望直接服务于王朝统治。"
+
  law_theocratic_feudalism: "神权采邑制"
  law_theocratic_feudalism_desc: "以教会王公的身份治理国家的制度，其采邑主教同时拥有世俗和宗教的双重地位。"
 

@@ -1,8 +1,23 @@
-on_diplomatic_play_started = {
+﻿on_diplomatic_play_started = {
     on_actions = {
         tiec_common_on_action_1
     }
 }
+on_game_started_after_lobby = {
+    on_actions = {
+        tiec_on_game_start
+    }
+}
+#TIEC-ON-GAME_STATRT
+tiec_on_game_start = {
+    effect = {
+        c:AFR ?= {
+            tiec_play_carthage_effect = yes
+        }
+    }
+}
+
+#TIEC-EFFECT
 tiec_common_on_action_1 = {
     effect = {
         if = {

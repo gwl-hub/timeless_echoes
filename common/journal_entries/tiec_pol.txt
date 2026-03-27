@@ -1,0 +1,396 @@
+je_tiec_prussian_question = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/diplomatic_action_icons/da_decrease_autonomy.dds"
+
+    is_shown_in_lobby = {
+        c:POL ?= THIS
+    }
+
+    is_shown_when_inactive = {
+        c:POL ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 1000
+
+    scripted_button = tiec_pol_integrate_prussia_button
+    scripted_button = tiec_pol_buffer_prussia_button
+    scripted_button = tiec_pol_punish_prussia_button
+
+    possible = {
+        c:POL ?= THIS
+        OR = {
+            has_variable = tiec_pol_prussia_resolved_var
+            c:PRU ?= {
+                is_subject_of = ROOT
+            }
+        }
+    }
+
+    immediate = {
+        if = {
+            limit = {
+                NOT = { has_variable = tiec_pol_intro_var }
+            }
+            set_variable = tiec_pol_intro_var
+            trigger_event = {
+                id = tiec_pol_events.1
+                popup = yes
+            }
+        }
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = { has_variable = tiec_pol_prussia_resolved_var }
+                }
+                desc = je_tiec_prussian_question_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_pol_prussia_resolved_var
+                }
+                desc = je_tiec_prussian_question_status_2
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_pol_prussia_policy_chosen_tt
+            OR = {
+                has_variable = tiec_pol_prussia_integrated_var
+                has_variable = tiec_pol_prussia_buffer_var
+                has_variable = tiec_pol_prussia_punished_var
+            }
+        }
+    }
+
+    fail = {
+        AND = {
+            NOT = { has_variable = tiec_pol_prussia_resolved_var }
+            OR = {
+                is_subject = yes
+                NOT = {
+                    c:PRU ?= {
+                        is_subject_of = ROOT
+                    }
+                }
+            }
+        }
+    }
+}
+
+je_tiec_future_of_the_union = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_map.dds"
+
+    is_shown_in_lobby = {
+        c:POL ?= THIS
+    }
+
+    is_shown_when_inactive = {
+        c:POL ?= THIS
+        has_variable = tiec_pol_prussia_resolved_var
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 950
+
+    scripted_button = tiec_pol_continue_dynastic_union_button
+    scripted_button = tiec_pol_reforge_lublin_button
+
+    possible = {
+        has_variable = tiec_pol_prussia_resolved_var
+        c:LIT ?= {
+            is_subject_of = ROOT
+            is_subject_type = subject_type_personal_union
+        }
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = { has_variable = tiec_pol_dynastic_union_var }
+                    NOT = { has_variable = tiec_pol_lublin_path_var }
+                }
+                desc = je_tiec_future_of_the_union_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_pol_dynastic_union_var
+                }
+                desc = je_tiec_future_of_the_union_status_2
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_pol_lublin_path_var
+                }
+                desc = je_tiec_future_of_the_union_status_3
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_pol_union_policy_chosen_tt
+            OR = {
+                has_variable = tiec_pol_dynastic_union_var
+                has_variable = tiec_pol_lublin_path_var
+            }
+        }
+    }
+
+    fail = {
+        OR = {
+            is_subject = yes
+            NOT = {
+                c:LIT ?= {
+                    is_subject_of = ROOT
+                    is_subject_type = subject_type_personal_union
+                }
+            }
+        }
+    }
+}
+
+je_tiec_reforge_union_of_lublin = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+    is_shown_in_lobby = {
+        c:POL ?= THIS
+    }
+
+    is_shown_when_inactive = {
+        c:POL ?= THIS
+        has_variable = tiec_pol_lublin_path_var
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 900
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_pol_lublin_route_chosen_tt
+            has_variable = tiec_pol_lublin_path_var
+        }
+        c:LIT ?= {
+            is_subject_of = ROOT
+            is_subject_type = subject_type_personal_union
+        }
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = { has_technology_researched = nationalism }
+                }
+                desc = je_tiec_reforge_union_of_lublin_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    has_technology_researched = nationalism
+                    OR = {
+                        legitimacy < 75
+                        is_at_war = yes
+                        c:LIT ?= { liberty_desire >= 25 }
+                        c:LIT ?= { relations:ROOT < relations_threshold:amicable }
+                    }
+                }
+                desc = je_tiec_reforge_union_of_lublin_status_2
+            }
+            triggered_desc = {
+                trigger = {
+                    has_technology_researched = nationalism
+                    legitimacy >= 75
+                    is_at_war = no
+                    c:LIT ?= {
+                        is_subject_of = ROOT
+                        is_subject_type = subject_type_personal_union
+                        liberty_desire < 25
+                        relations:ROOT >= relations_threshold:amicable
+                    }
+                }
+                desc = je_tiec_reforge_union_of_lublin_status_3
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_pol_lublin_technology_tt
+            has_technology_researched = nationalism
+        }
+        custom_tooltip = {
+            text = tiec_pol_lublin_legitimacy_tt
+            legitimacy >= 75
+        }
+        custom_tooltip = {
+            text = tiec_pol_lublin_peace_tt
+            is_at_war = no
+        }
+        custom_tooltip = {
+            text = tiec_pol_lithuania_loyal_tt
+            c:LIT ?= {
+                is_subject_of = ROOT
+                is_subject_type = subject_type_personal_union
+                liberty_desire < 25
+                relations:ROOT >= relations_threshold:amicable
+            }
+        }
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = tiec_pol_events.30
+            popup = yes
+        }
+    }
+
+    fail = {
+        OR = {
+            is_subject = yes
+            NOT = {
+                c:LIT ?= {
+                    is_subject_of = ROOT
+                    is_subject_type = subject_type_personal_union
+                }
+            }
+        }
+    }
+}
+
+je_tiec_restore_commonwealth = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_in_lobby = {
+        c:POL ?= THIS
+    }
+
+    is_shown_when_inactive = {
+        c:POL ?= THIS
+        has_variable = tiec_pol_lublin_reforged_var
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 850
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_pol_lublin_reforged_tt
+            has_variable = tiec_pol_lublin_reforged_var
+        }
+        game_date > 1856.1.1
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = {
+                        country_or_subject_owns_entire_state_region = STATE_BREST
+                        country_or_subject_owns_entire_state_region = STATE_EAST_GALICIA
+                        country_or_subject_owns_entire_state_region = STATE_GREATER_POLAND
+                        country_or_subject_owns_entire_state_region = STATE_LESSER_POLAND
+                        country_or_subject_owns_entire_state_region = STATE_KAUNAS
+                        country_or_subject_owns_entire_state_region = STATE_VILNIUS
+                        country_or_subject_owns_entire_state_region = STATE_MAZOVIA
+                        country_or_subject_owns_entire_state_region = STATE_POSEN
+                        country_or_subject_owns_entire_state_region = STATE_VOLHYNIA
+                        country_or_subject_owns_entire_state_region = STATE_WEST_GALICIA
+                        country_or_subject_owns_entire_state_region = STATE_WEST_PRUSSIA
+                        country_or_subject_owns_entire_state_region = STATE_SANDOMIRENSIS
+                        country_or_subject_owns_entire_state_region = STATE_PODLASKIE
+                        country_or_subject_owns_entire_state_region = STATE_KALVARIJA
+                        country_or_subject_owns_entire_state_region = STATE_CHELM
+                        country_or_subject_owns_entire_state_region = STATE_WRATISLAVIA
+                        country_or_subject_owns_entire_state_region = STATE_KIEV
+                        country_or_subject_owns_entire_state_region = STATE_MINSK
+                        country_or_subject_owns_entire_state_region = STATE_VITEBSK
+                        country_or_subject_owns_entire_state_region = STATE_MOGILEV
+                        country_or_subject_owns_entire_state_region = STATE_EAST_PRUSSIA
+                    }
+                }
+                desc = je_tiec_restore_commonwealth_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    country_or_subject_owns_entire_state_region = STATE_BREST
+                    country_or_subject_owns_entire_state_region = STATE_EAST_GALICIA
+                    country_or_subject_owns_entire_state_region = STATE_GREATER_POLAND
+                    country_or_subject_owns_entire_state_region = STATE_LESSER_POLAND
+                    country_or_subject_owns_entire_state_region = STATE_KAUNAS
+                    country_or_subject_owns_entire_state_region = STATE_VILNIUS
+                    country_or_subject_owns_entire_state_region = STATE_MAZOVIA
+                    country_or_subject_owns_entire_state_region = STATE_POSEN
+                    country_or_subject_owns_entire_state_region = STATE_VOLHYNIA
+                    country_or_subject_owns_entire_state_region = STATE_WEST_GALICIA
+                    country_or_subject_owns_entire_state_region = STATE_WEST_PRUSSIA
+                    country_or_subject_owns_entire_state_region = STATE_SANDOMIRENSIS
+                    country_or_subject_owns_entire_state_region = STATE_PODLASKIE
+                    country_or_subject_owns_entire_state_region = STATE_KALVARIJA
+                    country_or_subject_owns_entire_state_region = STATE_CHELM
+                    country_or_subject_owns_entire_state_region = STATE_WRATISLAVIA
+                    country_or_subject_owns_entire_state_region = STATE_KIEV
+                    country_or_subject_owns_entire_state_region = STATE_MINSK
+                    country_or_subject_owns_entire_state_region = STATE_VITEBSK
+                    country_or_subject_owns_entire_state_region = STATE_MOGILEV
+                    country_or_subject_owns_entire_state_region = STATE_EAST_PRUSSIA
+                }
+                desc = je_tiec_restore_commonwealth_status_2
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_pol_prussia_resolved_tt
+            has_variable = tiec_pol_prussia_resolved_var
+        }
+        custom_tooltip = {
+            text = tiec_pol_restore_commonwealth_states_tt
+            country_or_subject_owns_entire_state_region = STATE_BREST
+            country_or_subject_owns_entire_state_region = STATE_EAST_GALICIA
+            country_or_subject_owns_entire_state_region = STATE_GREATER_POLAND
+            country_or_subject_owns_entire_state_region = STATE_LESSER_POLAND
+            country_or_subject_owns_entire_state_region = STATE_KAUNAS
+            country_or_subject_owns_entire_state_region = STATE_VILNIUS
+            country_or_subject_owns_entire_state_region = STATE_MAZOVIA
+            country_or_subject_owns_entire_state_region = STATE_POSEN
+            country_or_subject_owns_entire_state_region = STATE_VOLHYNIA
+            country_or_subject_owns_entire_state_region = STATE_WEST_GALICIA
+            country_or_subject_owns_entire_state_region = STATE_WEST_PRUSSIA
+            country_or_subject_owns_entire_state_region = STATE_SANDOMIRENSIS
+            country_or_subject_owns_entire_state_region = STATE_PODLASKIE
+            country_or_subject_owns_entire_state_region = STATE_KALVARIJA
+            country_or_subject_owns_entire_state_region = STATE_CHELM
+            country_or_subject_owns_entire_state_region = STATE_WRATISLAVIA
+            country_or_subject_owns_entire_state_region = STATE_KIEV
+            country_or_subject_owns_entire_state_region = STATE_MINSK
+            country_or_subject_owns_entire_state_region = STATE_VITEBSK
+            country_or_subject_owns_entire_state_region = STATE_MOGILEV
+            country_or_subject_owns_entire_state_region = STATE_EAST_PRUSSIA
+        }
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = tiec_pol_events.40
+            popup = yes
+        }
+    }
+
+    fail = {
+        is_subject = yes
+    }
+}

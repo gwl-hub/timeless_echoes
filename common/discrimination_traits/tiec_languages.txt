@@ -6,3 +6,8 @@ language_gallo_italic = {
     type = language
     trait_group = language_group_romance
 }
+
+language_punic = {
+    type = language
+    trait_group = language_group_semitic
+}

@@ -34,6 +34,6 @@ colors = {
 	grey_observer = hsv360 	{	180	5	70	}
 	medium_blue =	hsv360 	{	215	70	55	}
 
-	blue_steel = { 32 112 165 }
-	asturian_blue = { 0 102 255 }
+	blue_steel = rgb{ 32 112 165 }
+	asturian_blue = rgb{ 0 102 255 }
 }

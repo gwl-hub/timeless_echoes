@@ -28,5 +28,13 @@ objectives_duckweed = {
 
 }
 
+objectives_rrimordial_deities = {
+	enabled_background = "gfx/interface/icons/objectives/te_5.dds"
+	icon = "gfx/interface/icons/objectives/great_game.dds"
+
+	recommended_tags = { AFR  }
+
+}
+
 
 

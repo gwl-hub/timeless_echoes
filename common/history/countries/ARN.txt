@@ -64,6 +64,8 @@
 		}
 		add_treasury  = 1000000
 
+		# Aragon journal chain:
+		# je_crown_crisis -> je_chartered_crown -> je_mediterranean_commercial_hegemony -> je_iberian_compact
 		add_journal_entry = {
 			type = je_crown_crisis
 		}

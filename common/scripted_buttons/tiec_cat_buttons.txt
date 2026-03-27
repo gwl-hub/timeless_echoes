@@ -10,7 +10,8 @@ reconciliation_with_nobility_button = {
     }
 
     possible = {
-        authority >= 100
+        authority >= 250
+        legitimacy >= 70
         je:je_crown_crisis = {
             NOT = { has_modifier = modifier_reconciliation_with_nobility }
         }
@@ -21,6 +22,7 @@ reconciliation_with_nobility_button = {
             name = reconciliation_with_nobility_var
             months = 12
         }
+        cancel_enactment = yes
         ig:ig_devout = {
             abandon_revolution = yes
         }
@@ -47,6 +49,7 @@ carry_the_revolution_end_button = {
     }
 
     possible = {
+        legitimacy >= 80
         is_enacting_law = law_type:law_presidential_republic
     }
 
@@ -56,5 +59,257 @@ carry_the_revolution_end_button = {
     }
     ai_chance = {
         value = 10
+    }
+}
+
+convene_cortes_button = {
+    name = convene_cortes_button
+    desc = convene_cortes_button_desc
+
+    visible = {
+        has_journal_entry = je_chartered_crown
+        custom_tooltip = {
+            text = convene_cortes_button_available_tt
+            NOT = { has_variable = convened_cortes_var }
+        }
+    }
+
+    possible = {
+        authority >= 250
+        legitimacy >= 80
+        treasury >= 150000
+    }
+
+    effect = {
+        set_variable = convened_cortes_var
+        add_legitimacy = 10
+        add_loyalists = {
+            strata = middle
+            value = 0.1
+        }
+        add_modifier = {
+            name = modifier_cortes_restored
+            years = 5
+        }
+    }
+
+    ai_chance = {
+        value = 25
+    }
+}
+
+grant_municipal_charters_button = {
+    name = grant_municipal_charters_button
+    desc = grant_municipal_charters_button_desc
+
+    visible = {
+        has_journal_entry = je_chartered_crown
+        custom_tooltip = {
+            text = grant_municipal_charters_button_available_tt
+            NOT = { has_variable = municipal_charters_var }
+        }
+    }
+
+    possible = {
+        treasury >= 400000
+        root.gdp > 7000000
+        country_has_building_group_levels = {
+            type = bg_trade
+            value >= 4
+        }
+    }
+
+    effect = {
+        set_variable = municipal_charters_var
+        add_modifier = {
+            name = modifier_municipal_charters
+            years = 5
+        }
+    }
+
+    ai_chance = {
+        value = 20
+    }
+}
+
+integrate_pamplona_button = {
+    name = integrate_pamplona_button
+    desc = integrate_pamplona_button_desc
+
+    visible = {
+        has_journal_entry = je_chartered_crown
+        exists = c:NAV
+        c:NAV ?= {
+            is_subject_of = root
+        }
+        custom_tooltip = {
+            text = integrate_pamplona_button_available_tt
+            NOT = { has_variable = integrated_pamplona_var }
+        }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = integrate_pamplona_button_possible_tt
+            c:NAV ?= {
+                is_subject_of = root
+                liberty_desire < 10
+                relations:root >= relations_threshold:amicable
+            }
+        }
+        legitimacy >= 90
+        authority >= 200
+    }
+
+    effect = {
+        set_variable = integrated_pamplona_var
+        annex_with_incorporation = c:NAV
+        add_modifier = {
+            name = modifier_integrated_pamplona
+            years = 10
+        }
+        add_prestige = 10
+    }
+
+    ai_chance = {
+        value = 30
+    }
+}
+
+establish_consulado_del_mar_button = {
+    name = establish_consulado_del_mar_button
+    desc = establish_consulado_del_mar_button_desc
+
+    visible = {
+        has_journal_entry = je_mediterranean_commercial_hegemony
+        custom_tooltip = {
+            text = establish_consulado_del_mar_button_available_tt
+            NOT = { has_variable = consulado_del_mar_var }
+        }
+    }
+
+    possible = {
+        treasury >= 450000
+        prestige >= 90
+        country_has_building_group_levels = {
+            type = bg_trade
+            value >= 8
+        }
+    }
+
+    effect = {
+        set_variable = consulado_del_mar_var
+        add_modifier = {
+            name = modifier_consulado_del_mar
+            years = 10
+        }
+        add_prestige = 10
+    }
+
+    ai_chance = {
+        value = 20
+    }
+}
+
+organize_royal_arsenal_button = {
+    name = organize_royal_arsenal_button
+    desc = organize_royal_arsenal_button_desc
+
+    visible = {
+        has_journal_entry = je_mediterranean_commercial_hegemony
+        custom_tooltip = {
+            text = organize_royal_arsenal_button_available_tt
+            NOT = { has_variable = royal_arsenal_var }
+        }
+    }
+
+    possible = {
+        authority >= 250
+        navy_size >= 20
+        treasury >= 300000
+    }
+
+    effect = {
+        set_variable = royal_arsenal_var
+        add_modifier = {
+            name = modifier_royal_arsenal
+            years = 10
+        }
+    }
+
+    ai_chance = {
+        value = 20
+    }
+}
+
+sponsor_iberian_networks_button = {
+    name = sponsor_iberian_networks_button
+    desc = sponsor_iberian_networks_button_desc
+
+    visible = {
+        has_journal_entry = je_iberian_compact
+        custom_tooltip = {
+            text = sponsor_iberian_networks_button_available_tt
+            NOT = { has_variable = iberian_networks_var }
+        }
+    }
+
+    possible = {
+        authority >= 250
+        prestige >= 140
+        treasury >= 400000
+    }
+
+    effect = {
+        set_variable = iberian_networks_var
+        add_modifier = {
+            name = modifier_iberian_networks
+            years = 10
+        }
+    }
+
+    ai_chance = {
+        value = 15
+    }
+}
+
+proclaim_iberian_compact_button = {
+    name = proclaim_iberian_compact_button
+    desc = proclaim_iberian_compact_button_desc
+
+    visible = {
+        has_journal_entry = je_iberian_compact
+        custom_tooltip = {
+            text = proclaim_iberian_compact_button_available_tt
+            NOT = { has_variable = iberian_compact_var }
+        }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = proclaim_iberian_compact_button_possible_tt
+            any_country = {
+                country_is_in_iberia = yes
+                NOT = { this = root }
+                relations:root >= relations_threshold:amicable
+                count >= 2
+            }
+        }
+        prestige >= 180
+        treasury >= 750000
+        navy_size >= 30
+    }
+
+    effect = {
+        set_variable = iberian_compact_var
+        add_modifier = {
+            name = modifier_iberian_compact
+            years = 10
+        }
+        add_prestige = 10
+    }
+
+    ai_chance = {
+        value = 15
     }
 }

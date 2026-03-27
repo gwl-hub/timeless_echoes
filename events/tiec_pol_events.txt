@@ -1,0 +1,124 @@
+namespace = tiec_pol_events
+
+tiec_pol_events.1 = {
+    type = country_event
+    placement = ROOT
+
+    title = tiec_pol_events.1.t
+    desc = tiec_pol_events.1.d
+    flavor = tiec_pol_events.1.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+
+    option = {
+        name = tiec_pol_events.1.a
+        default_option = yes
+        ai_chance = {
+            base = 100
+        }
+    }
+}
+
+tiec_pol_events.30 = {
+    type = country_event
+    placement = ROOT
+
+    title = tiec_pol_events.30.t
+    desc = tiec_pol_events.30.d
+    flavor = tiec_pol_events.30.f
+    event_image = { video = "europenorthamerica_political_extremism" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/event_paper.dds"
+    duration = 3
+    trigger = {}
+
+    option = {
+        name = tiec_pol_events.30.a
+        default_option = yes
+        ai_chance = {
+            base = 60
+        }
+        custom_tooltip = {
+            text = tiec_pol_lublin_compromise_effect_tt
+        }
+        set_variable = tiec_pol_lublin_reforged_var
+        set_variable = tiec_pol_lublin_compromise_var
+        remove_modifier = modifier_tiec_pol_lublin_campaign
+        add_modifier = {
+            name = modifier_tiec_pol_lublin_compromise
+            months = 240
+        }
+        c:LIT ?= {
+            add_modifier = {
+                name = modifier_tiec_pol_lithuanian_privileges
+                months = 240
+            }
+            add_liberty_desire = -15
+        }
+        change_relations = {
+            country = c:LIT
+            value = 30
+        }
+    }
+
+    option = {
+        name = tiec_pol_events.30.b
+        ai_chance = {
+            base = 40
+        }
+        custom_tooltip = {
+            text = tiec_pol_warsaw_dominance_effect_tt
+        }
+        set_variable = tiec_pol_lublin_reforged_var
+        set_variable = tiec_pol_warsaw_dominance_var
+        remove_modifier = modifier_tiec_pol_lublin_campaign
+        add_modifier = {
+            name = modifier_tiec_pol_warsaw_dominance
+            months = 240
+        }
+        c:LIT ?= {
+            add_liberty_desire = 15
+            change_relations = {
+                country = ROOT
+                value = -40
+            }
+        }
+        add_prestige = 15
+        add_loyalists = {
+            value = 0.03
+        }
+    }
+}
+
+tiec_pol_events.40 = {
+    type = country_event
+    placement = ROOT
+
+    title = tiec_pol_events.40.t
+    desc = tiec_pol_events.40.d
+    flavor = tiec_pol_events.40.f
+    event_image = { video = "unspecific_military_parade" }
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+    duration = 3
+    trigger = {}
+
+    option = {
+        name = tiec_pol_events.40.a
+        default_option = yes
+        ai_chance = {
+            base = 100
+        }
+        custom_tooltip = {
+            text = tiec_pol_commonwealth_reborn_effect_tt
+        }
+        add_modifier = {
+            name = modifier_tiec_pol_commonwealth_reborn
+            months = 240
+        }
+        add_prestige = 50
+    }
+}

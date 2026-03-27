@@ -1,0 +1,240 @@
+namespace = cat_events
+
+cat_events.1 = {
+    type = country_event
+    placement = ROOT
+
+    title = cat_events.1.t
+    desc = cat_events.1.d
+    flavor = cat_events.1.f
+
+    event_image = {
+        video = "middleeast_courtroom_upheaval"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+    }
+
+    option = {
+        name = cat_events.1.a
+        default_option = yes
+        ai_chance = {
+            base = 55
+        }
+        hidden_effect = {
+            random_political_movement = {
+                limit = {
+                    is_political_movement_type = movement_land_reform
+                }
+                remove_modifier = modifier_peasant_riots
+            }
+        }
+        add_legitimacy = 10
+        add_journal_entry = {
+            type = je_chartered_crown
+        }
+    }
+
+    option = {
+        name = cat_events.1.b
+        ai_chance = {
+            base = 45
+        }
+        hidden_effect = {
+            random_political_movement = {
+                limit = {
+                    is_political_movement_type = movement_land_reform
+                }
+                remove_modifier = modifier_peasant_riots
+            }
+        }
+        add_loyalists = {
+            strata = middle
+            value = 0.1
+        }
+        add_journal_entry = {
+            type = je_chartered_crown
+        }
+    }
+}
+
+cat_events.2 = {
+    type = country_event
+    placement = ROOT
+
+    title = cat_events.2.t
+    desc = cat_events.2.d
+    flavor = cat_events.2.f
+
+    event_image = {
+        video = "middleeast_courtroom_upheaval"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    option = {
+        name = cat_events.2.a
+        default_option = yes
+        ai_chance = {
+            base = 55
+        }
+        add_modifier = {
+            name = modifier_chartered_crown
+            years = 15
+        }
+        add_modifier = {
+            name = modifier_crown_of_charters
+            days = long_modifier_time
+        }
+        add_loyalists = {
+            strata = middle
+            value = 0.2
+        }
+        add_journal_entry = {
+            type = je_mediterranean_commercial_hegemony
+        }
+    }
+
+    option = {
+        name = cat_events.2.b
+        ai_chance = {
+            base = 45
+        }
+        add_modifier = {
+            name = modifier_chartered_crown
+            years = 15
+        }
+        add_modifier = {
+            name = modifier_ports_of_the_crown
+            days = long_modifier_time
+        }
+        add_prestige = 10
+        add_journal_entry = {
+            type = je_mediterranean_commercial_hegemony
+        }
+    }
+}
+
+cat_events.3 = {
+    type = country_event
+    placement = ROOT
+
+    title = cat_events.3.t
+    desc = cat_events.3.d
+    flavor = cat_events.3.f
+
+    event_image = {
+        video = "event_trade"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_trade.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    option = {
+        name = cat_events.3.a
+        default_option = yes
+        ai_chance = {
+            base = 50
+        }
+        add_modifier = {
+            name = modifier_mediterranean_hegemony
+            years = 20
+        }
+        add_prestige = 25
+        add_journal_entry = {
+            type = je_iberian_compact
+        }
+    }
+
+    option = {
+        name = cat_events.3.b
+        ai_chance = {
+            base = 50
+        }
+        add_modifier = {
+            name = modifier_consulado_del_mar
+            years = 15
+        }
+        add_modifier = {
+            name = modifier_royal_arsenal
+            years = 15
+        }
+        add_prestige = 15
+        add_journal_entry = {
+            type = je_iberian_compact
+        }
+    }
+}
+
+cat_events.4 = {
+    type = country_event
+    placement = ROOT
+
+    title = cat_events.4.t
+    desc = cat_events.4.d
+    flavor = cat_events.4.f
+
+    event_image = {
+        video = "event_diplomacy"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_diplomacy.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    option = {
+        name = cat_events.4.a
+        default_option = yes
+        ai_chance = {
+            base = 55
+        }
+        add_modifier = {
+            name = modifier_iberian_influence
+            years = 20
+        }
+        add_prestige = 35
+    }
+
+    option = {
+        name = cat_events.4.b
+        ai_chance = {
+            base = 45
+        }
+        add_modifier = {
+            name = modifier_iberian_compact
+            years = 20
+        }
+        add_modifier = {
+            name = modifier_iberian_influence
+            years = 10
+        }
+        add_prestige = 20
+    }
+}

@@ -1,0 +1,154 @@
+﻿effect_1900_start = {
+    c:POL = {
+        every_subject_or_below = {
+            c:POL = {
+                annex_with_incorporation = prev
+            }
+        }
+        change_tag = PLC
+    }
+    c:SAX = {
+        every_subject_or_below = {
+            c:SAX = {
+                annex_with_incorporation = prev
+            }
+        }
+    }
+    c:RHE = {
+        every_subject_or_below = {
+            c:RHE = {
+                annex_with_incorporation = prev
+            }
+        }
+    }
+    c:ITC = {
+        every_subject_or_below = {
+            c:ITC = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:PAP
+    }
+    c:CAT = {
+        every_subject_or_below = {
+            c:CAR = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:SIC
+        annex_with_incorporation = c:SAR
+    }
+    c:BYZ = {
+        annex_with_incorporation = c:BUL
+        annex_with_incorporation = c:SER
+        s:STATE_MONTENEGRO.region_state:BOS = { set_state_owner = c:BYZ }
+    }
+    c:ANL = {
+        every_subject_or_below = {
+            c:ANL = {
+                annex_with_incorporation = prev
+            }
+        }
+        annex_with_incorporation = c:MAS
+        annex_with_incorporation = c:AIT
+        annex_with_incorporation = c:CON
+        annex_with_incorporation = c:TUG
+        annex_with_incorporation = c:TUA
+        annex_with_incorporation = c:ADG
+        annex_with_incorporation = c:OUA
+        annex_with_incorporation = c:SAH
+        annex_with_incorporation = c:TRZ
+    }
+}
+
+tiec_play_carthage_effect = {
+    if = {
+        limit = {
+            is_player = yes
+        }
+        s:STATE_TUNISIA = {
+            set_owner_of_provinces = {
+                country = c:TUG
+                provinces = {
+                    x40D021 x57186F x5BE6C7 x6C10D8 x704227 x7CF7C9 x7EA4E1 x9A4E94 xA0F7A4 xA24948 xA77517 xBA7F1A xBFD021 xC4C64B xC9AE6E x1C0C13
+                }
+            }
+        }
+        s:STATE_CONSTANTINE = {
+            set_owner_of_provinces = {
+                country = c:TUN
+                provinces = {
+                    x0050A0 x01D0A0 x265E07 x7C6240 x8050A0 x8090DF xA12B39 xA39A15 xB5486B xDC0687
+                }
+            }
+        }
+        s:STATE_ALGIERS = {
+            set_owner_of_provinces = {
+                country = c:TUN
+                provinces = {
+                    x20EF40 x713C2F xA75E78 xB951DE xC6BA37 xCB898B
+                }
+            }
+        }
+        s:STATE_ORAN = {
+            set_owner_of_provinces = {
+                country = c:TUN
+                provinces = {
+                    x3E6888 x6736D2 xB735DB xC2269C xDFB0C0
+                }
+            }
+        }
+        s:STATE_INNER_MOROCCO = {
+            set_owner_of_provinces = {
+                country = c:TUN
+                provinces = {
+                    xF05E87
+                }
+            }
+        }
+        s:STATE_FEZ = {
+            set_owner_of_provinces = {
+                country = c:TUN
+                provinces = {
+                    x638C69
+                }
+            }
+        }
+        c:AFR = { annex_with_incorporation = c:TUN }
+        s:STATE_FEZ.region_state:ANL = { set_state_owner = c:ALD }
+        s:STATE_INNER_MOROCCO.region_state:ANL = { set_state_owner = c:ALD }
+        s:STATE_MARRAKECH.region_state:ANL = { set_state_owner = c:ALD }
+        s:STATE_AL_RIF.region_state:ANL = { set_state_owner = c:AFR }
+        c:AFR = {
+            set_capital = STATE_TUNISIA
+            every_scope_state = {
+                state_region = {
+                    add_homeland = cu:knnm
+                }
+            }
+            every_scope_pop = {
+                limit = {
+                    religion = rel:sunni
+                }
+                change_pop_religion = { target = rel:punic_pagan value = 1 }
+            }
+            every_scope_pop = {
+                limit = {
+                    culture = {
+                        has_discrimination_trait = heritage_arab
+                    }
+                }
+                change_pop_culture = { target = cu:knnm value = 1 }
+            }
+        }
+        c:TUG = {
+            annex_with_incorporation = c:ALD
+            annex_with_incorporation = c:MZB
+            annex_with_incorporation = c:TUA
+            annex_with_incorporation = c:TEK
+        }
+    }
+    else = {
+        annex_with_incorporation = c:AFR
+    }
+}

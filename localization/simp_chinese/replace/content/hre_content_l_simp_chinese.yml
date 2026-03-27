@@ -83,7 +83,7 @@
  je_government_breakdown_reason: "国家的行政能力因为多种因素已然崩溃，崩溃的影响严重影响到了国家稳定和税收，这得解决。"
  je_government_breakdown_goal: "以下条件必须满足5年（可以中断）："
  save_government_breakdown_tt: "[ROOT.GetCountry.GetName]的[concept_bureaucracy]大于0"
- je_government_breakdown_lobby: "崩溃的行政能力严重影响了国家运转的能力，还要在稳定局势的同时，警惕那些旧时代臭虫反扑。"
+ je_government_breakdown_lobby: "#v 此日志由该MOD添加：#yellow 错落春秋#!#!\n崩溃的行政能力严重影响了国家运转的能力，不仅仅要在稳定现在的局势，同时还要注意阴影下的破坏者。"
 
  hre_events.6.t: "行政能力恢复"
  hre_events.6.d: "[ROOT.GetCountry.GetName]的行政能力恢复"

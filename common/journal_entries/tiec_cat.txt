@@ -13,7 +13,7 @@ je_crown_crisis = {
     scripted_button = reconciliation_with_nobility_button
     scripted_button = carry_the_revolution_end_button
 
-    on_dayly_pulse = {
+    on_weekly_pulse = {
         effect = {
            if = {
                limit = {
@@ -29,23 +29,19 @@ je_crown_crisis = {
     complete = {
         custom_tooltip = {
             text = political_movement_low_tt
-            any_political_movement = {
+            every_political_movement = {
                 political_movement_radicalism <= 0.2
             }
             NOT = { has_variable = carry_the_revolution_end_var }
             any_revolution_ongoing = no
         }
-        game_date = 1841.1.1
+        game_date > 1841.1.1
     }
 
     on_complete = {
-        hidden_effect = {
-            random_political_movement = {
-                limit = {
-                    is_political_movement_type = movement_land_reform
-                }
-                remove_modifier = modifier_peasant_riots
-            }
+        trigger_event = {
+            id = cat_events.1
+            popup = yes
         }
     }
 
@@ -77,4 +73,195 @@ je_crown_crisis = {
         }
     }
 
+}
+
+je_chartered_crown = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+    is_shown_in_lobby = {
+        c:ARN ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 9500
+
+    scripted_button = convene_cortes_button
+    scripted_button = grant_municipal_charters_button
+    scripted_button = integrate_pamplona_button
+
+    complete = {
+        custom_tooltip = {
+            text = je_chartered_crown_cortes_tt
+            has_variable = convened_cortes_var
+        }
+        custom_tooltip = {
+            text = je_chartered_crown_charters_tt
+            has_variable = municipal_charters_var
+        }
+        custom_tooltip = {
+            text = je_chartered_crown_navarre_tt
+            trigger_if = {
+                limit = {
+                    exists = c:NAV
+                    c:NAV ?= {
+                        is_subject_of = root
+                    }
+                }
+                has_variable = integrated_pamplona_var
+            }
+        }
+        custom_tooltip = {
+            text = je_chartered_crown_laws_tt
+            OR = {
+                has_law = law_type:law_census_voting
+                has_law = law_type:law_universal_suffrage
+            }
+        }
+        custom_tooltip = {
+            text = je_chartered_crown_trade_tt
+            country_has_building_group_levels = {
+                type = bg_trade
+                value >= 6
+            }
+        }
+        country_legitimacy >= 90
+        country_has_voting_franchise = yes
+        treasury >= 400000
+        OR = {
+            has_law = law_type:law_monarchy
+            has_law = law_type:law_theocracy
+        }
+        any_revolution_ongoing = no
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = cat_events.2
+            popup = yes
+        }
+    }
+
+    fail = {
+        NOT = {
+            OR = {
+                has_law = law_type:law_monarchy
+                has_law = law_type:law_theocracy
+            }
+        }
+    }
+
+    on_fail = {
+        add_radicals = {
+            strata = upper
+            value = medium_radicals
+        }
+    }
+}
+
+je_mediterranean_commercial_hegemony = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_trade.dds"
+
+    is_shown_in_lobby = {
+        c:ARN ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 9000
+
+    scripted_button = establish_consulado_del_mar_button
+    scripted_button = organize_royal_arsenal_button
+
+    complete = {
+        custom_tooltip = {
+            text = je_mediterranean_hegemony_consulado_tt
+            has_variable = consulado_del_mar_var
+        }
+        custom_tooltip = {
+            text = je_mediterranean_hegemony_arsenal_tt
+            has_variable = royal_arsenal_var
+        }
+        custom_tooltip = {
+            text = je_mediterranean_hegemony_navy_tt
+            navy_size >= 25
+        }
+        custom_tooltip = {
+            text = je_mediterranean_hegemony_trade_tt
+            country_has_building_group_levels = {
+                type = bg_trade
+                value >= 10
+            }
+        }
+        root.gdp > 16000000
+        prestige >= 125
+        treasury >= 500000
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = cat_events.3
+            popup = yes
+        }
+    }
+}
+
+je_iberian_compact = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/alert_icons/active_peace_deal.dds"
+
+    is_shown_in_lobby = {
+        c:ARN ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 8500
+
+    scripted_button = sponsor_iberian_networks_button
+    scripted_button = proclaim_iberian_compact_button
+
+    complete = {
+        custom_tooltip = {
+            text = je_iberian_compact_networks_tt
+            has_variable = iberian_networks_var
+        }
+        custom_tooltip = {
+            text = je_iberian_compact_proclaimed_tt
+            has_variable = iberian_compact_var
+        }
+        custom_tooltip = {
+            text = je_iberian_compact_partner_tt
+            any_country = {
+                country_is_in_iberia = yes
+                NOT = { this = root }
+                relations:root >= relations_threshold:amicable
+            }
+        }
+        custom_tooltip = {
+            text = je_iberian_compact_multiple_partners_tt
+            any_country = {
+                country_is_in_iberia = yes
+                NOT = { this = root }
+                relations:root >= relations_threshold:amicable
+                count >= 2
+            }
+        }
+        custom_tooltip = {
+            text = je_iberian_compact_navy_tt
+            navy_size >= 50
+        }
+        root.gdp > 25000000
+        prestige >= 180
+        treasury >= 750000
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = cat_events.4
+            popup = yes
+        }
+    }
 }

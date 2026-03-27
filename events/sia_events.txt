@@ -1,0 +1,190 @@
+namespace = sia_events
+
+sia_events.1 = {
+    type = country_event
+    placement = ROOT
+
+    title = sia_events.1.t
+    desc = sia_events.1.d
+    flavor = sia_events.1.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+
+    }
+
+    option = {
+        name = sia_events.1.a
+        default_option = yes
+        remove_variable = tiec_sia_thonburi_return_pending_var
+        set_variable = tiec_sia_thonburi_returned_var
+        add_loyalists = {
+            value = 0.05
+        }
+        add_modifier = {
+            name = modifier_sia_thonburi_claimant_at_court
+            months = 60
+        }
+        create_character = {
+            first_name = "Sin"
+            last_name = "Zheng"
+            culture = thai
+            religion = buddhist
+            historical = yes
+            birth_date = 1815.4.17
+            female = no
+            noble = yes
+            interest_group = ig_armed_forces
+            save_scope_as = tiec_sia_claimant_scope
+            add_random_trait = personality
+            add_random_trait = skill
+            on_created = {
+                place_character_in_void = 10000
+            }
+        }
+        je:je_sia_thonburi_legacy = {
+            add_progress = { value = 20 name = tiec_sia_reform_progress_bar }
+        }
+        hidden_effect = {
+            trigger_event = {
+                id = sia_events.2
+                days = 90
+                popup = yes
+            }
+        }
+    }
+
+    option = {
+        name = sia_events.1.b
+        remove_variable = tiec_sia_thonburi_return_pending_var
+        add_radicals = {
+            value = 0.05
+            strata = lower
+        }
+    }
+}
+
+sia_events.2 = {
+    type = country_event
+    placement = ROOT
+
+    title = sia_events.2.t
+    desc = sia_events.2.d
+    flavor = sia_events.2.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+    }
+
+    option = {
+        name = sia_events.2.a
+        default_option = yes
+        trigger = {
+            legitimacy >= 75
+            is_at_war = no
+            ig:ig_armed_forces = {
+                approval >= 0
+            }
+        }
+        remove_modifier = modifier_sia_thonburi_claimant_at_court
+        add_modifier = {
+            name = modifier_sia_restored_thonburi_dynasty
+            months = 180
+        }
+        set_variable = tiec_sia_claimant_enthroned_var
+        every_scope_character = {
+            limit = {
+                is_heir = yes
+                NOT = { this = scope:tiec_sia_claimant_scope }
+            }
+            kill_character = { hidden = yes }
+        }
+        scope:tiec_sia_claimant_scope = {
+            set_character_as_ruler = yes
+            free_character_from_void = yes
+        }
+        je:je_sia_thonburi_legacy = {
+            add_progress = { value = 20 name = tiec_sia_reform_progress_bar }
+        }
+        hidden_effect = {
+            debug_log = "[TIEC][sia_events.2] Claimant became ruler and added 20 reform progress"
+        }
+    }
+
+    option = {
+        name = sia_events.2.b
+        scope:tiec_sia_claimant_scope = {
+            free_character_from_void = yes
+        }
+        add_modifier = {
+            name = modifier_sia_divided_succession
+            months = 120
+        }
+    }
+}
+
+sia_events.3 = {
+    type = country_event
+    placement = ROOT
+
+    title = sia_events.3.t
+    desc = sia_events.3.d
+    flavor = sia_events.3.f
+
+    event_image = {
+        video = "europenorthamerica_political_extremism"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    duration = 3
+
+    trigger = {
+    }
+
+    immediate = {
+    }
+
+    option = {
+        name = sia_events.3.a
+        default_option = yes
+        add_modifier = {
+            name = modifier_sia_overlord_of_indochina
+            months = 240
+        }
+    }
+
+    option = {
+        name = sia_events.3.b
+        add_modifier = {
+            name = modifier_sia_chakravartin_reforms
+            months = 240
+        }
+    }
+}

@@ -1,0 +1,33 @@
+knnm= {
+    color= hsv { 0.692 0.396 0.396 }
+    religion = punic_pagan
+    heritage = heritage_syriac
+    language = language_punic
+    traditions = {  }
+
+    obsessions = {
+
+    }
+
+    male_common_first_names = {
+        Abbar Abdmelqart Adonibaal Agbal Ahirom Azimilik Baal Baalhanno Bodashtart Bodo Bodmelqart Bomilcar Bostar Boulomenus Carthalo Chelbes
+        Eshbaal Eugoras Germelqart Hamilcar Hannibal Hanno Hasdrubal Himilco Hiram Mago Maharbal Mattan Metallo Milkherem Milkiram
+        Paltibaal Philosir Boodes Bomical Gisgo Malchus Abdhamon Abibaal Abirami Ahumm Eshmounhilles Eshmouniaton  Melqartshama Batnoam Urumilki Yehomilk Yadamilk Baaliaton Barekbaal Gerbaal Gerimilki Khiletzbaal Tabnit Yutpan Zimrida
+        Danel Kanmi Maharbaal Milkpilles Melqartpilles Milkyaton Massinissa Hiempsal Juba
+    }
+    female_common_first_names = {
+        Abdosir Arishat Astarte Batnoam Dido Shayna Sophonisba Tamar Adiya Tabua Yapa Ytab Suhaima Huldu Mashah Gamila Asherah Izavel Iezabel Elissa Muttunbaal
+    }
+
+    noble_last_names = {
+        Abbarid Adonibaal Adonibaalid Ahirom Ahiromid Baalhannid Baalid Barca Barcid Bostara Bostarid Chelbesid Eshbaalid Eugarid Eugorid Gerbalid Gisgo Gisgoid Hammid Hannid Hiramid Magid Mago Mashhid Mattanid Metallid Milkiramid Philosirid Ummashid Bodona Bodonid
+    }
+    common_last_names = {
+        Abbarid Adonibaal Adonibaalid Ahirom Ahiromid Baalhannid Baalid Barca Barcid Bostara Bostarid Chelbesid Eshbaalid Eugarid Eugorid Gerbalid Gisgo Gisgoid Hammid Hannid Hiramid Magid Mago Mashhid Mattanid Metallid Milkiramid Philosirid Ummashid Bodona Bodonid
+    }
+
+    ethnicities = {
+        1 = caucasian
+    }
+    graphics = european
+}

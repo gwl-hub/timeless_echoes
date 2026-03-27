@@ -9,3 +9,9 @@ christianity = {
     heritage = heritage_christian
     color = rgb { 35 77 99 }
 }
+
+punic_pagan = {
+    icon = "gfx/interface/icons/religion_icons/punic_pagan.dds"
+    heritage = heritage_indigenous
+    color = rgb{ 0.45 0.25 0.2 }
+}

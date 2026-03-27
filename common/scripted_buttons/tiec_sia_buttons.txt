@@ -1,0 +1,317 @@
+tiec_sia_thonburi_return_button = {
+    name = tiec_sia_thonburi_return_button
+    desc = tiec_sia_thonburi_return_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_thonburi_return_pending_var }
+    }
+
+    possible = {
+        has_law_or_variant = law_type:law_monarchy
+        custom_tooltip = {
+            text = tiec_sia_not_yet_returned_tt
+            NOT = { has_variable = tiec_sia_thonburi_returned_var }
+        }
+        custom_tooltip = {
+            text = tiec_sia_thonburi_return_pending_tt
+            NOT = { has_variable = tiec_sia_thonburi_return_pending_var }
+        }
+    }
+
+    selected = {
+    }
+
+    effect = {
+        set_variable = tiec_sia_thonburi_return_pending_var
+        debug_log = "[TIEC][sia_button.thonburi_return] Triggering return of Thonburi heir event"
+        trigger_event = {
+            id = sia_events.1
+            popup = yes
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_centralize_mandala_button = {
+    name = tiec_sia_centralize_mandala_button
+    desc = tiec_sia_centralize_mandala_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_mandala_centralized_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_sia_claimant_enthroned_tt
+            has_variable = tiec_sia_claimant_enthroned_var
+        }
+        legitimacy >= 75
+        is_at_war = no
+        country_or_subject_owns_entire_state_region = STATE_BANGKOK
+        country_or_subject_owns_entire_state_region = STATE_CHIANG_MAI
+        country_or_subject_owns_entire_state_region = STATE_NAKHON_RATCHASIMA
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.centralize_mandala] Advancing mandala centralization reform"
+        set_variable = tiec_sia_mandala_centralized_var
+        add_loyalists = {
+            value = 0.05
+        }
+        add_modifier = {
+            name = modifier_sia_mandala_order
+            months = 180
+        }
+        je:je_sia_thonburi_legacy = {
+            add_progress = { value = 35 name = tiec_sia_reform_progress_bar }
+        }
+        hidden_effect = {
+            debug_log = "[TIEC][sia_button.centralize_mandala] Added 35 reform progress"
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_modernize_court_button = {
+    name = tiec_sia_modernize_court_button
+    desc = tiec_sia_modernize_court_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_court_modernized_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_sia_claimant_enthroned_tt
+            has_variable = tiec_sia_claimant_enthroned_var
+        }
+        legitimacy >= 80
+        is_at_war = no
+        any_scope_building = {
+            is_building_type = building_university
+            level >= 2
+        }
+        any_scope_building = {
+            is_building_type = building_government_administration
+            level >= 2
+        }
+        root.gdp > 3000000
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.modernize_court] Advancing court modernization reform"
+        set_variable = tiec_sia_court_modernized_var
+        add_loyalists = {
+            value = 0.05
+        }
+        add_modifier = {
+            name = modifier_sia_reformed_palace
+            months = 180
+        }
+        je:je_sia_thonburi_legacy = {
+            add_progress = { value = 35 name = tiec_sia_reform_progress_bar }
+        }
+        hidden_effect = {
+            debug_log = "[TIEC][sia_button.modernize_court] Added 35 reform progress"
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_claim_indochina_button = {
+    name = tiec_sia_reassert_mandala_button
+    desc = tiec_sia_reassert_mandala_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_indochina_claimed_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_sia_claimant_enthroned_tt
+            has_variable = tiec_sia_claimant_enthroned_var
+        }
+        is_subject = no
+        is_at_war = no
+        custom_tooltip = {
+            text = tiec_sia_mandala_reform_done_tt
+            has_variable = tiec_sia_mandala_centralized_var
+        }
+        custom_tooltip = {
+            text = tiec_sia_court_reform_done_tt
+            has_variable = tiec_sia_court_modernized_var
+        }
+        OR = {
+            country_rank >= rank_value:major_power
+            country_rank >= rank_value:unrecognized_major_power
+        }
+        custom_tooltip = {
+            text = tiec_sia_reform_ready_tt
+            scope:journal_entry = {
+                "scripted_bar_progress(tiec_sia_reform_progress_bar)" >= 100
+            }
+        }
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.claim_indochina] Starting Indochina claim sweep for SIA"
+        set_variable = tiec_sia_indochina_claimed_var
+        add_loyalists = {
+            value = 0.1
+        }
+        custom_tooltip = {
+            text = tiec_sia_reassert_mandala_effect_tt
+            debug_log = "[TIEC][sia_button.claim_indochina] Adding claims to all states in sr:region_indochina"
+            every_state = {
+                limit = {
+                    region = sr:region_indochina
+                }
+                state_region = {
+                    add_claim = root
+                }
+            }
+            debug_log = "[TIEC][sia_button.claim_indochina] Completed Indochina claim sweep for SIA"
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_patronize_sangha_button = {
+    name = tiec_sia_patronize_sangha_button
+    desc = tiec_sia_patronize_sangha_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_sangha_patronized_var }
+    }
+
+    possible = {
+        country_has_state_religion = rel:theravada
+        is_at_war = no
+        ig:ig_devout ?= {
+            approval >= 0
+        }
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.patronize_sangha] Patronizing the Sangha and royal monasteries"
+        set_variable = tiec_sia_sangha_patronized_var
+        add_modifier = {
+            name = modifier_sia_patronized_sangha
+            months = 120
+        }
+        add_loyalists = {
+            value = 0.03
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_standardize_ordination_button = {
+    name = tiec_sia_standardize_ordination_button
+    desc = tiec_sia_standardize_ordination_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_sangha_standardized_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_sia_sangha_patronized_tt
+            has_variable = tiec_sia_sangha_patronized_var
+        }
+        country_has_state_religion = rel:theravada
+        is_at_war = no
+        legitimacy >= 70
+        ig:ig_devout ?= {
+            approval >= 5
+        }
+        any_scope_building = {
+            is_building_type = building_university
+            level >= 1
+        }
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.standardize_ordination] Standardizing ordination and monastic discipline"
+        set_variable = tiec_sia_sangha_standardized_var
+        add_modifier = {
+            name = modifier_sia_reformed_sangha
+            months = 180
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+tiec_sia_enshrine_royal_orthodoxy_button = {
+    name = tiec_sia_enshrine_royal_orthodoxy_button
+    desc = tiec_sia_enshrine_royal_orthodoxy_button_desc
+
+    visible = {
+        c:SIA ?= ROOT
+        NOT = { has_variable = tiec_sia_sangha_reformed_var }
+    }
+
+    possible = {
+        custom_tooltip = {
+            text = tiec_sia_sangha_standardized_tt
+            has_variable = tiec_sia_sangha_standardized_var
+        }
+        country_has_state_religion = rel:theravada
+        is_subject = no
+        is_at_war = no
+        legitimacy >= 80
+    }
+
+    selected = {
+    }
+
+    effect = {
+        debug_log = "[TIEC][sia_button.enshrine_royal_orthodoxy] Enshrining royal guardianship over the Sangha"
+        set_variable = tiec_sia_sangha_orthodoxy_var
+        set_variable = tiec_sia_sangha_reformed_var
+        custom_tooltip = tiec_sia_guardians_of_sangha_effect_tt
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}

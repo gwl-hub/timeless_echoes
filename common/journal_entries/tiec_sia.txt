@@ -1,0 +1,185 @@
+je_sia_thonburi_legacy = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+
+    is_shown_in_lobby = {
+        c:SIA ?= THIS
+        has_law_or_variant = law_type:law_monarchy
+    }
+
+    is_shown_when_inactive = {
+        c:SIA ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 1000
+
+    scripted_progress_bar = tiec_sia_reform_progress_bar
+    scripted_button = tiec_sia_thonburi_return_button
+    scripted_button = tiec_sia_centralize_mandala_button
+    scripted_button = tiec_sia_modernize_court_button
+    scripted_button = tiec_sia_claim_indochina_button
+
+    possible = {
+        has_law_or_variant = law_type:law_monarchy
+        is_subject = no
+    }
+
+    immediate = {
+
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = { has_variable = tiec_sia_thonburi_returned_var }
+                }
+                desc = je_sia_thonburi_legacy_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_sia_thonburi_returned_var
+                    scope:journal_entry = {
+                        "scripted_bar_progress(tiec_sia_reform_progress_bar)" < 100
+                    }
+                }
+                desc = je_sia_thonburi_legacy_status_2
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_sia_thonburi_returned_var
+                    scope:journal_entry = {
+                        "scripted_bar_progress(tiec_sia_reform_progress_bar)" >= 100
+                    }
+                }
+                desc = je_sia_thonburi_legacy_status_3
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_sia_complete_claim_tt
+            has_variable = tiec_sia_indochina_claimed_var
+        }
+        custom_tooltip = {
+            text = sia_reform_progress_tt
+            scope:journal_entry = {
+                "scripted_bar_progress(tiec_sia_reform_progress_bar)" >= 100
+            }
+        }
+    }
+
+    on_complete = {
+        trigger_event = {
+            id = sia_events.3
+            popup = yes
+        }
+    }
+
+    fail = {
+        OR = {
+            is_subject = yes
+            NOT = { has_law_or_variant = law_type:law_monarchy }
+        }
+    }
+
+    on_fail = {
+
+    }
+}
+
+je_sia_sangha_reforms = {
+    group = je_group_historical_content
+    icon = "gfx/interface/icons/event_icons/event_map.dds"
+
+    is_shown_in_lobby = {
+        c:SIA ?= THIS
+        has_law_or_variant = law_type:law_monarchy
+        country_has_state_religion = rel:theravada
+    }
+
+    is_shown_when_inactive = {
+        c:SIA ?= THIS
+    }
+
+    should_be_pinned_by_default = yes
+    transferable = no
+    weight = 900
+
+    scripted_button = tiec_sia_patronize_sangha_button
+    scripted_button = tiec_sia_standardize_ordination_button
+    scripted_button = tiec_sia_enshrine_royal_orthodoxy_button
+
+    possible = {
+        has_law_or_variant = law_type:law_monarchy
+        country_has_state_religion = rel:theravada
+        is_subject = no
+    }
+
+    immediate = {
+
+    }
+
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                trigger = {
+                    NOT = { has_variable = tiec_sia_sangha_patronized_var }
+                }
+                desc = je_sia_sangha_reforms_status_1
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_sia_sangha_patronized_var
+                    NOT = { has_variable = tiec_sia_sangha_standardized_var }
+                }
+                desc = je_sia_sangha_reforms_status_2
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_sia_sangha_standardized_var
+                    NOT = { has_variable = tiec_sia_sangha_orthodoxy_var }
+                }
+                desc = je_sia_sangha_reforms_status_3
+            }
+            triggered_desc = {
+                trigger = {
+                    has_variable = tiec_sia_sangha_orthodoxy_var
+                }
+                desc = je_sia_sangha_reforms_status_4
+            }
+        }
+    }
+
+    complete = {
+        custom_tooltip = {
+            text = tiec_sia_complete_sangha_tt
+            has_variable = tiec_sia_sangha_reformed_var
+        }
+    }
+
+    on_complete = {
+        set_variable = tiec_sia_unlock_royal_sangha_law_var
+        custom_tooltip = tiec_sia_unlock_royal_sangha_law_tt
+        activate_law = law_type:law_royal_sangha_guardianship
+        add_modifier = {
+            name = modifier_sia_guardians_of_the_sangha
+            months = 240
+        }
+    }
+
+    fail = {
+        OR = {
+            is_subject = yes
+            NOT = { has_law_or_variant = law_type:law_monarchy }
+            NOT = { country_has_state_religion = rel:theravada }
+        }
+    }
+
+    on_fail = {
+
+    }
+}

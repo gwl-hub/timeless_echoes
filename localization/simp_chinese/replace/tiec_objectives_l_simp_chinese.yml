@@ -1,6 +1,7 @@
 ﻿l_simp_chinese:
+
  objectives_Strangers_of_Empire: "帝国陌路"
- objectives_Strangers_of_Empire_desc: ""
+ objectives_Strangers_of_Empire_desc: "旧帝国余烬未冷，继承者们将在废墟、正统与征服之间争夺未来。"
  objectives_Strangers_of_Empire_idle_header: ""
  objectives_Strangers_of_Empire_idle_hint: ""
  objectives_Strangers_of_Empire_name_FRA: "#v $FRA$#!"
@@ -13,7 +14,7 @@
  objectives_Strangers_of_Empire_desc_POL: "#lore $POL_FLAVOR_TEXT$#!"
 
  objectives_Orthodoxy_of_China: "诸夏正朔"
- objectives_Orthodoxy_of_China_desc: ""
+ objectives_Orthodoxy_of_China_desc: "中原纲纪既裂，新的正朔唯有在征服、改革与整合中重新写定。"
  objectives_Orthodoxy_of_China_idle_header: ""
  objectives_Orthodoxy_of_China_idle_hint: ""
  objectives_Orthodoxy_of_China_name_MGL: "#v $dyn_c_great_mongolian_state$#!"
@@ -26,7 +27,7 @@
  objectives_Orthodoxy_of_China_desc_UOS: "#lore $UOS$#!"
 
  objectives_lock_and_luxury: "小邦异梦"
- objectives_lock_and_luxury_desc: ""
+ objectives_lock_and_luxury_desc: "以有限疆域与脆弱根基，托举远超身量的野心、贸易与王朝之梦。"
  objectives_lock_and_luxury_idle_header: ""
  objectives_lock_and_luxury_idle_hint: ""
  objectives_lock_and_luxury_name_JPS: "#v $JPS$#!"
@@ -39,7 +40,7 @@
  objectives_lock_and_luxury_desc_ARN: "#lore $ARN_FLAVOR_TEXT$#!"
 
  objectives_duckweed: "浮世之萍"
- objectives_duckweed_desc: ""
+ objectives_duckweed_desc: "飘摇的政权与边缘之国，要在风暴席卷的时代里寻得容身与立足。"
  objectives_duckweed_idle_header: ""
  objectives_duckweed_idle_hint: ""
  objectives_duckweed_name_FRC: "#v $FRC$#!"
@@ -48,5 +49,12 @@
  objectives_duckweed_desc_SCA: "#lore $SCA_FLAVOR_TEXT$#!"
  objectives_duckweed_name_CSA: "#v $dyn_c_confederated_sovereigns_of_america$#!"
  objectives_duckweed_desc_CSA: "#lore $CSA_FLAVOR_TEXT$#!"
+
+ objectives_rrimordial_deities: "旧世诸神"
+ objectives_rrimordial_deities_desc: "不被先世所容忍的神祇，被黄土掩埋的古国，旧梦连通显示，野蛮对接文明，一切又当如何？"
+ objectives_rrimordial_deities_idle_header: ""
+ objectives_rrimordial_deities_idle_hint: ""
+ objectives_rrimordial_deities_name_AFR: "#v $AFR$#!"
+ objectives_rrimordial_deities_desc_AFR: "#lore $AFR_FLAVOR_TEXT$#!"
 
  START_GAME_TOOLTIP_FROM_SELECT_COUNTRY: "以选择的国家开始游戏"

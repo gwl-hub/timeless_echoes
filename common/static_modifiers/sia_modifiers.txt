@@ -1,0 +1,83 @@
+modifier_sia_thonburi_claimant_at_court = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    country_legitimacy_base_add = 10
+    interest_group_ig_armed_forces_approval_add = 5
+    country_law_enactment_time_mult = -0.05
+}
+
+modifier_sia_restored_thonburi_dynasty = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+    country_legitimacy_base_add = 20
+    country_authority_add = 250
+    unit_army_offense_add = 10
+    military_formation_mobilization_speed_mult = 0.2
+    country_law_enactment_time_mult = -0.15
+}
+
+modifier_sia_mandala_order = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_positive.dds
+    country_authority_add = 350
+    state_incorporation_speed_mult = 0.5
+    country_improve_relations_speed_mult = 0.25
+    country_legitimacy_base_add = 10
+}
+
+modifier_sia_reformed_palace = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    state_education_access_add = 0.35
+    country_law_enactment_time_mult = -0.15
+    country_institution_size_change_speed_institution_schools_mult = 0.5
+    country_construction_add = 500
+}
+
+modifier_sia_overlord_of_indochina = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bomb_positive.dds
+    unit_army_offense_add = 20
+    military_formation_mobilization_speed_mult = 0.25
+    country_infamy_decay_mult = 0.5
+    state_incorporation_speed_mult = 0.5
+    country_construction_add = 1000
+    country_construction_goods_cost_mult = -0.1
+}
+
+modifier_sia_chakravartin_reforms = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_positive.dds
+    country_authority_add = 500
+    state_incorporation_speed_mult = 1
+    state_education_access_add = 0.5
+    country_law_enactment_time_mult = -0.2
+    country_construction_add = 750
+    country_construction_goods_cost_mult = -0.15
+}
+
+modifier_sia_divided_succession = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_protest_negative.dds
+    country_legitimacy_base_add = -10
+    state_radicals_from_political_movements_mult = 0.25
+    interest_group_approval_add = -3
+}
+
+modifier_sia_patronized_sangha = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+    interest_group_ig_devout_approval_add = 5
+    state_education_access_add = 0.15
+    country_legitimacy_base_add = 5
+}
+
+modifier_sia_reformed_sangha = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+    interest_group_ig_devout_approval_add = 10
+    country_law_enactment_time_mult = -0.1
+    state_education_access_add = 0.2
+    country_authority_add = 100
+}
+
+modifier_sia_guardians_of_the_sangha = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_bureaucracy_positive.dds
+    country_legitimacy_base_add = 15
+    interest_group_ig_devout_approval_add = 15
+    country_law_enactment_time_mult = -0.15
+    state_education_access_add = 0.3
+    country_institution_size_change_speed_institution_schools_mult = 0.5
+    country_authority_add = 200
+}

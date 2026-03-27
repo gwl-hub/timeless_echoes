@@ -1,0 +1,43 @@
+tiec_sia_reform_progress_bar = {
+    name = "tiec_sia_reform_progress_bar"
+    desc = "tiec_sia_reform_progress_bar_desc"
+
+    start_value = 0
+    min_value = 0
+    max_value = 100
+
+    default = yes
+
+    monthly_progress = {
+        add = {
+            desc = "tiec_sia_progress_heir_tt"
+            if = {
+                limit = {
+                    has_variable = tiec_sia_claimant_enthroned_var
+                }
+                value = 0.35
+            }
+        }
+        add = {
+            desc = "tiec_sia_progress_legitimacy_tt"
+            if = {
+                limit = {
+                    legitimacy >= 75
+                }
+                value = 0.2
+            }
+        }
+        add = {
+            desc = "tiec_sia_progress_university_tt"
+            if = {
+                limit = {
+                    any_scope_building = {
+                        is_building_type = building_university
+                        level >= 2
+                    }
+                }
+                value = 0.2
+            }
+        }
+    }
+}

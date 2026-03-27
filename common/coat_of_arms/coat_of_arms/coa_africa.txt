@@ -33,3 +33,21 @@ CYR = {
         texture = "TRI.dds"
     }
 }
+
+AFR = {
+    pattern = "pattern_solid.tga"
+    color1 = hsv { 0.09 0.11 0.94 }
+
+    colored_emblem = {
+        texture = "ce_border_simple_02.tga"
+        color1 = hsv { 0.35 0.7 0.38 }
+        color2 = hsv { 0.09 0.11 0.94 }
+        instance = { rotation = 0 }
+        instance = { rotation = 180 }
+    }
+    colored_emblem = {
+        texture = "ce_tanit_01.dds"
+        color1 = hsv { 0.35 0.7 0.38 }
+        instance = { scale = { 0.65 0.65 } position = { 0.5 0.5 } }
+    }
+}

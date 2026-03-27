@@ -1073,6 +1073,12 @@ types country_panel_types
 			}
 		}
 
+		country_religion_system_module = {
+			parentanchor = hcenter
+			margin_top = 12
+			margin_bottom = 8
+		}
+
 		widget = {
 			size = { 10 10 }
 		}
@@ -4220,6 +4226,223 @@ types country_info
 		text = "COUNTRY_RELIGIONS"
 	}
 
+	type country_religion_system_module = flowcontainer {
+		direction = vertical
+		minimumsize = { @panel_width_plus_14 -1 }
+		maximumsize = { @panel_width_plus_14 -1 }
+		spacing = 8
+
+		button = {
+			parentanchor = hcenter
+			size = { @panel_width 44 }
+			using = default_button_primary
+			visible = "[GetVariableSystem.Exists(Concatenate(Concatenate('show_religion_module_', Country.GetIDString), GetPlayer.GetIDString))]"
+			onclick = "[GetVariableSystem.Toggle(Concatenate(Concatenate('show_religion_module_', Country.GetIDString), GetPlayer.GetIDString))]"
+			tooltip = "TIEC_RELIGION_SYSTEM_OPEN_TT"
+
+			flowcontainer = {
+				parentanchor = center
+				spacing = 8
+
+				icon = {
+					parentanchor = vcenter
+					size = { 28 28 }
+					texture = "[Country.GetStateReligion.GetTexture]"
+				}
+
+				textbox = {
+					parentanchor = vcenter
+					autoresize = yes
+					align = nobaseline
+					text = "TIEC_RELIGION_SYSTEM_OPEN"
+				}
+			}
+		}
+
+		button = {
+			parentanchor = hcenter
+			size = { @panel_width 44 }
+			using = default_button_primary
+			visible = "[Not(GetVariableSystem.Exists(Concatenate(Concatenate('show_religion_module_', Country.GetIDString), GetPlayer.GetIDString)))]"
+			onclick = "[GetVariableSystem.Toggle(Concatenate(Concatenate('show_religion_module_', Country.GetIDString), GetPlayer.GetIDString))]"
+			tooltip = "TIEC_RELIGION_SYSTEM_CLOSE_TT"
+
+			flowcontainer = {
+				parentanchor = center
+				spacing = 8
+
+				icon = {
+					parentanchor = vcenter
+					size = { 28 28 }
+					texture = "[Country.GetStateReligion.GetTexture]"
+				}
+
+				textbox = {
+					parentanchor = vcenter
+					autoresize = yes
+					align = nobaseline
+					text = "TIEC_RELIGION_SYSTEM_CLOSE"
+				}
+			}
+		}
+
+		flowcontainer = {
+			parentanchor = hcenter
+			direction = vertical
+			spacing = 8
+			visible = "[Not(GetVariableSystem.Exists(Concatenate(Concatenate('show_religion_module_', Country.GetIDString), GetPlayer.GetIDString)))]"
+
+			flowcontainer = {
+				parentanchor = hcenter
+				minimumsize = { @panel_width 120 }
+				maximumsize = { @panel_width -1 }
+				spacing = 12
+				margin_top = 4
+				margin_bottom = 4
+
+				background = {
+					using = entry_bg_simple
+				}
+
+				widget = {
+					size = { 72 72 }
+					margin_left = 10
+					parentanchor = vcenter
+
+					icon = {
+						parentanchor = center
+						size = { 64 64 }
+						texture = "[Country.GetStateReligion.GetTexture]"
+					}
+				}
+
+				flowcontainer = {
+					parentanchor = vcenter
+					direction = vertical
+					spacing = 2
+					margin_right = 10
+
+					textbox = {
+						autoresize = yes
+						align = nobaseline
+						using = fontsize_large
+						raw_text = "#v [Country.GetStateReligion.GetNameNoIcon]#!"
+					}
+
+					textbox = {
+						autoresize = yes
+						multiline = yes
+						maximumsize = { 420 -1 }
+						align = nobaseline
+						default_format = "#instruction"
+						text = "TIEC_RELIGION_SYSTEM_SUMMARY"
+					}
+
+					textbox = {
+						autoresize = yes
+						multiline = yes
+						maximumsize = { 420 -1 }
+						align = nobaseline
+						default_format = "#weak"
+						text = "TIEC_RELIGION_SYSTEM_LAW_HINT"
+					}
+				}
+			}
+
+			flowcontainer = {
+				parentanchor = hcenter
+				direction = horizontal
+				spacing = 8
+
+				tiec_religion_feature_card = {
+					blockoverride "icon_texture" {
+						texture = "gfx/interface/icons/law_icons/state_religion.dds"
+					}
+					blockoverride "title_text" {
+						text = "TIEC_RELIGION_DOCTRINE_TITLE"
+					}
+					blockoverride "body_text" {
+						text = "TIEC_RELIGION_DOCTRINE_BODY"
+					}
+				}
+
+				tiec_religion_feature_card = {
+					blockoverride "icon_texture" {
+						texture = "gfx/interface/icons/generic_icons/in_government_icon.dds"
+					}
+					blockoverride "title_text" {
+						text = "TIEC_RELIGION_REFORM_TITLE"
+					}
+					blockoverride "body_text" {
+						text = "TIEC_RELIGION_REFORM_BODY"
+					}
+				}
+
+				tiec_religion_feature_card = {
+					blockoverride "icon_texture" {
+						texture = "gfx/interface/icons/state_status_icons/state_capital_icon.dds"
+					}
+					blockoverride "title_text" {
+						text = "TIEC_RELIGION_HOLY_SITE_TITLE"
+					}
+					blockoverride "body_text" {
+						text = "TIEC_RELIGION_HOLY_SITE_BODY"
+					}
+				}
+			}
+
+		}
+	}
+
+	type tiec_religion_feature_card = flowcontainer {
+		direction = vertical
+		minimumsize = { 176 134 }
+		maximumsize = { 176 -1 }
+		spacing = 4
+
+		background = {
+			using = entry_bg_simple
+		}
+
+		widget = {
+			size = { 44 44 }
+			parentanchor = hcenter
+			margin_top = 10
+
+			icon = {
+				size = { 100% 100% }
+				parentanchor = center
+				block "icon_texture" {
+					texture = "gfx/interface/icons/law_icons/state_religion.dds"
+				}
+			}
+		}
+
+		textbox = {
+			parentanchor = hcenter
+			autoresize = yes
+			align = center|nobaseline
+			using = fontsize_large
+			block "title_text" {
+				text = "TIEC_RELIGION_DOCTRINE_TITLE"
+			}
+		}
+
+		textbox = {
+			parentanchor = hcenter
+			margin_left = 10
+			margin_right = 10
+			margin_bottom = 10
+			autoresize = yes
+			multiline = yes
+			align = center|nobaseline
+			default_format = "#instruction"
+			block "body_text" {
+				text = "TIEC_RELIGION_DOCTRINE_BODY"
+			}
+		}
+	}
+
 	type country_arable_land_info = textbox {
 		autoresize = yes
 		multiline = yes
@@ -4418,5 +4641,3 @@ types country_info
 		}
 	}
 }
-
-

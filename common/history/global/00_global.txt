@@ -1,3 +1,8 @@
 ﻿GLOBAL = {
     add_contextless_journal_entry = je_war_of_the_crown
+    create_country = {
+        tag = AFR
+        origin = c:RUS
+        province = p:x1C0C13
+    }
 }
