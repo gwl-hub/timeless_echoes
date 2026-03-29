@@ -28,6 +28,7 @@
             "common/geographic_regions",
             "common/themes",
             "common/cultures",
+            "common/religions",
             "common/parties",
             "common/interest_groups",
             "common/strategic_regions",
