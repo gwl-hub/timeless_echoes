@@ -15,3 +15,21 @@ punic_pagan = {
     heritage = heritage_indigenous
     color = rgb{ 0.45 0.25 0.2 }
 }
+
+coptic = {
+    icon = "gfx/interface/icons/religion_icons/coptic.dds"
+    heritage = heritage_christian
+    color = rgb{ 210 235 87 }
+}
+
+armenian_apostolic = {
+    icon = "gfx/interface/icons/religion_icons/christianity_armenian.dds"
+    heritage = heritage_christian
+    color = rgb{ 0.8 0.4 0.1 }
+}
+
+nestorian = {
+    icon = "gfx/interface/icons/religion_icons/nestorian.dds"
+    heritage = heritage_christian
+    color = rgb { 0.29 0.169 0.22 }
+}

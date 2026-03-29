@@ -5971,7 +5971,7 @@ georgian= {
 
 armenian= {
 	color= hsv{ 0.15 0.55 0.52 }
-	religion = oriental_orthodox
+	religion = armenian_apostolic
 	heritage = heritage_armenian
 	language = language_armenian
 
@@ -12223,7 +12223,7 @@ tupinamba= {
 
 metis = {
 	color= rgb{ 200 111 62 }
-	religion = catholic
+	religion = animist
 	heritage = heritage_subarctic_indian
 	language = language_metis
 	traditions = { }
@@ -17849,7 +17849,7 @@ nilotic = {
 
 amhara= {
 	color= hsv{ 0.25 0.43 0.55 }
-	religion = oriental_orthodox
+	religion = coptic
 	heritage = heritage_abyssinian
 	language = language_amharic
 	traditions = { }
@@ -18446,7 +18446,7 @@ nuba= {
 
 oromo= {
 	color= rgb{ 56 153 122 }
-	religion = oriental_orthodox
+	religion = coptic
 	heritage = heritage_abyssinian
 	language = language_galla
 	traditions = { }
@@ -18634,7 +18634,7 @@ rundi= {
 
 sidama= {
 	color= hsv{ 0.20 0.30 0.38 }
-	religion = oriental_orthodox
+	religion = coptic
 	heritage = heritage_abyssinian
 	language = language_sidama
 	traditions = { }
@@ -19009,7 +19009,7 @@ swahili= {
 
 tigray= {
 	color= { 0.68 0.43 0.71 }
-	religion = oriental_orthodox
+	religion = coptic
 	heritage = heritage_abyssinian
 	language = language_tigrinya
 	traditions = { }
@@ -22412,7 +22412,7 @@ cajun={
 
 assyrian={
 	color={ 255 156 156 }
-	religion = oriental_orthodox
+	religion = nestorian
 	heritage = heritage_syriac
 	language = language_aramaic
 	traditions = { }

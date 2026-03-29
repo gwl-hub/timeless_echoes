@@ -73,10 +73,12 @@
 		region_state:URL = {
 			create_pop = {
 				culture = tatar
+				religion = animist
 				size = 17424
 			}
 			create_pop = {
 				culture = ugrian
+				religion = animist
 				size = 1257
 			}
 		}
@@ -128,7 +130,7 @@
 				size = 4140
 			}
 			create_pop = {
-				culture = mongol
+				culture = manchu
 				size = 1860
 			}
 		}
@@ -153,7 +155,6 @@
 		region_state:FER = {
 			create_pop = {
 				culture = siberian
-				religion = orthodox
 				size = 4900
 			}
 			create_pop = {

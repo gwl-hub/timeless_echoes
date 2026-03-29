@@ -7,7 +7,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 132050
 			}
 			create_pop = {
@@ -73,7 +73,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 37215
 			}
 			create_pop = {
@@ -116,7 +116,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 176001
 			}
 			create_pop = {
@@ -155,7 +155,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 176001
 			}
 			create_pop = {
@@ -197,7 +197,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 2184
 			}
 			create_pop = {
@@ -220,7 +220,7 @@
 		region_state:EGY = {
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 2184
 			}
 			create_pop = {
@@ -246,7 +246,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 1102
 			}
 		}
@@ -268,7 +268,7 @@
 			}
 			create_pop = {
 				culture = misri
-				religion = oriental_orthodox
+				religion = coptic
 				size = 871
 			}
 			create_pop = {

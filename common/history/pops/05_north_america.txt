@@ -112,10 +112,10 @@
 			create_pop = {
 				culture = athabaskan
 				size = 3280
-				religion = orthodox
+				religion = catholic
 			}
 			create_pop = {
-				culture = russian
+				culture = spanish
 				size = 1000
 			}
 			create_pop = {
@@ -1307,7 +1307,6 @@
 			}
 			create_pop = {
 				culture = metis
-				religion = protestant
 				size = 3996
 			}
 			create_pop = {

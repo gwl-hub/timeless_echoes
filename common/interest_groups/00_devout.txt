@@ -361,7 +361,13 @@
 		}
 		# Oriental Orthodox Church
 		else_if = {
-			limit = { country_has_state_religion = rel:oriental_orthodox }
+			limit = {
+				OR = {
+					country_has_state_religion = rel:coptic
+					country_has_state_religion = rel:armenian_apostolic
+					country_has_state_religion = rel:nestorian
+				}
+			}
 			ig:ig_devout ?= {
 				set_interest_group_name = ig_oriental_orthodox_church
 				remove_ideology = ideology_patriarchal

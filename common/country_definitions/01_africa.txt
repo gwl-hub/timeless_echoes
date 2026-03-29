@@ -933,7 +933,7 @@ KFA = {
 	tier = principality
 
 	cultures = { sidama oromo }
-	religion = oriental_orthodox
+	religion = coptic
 	capital = STATE_AMHARA
 }
 
@@ -944,7 +944,7 @@ SDM = {
 	tier = principality
 
 	cultures = { sidama }
-	religion = oriental_orthodox
+	religion = coptic
 	capital = STATE_AMHARA
 }
 
@@ -1802,7 +1802,7 @@ WLT = {
 	tier = principality
 
 	cultures = { sidama }
-	religion = oriental_orthodox
+	religion = coptic
 	capital = STATE_AMHARA
 }
 

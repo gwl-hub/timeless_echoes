@@ -156,7 +156,7 @@
 			}
 			create_pop = {
 				culture = bedouin
-				religion = oriental_orthodox
+				religion = nestorian
 				size = 270
 			}
 		}
@@ -727,7 +727,7 @@
 			}
 			create_pop = {
 				culture = assyrian
-				religion = oriental_orthodox
+				religion = nestorian
 				size = 52000
 			}
 			create_pop = {
@@ -774,7 +774,7 @@
 			}
 			create_pop = {
 				culture = assyrian
-				religion = oriental_orthodox
+				religion = nestorian
 				size = 43996
 			}
 			create_pop = {
@@ -1572,7 +1572,7 @@
 			}
 			create_pop = {
 				culture = assyrian
-				religion = oriental_orthodox
+				religion = nestorian
 				size = 29341
 			}
 			create_pop = {

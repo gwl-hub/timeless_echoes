@@ -962,11 +962,8 @@
 		region_state:URL = {
 			create_pop = {
 				culture = kazak
-				size = 63348
-			}
-			create_pop = {
-				culture = russian
-				size = 5408
+				religion = animist
+				size = 68756
 			}
 		}
 		region_state:XIN = {
@@ -1396,7 +1393,6 @@
 		region_state:XIN = {
 			create_pop = {
 				culture = tatar
-				religion = animist
 				size = 22940
 			}
 			create_pop = {
@@ -1500,6 +1496,7 @@
 		region_state:URL = {
 			create_pop = {
 				culture = mordvin
+				religion = animist
 				size = 1510
 			}
 		}

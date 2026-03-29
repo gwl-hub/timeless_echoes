@@ -1373,7 +1373,7 @@
 			}
 			create_pop = {
 				culture = oromo
-				religion = oriental_orthodox
+				religion = coptic
 				size = 406304
 			}
 			create_pop = {
@@ -1411,7 +1411,7 @@
 			}
 			create_pop = {
 				culture = oromo
-				religion = oriental_orthodox
+				religion = coptic
 				size = 120004
 			}
 			create_pop = {
