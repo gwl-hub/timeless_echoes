@@ -84,6 +84,33 @@
 				set_interest_group_name = ig_labour_league
 			}
 		}
+		#TIEC-蒙夏
+		if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_trade_unions ?= {
+				set_interest_group_name = ig_mgl_craft_guilds
+			}
+		}
+		#TIEC-汉川
+		if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_trade_unions ?= {
+				set_interest_group_name = ig_pxk_workers_mutual_aid
+			}
+		}
+		#TIEC-拜占庭
+		if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_trade_unions ?= {
+				set_interest_group_name = ig_byz_artisan_guilds
+			}
+		}
 	}
 
 	on_disable = {}

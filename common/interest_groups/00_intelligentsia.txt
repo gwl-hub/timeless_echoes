@@ -159,6 +159,33 @@
 				set_interest_group_name = ig_scholar_nation
 			}
 		}
+		#TIEC-蒙夏
+		if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_intelligentsia ?= {
+				set_interest_group_name = ig_mgl_secretariat_scholars
+			}
+		}
+		#TIEC-汉川
+		if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_intelligentsia ?= {
+				set_interest_group_name = ig_pxk_gezhi_gongshi
+			}
+		}
+		#TIEC-拜占庭
+		if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_intelligentsia ?= {
+				set_interest_group_name = ig_byz_senatorial_scholars
+			}
+		}
 		# Britain and other Constitutionalists
 		if = {
 			limit = {

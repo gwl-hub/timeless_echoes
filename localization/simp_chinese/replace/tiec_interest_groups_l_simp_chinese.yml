@@ -7,13 +7,68 @@
 
 
  ig_scholar_nation: "瑾瑜国士" #知识分子
+ ig_scholar_nation_desc: "由士人、学者与新式官僚构成的清议之士，主张以文教开化、整饬政务与制度革新来重振国势。"
  ig_guards_cardia: "虎贲禁卫" #军队
+ ig_guards_cardia_desc: "由宿卫禁军、边镇武臣与职业军官构成的武备集团，重视军纪、国防与中央权威，主张以强兵捍卫社稷。"
  ig_confucian_scholar: "翰林儒生" #虔信者
+ ig_confucian_scholar_desc: "尊奉儒家纲常、以经义教化天下的士林群体，强调礼制名分、社会秩序与道德政治在国家中的核心地位。"
  ig_tycoon_merchants: "豪商巨贾" #工业家
+ ig_tycoon_merchants_desc: "掌握工场、航运与商路的富商巨贾，追求通商便利、产业扩张与资本流通，希望以商业财富推动国家富强。"
  ig_zhumentanguan: "朱门弹冠" #地主
+ ig_zhumentanguan_desc: "凭借田产、门第与仕途维持权势的宗族与缙绅，重视乡里控制、既有等级与传统特权，是守成秩序的坚定拥护者。"
  ig_modest_means: "市井小民" #小市民
+ ig_modest_means_desc: "由店主、掌柜、书吏与城市中产组成的市井阶层，珍视安定生计、地方秩序与体面身份，对动荡与激进变革尤为警惕。"
  ig_qianshou: "布衣黔首" #农民
+ ig_qianshou_desc: "分布于乡间田亩之间的自耕农、佃户与小民百姓，关心土地、生计与赋役轻重，盼望在乱世中保住家园与温饱。"
  ig_labour_league: "劳工联盟" #工会
+ ig_labour_league_desc: "由工匠、雇工与新兴产业劳作者联合而成的结社，要求更公正的待遇、体面的工钱与应得权利，试图为劳苦大众争取发声之地。"
+
+ ig_mgl_secretariat_scholars: "中书文官" #知识分子
+ ig_mgl_secretariat_scholars_desc: "活跃于蒙元朝廷与行省衙署之间的文臣学士，既通汉法章程，也习草原旧制，试图以官僚与学问维系这个摇摇欲坠的帝国。"
+ ig_mgl_kheshig_guard: "怯薛" #军队
+ ig_mgl_kheshig_guard_desc: "由蒙古宿卫、勋贵子弟与边镇骑军组成的武装核心，忠于大汗与黄金家族，视军功、威慑与镇压为帝国延续的根本。"
+ ig_mgl_lama_clergy: "喇嘛僧侣" #虔信者
+ ig_mgl_lama_clergy_desc: "侍奉寺院与经卷的僧侣法众，在草原信俗与佛门戒律之间维系精神权威，为统治者赋予天命与秩序。"
+ ig_mgl_border_trade_league: "互市商人" #工业家
+ ig_mgl_border_trade_league_desc: "依附驿路、边市与转运而兴起的商贾集团，热衷垄断关津、扩张互市与经营工坊，希望以财富在旧帝国中另立根基。"
+ ig_mgl_golden_lineage: "蒙古王公" #地主
+ ig_mgl_golden_lineage_desc: "以黄金家族、草原王公与受封勋贵为核心的旧贵族，掌握大片牧场、庄园与属民，是蒙夏旧秩序最顽固的捍卫者。"
+ ig_mgl_walled_city_folk: "城镇市民" #小市民
+ ig_mgl_walled_city_folk_desc: "由城镇店主、税吏与依附官府生存的城市平民构成，仰赖市场与治安谋生，既畏惧草原贵族，也提防民变冲击生计。"
+ ig_mgl_steppe_subjects: "农牧民" #农民
+ ig_mgl_steppe_subjects_desc: "散布在乡里、屯垦地与牧场之间的农牧民与属户，长期承受苛役与差徭，只盼在动荡年月里保住牛羊、田地与家口。"
+ ig_mgl_craft_guilds: "工匠行会" #工会
+ ig_mgl_craft_guilds_desc: "汇聚作坊匠人、矿场劳工与营造工役的下层结社，要求减轻盘剥、保障口粮与工价，在帝国裂痕中争得一线生路。"
+
+ ig_pxk_gezhi_gongshi: "格致派" #知识分子
+ ig_pxk_gezhi_gongshi_desc: "推崇新学、共和与开明政制的知识阶层，相信理性、教育与制度改革能够使汉川摆脱旧王朝的阴影。"
+ ig_pxk_huguo_yijun: "护国军" #军队
+ ig_pxk_huguo_yijun_desc: "由革命军官、地方民兵与新式军队组成的护国武装，誓言捍卫自由邦的宪制、疆土与来之不易的革命成果。"
+ ig_pxk_tongyang_shanghui: "通洋商人" #工业家
+ ig_pxk_tongyang_shanghui_desc: "把持对外贸易、航运金融与新式工场的商人集团，主张自由贸易、工商扩张与更开放的世界往来。"
+ ig_pxk_old_regime_gentry: "地方乡绅" #地主
+ ig_pxk_old_regime_gentry_desc: "从陈汉旧制中幸存下来的地主与乡绅，仍在地方社会保有根基，试图以宗族威望和田产影响新共和国的方向。"
+ ig_pxk_citizens_league: "市民阶层" #小市民
+ ig_pxk_citizens_league_desc: "由店主、职员、教师与中产市民组成的城市力量，重视秩序、财产与公民资格，希望以温和改革稳固自由邦。"
+ ig_pxk_hanchuan_villagers: "自耕农" #农民
+ ig_pxk_hanchuan_villagers_desc: "散居山乡与江谷之间的农户、小佃与村社百姓，最关心赋税轻重、田地归属与是否能安稳度日。"
+ ig_pxk_workers_mutual_aid: "工人互助会" #工会
+ ig_pxk_workers_mutual_aid_desc: "由工场工人、码头脚夫与矿山劳工组织起来的互助团体，要求更公平的工钱、保障与体面的劳动条件。"
+
+ ig_byz_senatorial_scholars: "元老院派" #知识分子
+ ig_byz_senatorial_scholars_desc: "活跃于元老院、学宫与官署之间的文士与法学家，试图以古罗马的荣耀与近代政制的语言为帝国复兴寻找道路。"
+ ig_byz_roman_legions: "罗马军团" #军队
+ ig_byz_roman_legions_desc: "由职业军官、边防驻军与怀抱复国之志的士兵构成的军事集团，誓要洗刷旧都陷落与失地沦丧的耻辱。"
+ ig_byz_golden_horn_merchants: "金角商人" #工业家
+ ig_byz_golden_horn_merchants_desc: "盘踞于君士坦丁堡港埠、造船业与地中海贸易网络的商人与实业家，希望以财富、工商业与海运重新支撑帝国。"
+ ig_byz_purple_nobility: "宫廷贵族" #地主
+ ig_byz_purple_nobility_desc: "以宫廷门阀、地方大地产者与旧式权门为核心的帝国贵族，珍视血统、封地与对行省的传统支配。"
+ ig_byz_constantinople_citizens: "君士坦丁堡市民" #小市民
+ ig_byz_constantinople_citizens_desc: "由君士坦丁堡与各大城镇的店主、职员与市民中产构成，关心粮价、治安与帝都的体面与稳定。"
+ ig_byz_provincial_farmers: "行省农民" #农民
+ ig_byz_provincial_farmers_desc: "遍布巴尔干、小亚细亚与诸行省乡间的农户与村社，深受赋税、征兵与战乱波及，只求保全土地与家园。"
+ ig_byz_artisan_guilds: "工匠行会" #工会
+ ig_byz_artisan_guilds_desc: "由港口工人、城中匠人和新式作坊劳工结合而成的组织，要求在帝国复兴的事业中获得更公正的待遇与尊严。"
 
 
 

@@ -173,11 +173,17 @@ tiec_play_carthage_effect = {
                 }
                 change_character_culture = cu:numidian
             }
+            every_scope_state = {
+                remove_claim = c:ANL
+            }
         }
         c:AFR = {
             create_diplomatic_pact = {
                 country = c:NUM
                 type = colony
+            }
+            every_scope_state = {
+                remove_claim = c:ANL
             }
             every_scope_state = {
                 set_state_type = incorporated

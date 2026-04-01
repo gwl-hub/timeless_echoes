@@ -154,6 +154,33 @@
 				set_interest_group_name = ig_modest_means
 			}
 		}
+		#TIEC-蒙夏
+		if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_petty_bourgeoisie ?= {
+				set_interest_group_name = ig_mgl_walled_city_folk
+			}
+		}
+		#TIEC-汉川
+		if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_petty_bourgeoisie ?= {
+				set_interest_group_name = ig_pxk_citizens_league
+			}
+		}
+		#TIEC-拜占庭
+		if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_petty_bourgeoisie ?= {
+				set_interest_group_name = ig_byz_constantinople_citizens
+			}
+		}
 	}
 
 	on_disable = {}

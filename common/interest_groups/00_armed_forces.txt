@@ -171,6 +171,33 @@
 				set_interest_group_name = ig_guards_cardia
 			}
 		}
+		#TIEC-蒙夏
+		else_if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_armed_forces ?= {
+				set_interest_group_name = ig_mgl_kheshig_guard
+			}
+		}
+		#TIEC-汉川
+		else_if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_armed_forces ?= {
+				set_interest_group_name = ig_pxk_huguo_yijun
+			}
+		}
+		#TIEC-拜占庭
+		else_if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_armed_forces ?= {
+				set_interest_group_name = ig_byz_roman_legions
+			}
+		}
 	}
 	on_disable = {}
 

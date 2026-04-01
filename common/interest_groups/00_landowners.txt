@@ -361,6 +361,33 @@
 				set_interest_group_name = ig_zhumentanguan
 			}
 		}
+		#TIEC-蒙夏
+		else_if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_landowners ?= {
+				set_interest_group_name = ig_mgl_golden_lineage
+			}
+		}
+		#TIEC-汉川
+		else_if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_landowners ?= {
+				set_interest_group_name = ig_pxk_old_regime_gentry
+			}
+		}
+		#TIEC-拜占庭
+		else_if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_landowners ?= {
+				set_interest_group_name = ig_byz_purple_nobility
+			}
+		}
 	}
 	on_disable = {}
 

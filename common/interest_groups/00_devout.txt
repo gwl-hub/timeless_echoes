@@ -499,6 +499,15 @@
 				set_interest_group_name = ig_eastern_knights
 			}
 		}
+		#TIEC-蒙夏
+		if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_devout ?= {
+				set_interest_group_name = ig_mgl_lama_clergy
+			}
+		}
 		#TIEC-朱吴
 		if = {
 			limit = {

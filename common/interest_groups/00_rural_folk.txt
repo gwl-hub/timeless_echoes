@@ -188,6 +188,33 @@ ig_rural_folk = {
 				set_interest_group_name = ig_qianshou
 			}
 		}
+		#TIEC-蒙夏
+		else_if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_rural_folk ?= {
+				set_interest_group_name = ig_mgl_steppe_subjects
+			}
+		}
+		#TIEC-汉川
+		else_if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_rural_folk ?= {
+				set_interest_group_name = ig_pxk_hanchuan_villagers
+			}
+		}
+		#TIEC-拜占庭
+		else_if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_rural_folk ?= {
+				set_interest_group_name = ig_byz_provincial_farmers
+			}
+		}
 	}
 	on_disable = {}
 	priority_cultures = { #Country scope

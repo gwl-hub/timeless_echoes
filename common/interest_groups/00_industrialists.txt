@@ -130,6 +130,33 @@
 				set_interest_group_name = ig_tycoon_merchants
 			}
 		}
+		#TIEC-蒙夏
+		if = {
+			limit = {
+				c:MGL ?= this
+			}
+			ig:ig_industrialists ?= {
+				set_interest_group_name = ig_mgl_border_trade_league
+			}
+		}
+		#TIEC-汉川
+		if = {
+			limit = {
+				c:PXK ?= this
+			}
+			ig:ig_industrialists ?= {
+				set_interest_group_name = ig_pxk_tongyang_shanghui
+			}
+		}
+		#TIEC-拜占庭
+		if = {
+			limit = {
+				c:BYZ ?= this
+			}
+			ig:ig_industrialists ?= {
+				set_interest_group_name = ig_byz_golden_horn_merchants
+			}
+		}
 	}
 
 	on_disable = {}
