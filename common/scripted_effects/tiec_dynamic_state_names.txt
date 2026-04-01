@@ -5,6 +5,7 @@ INJECT:assign_state_hub_dynamic_names = {
         }
         tiec_assign_state_name_region_indonesia = yes
     }
+    tiec_assign_state_name_region_carthage = yes
 }
 tiec_assign_state_name_region_indonesia  = {
     if = {
@@ -24,7 +25,98 @@ tiec_assign_state_name_region_indonesia  = {
         tiec_STATE_VISAYAS_state_name_assign = yes
     }
 }
+tiec_assign_state_name_region_carthage = {
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_TUNISIA ?= this
+            }
+        }
+        tiec_STATE_TUNISIA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_CONSTANTINE ?= this
+            }
+        }
+        tiec_STATE_CONSTANTINE_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_ALGIERS ?= this
+            }
+        }
+        tiec_STATE_ALGIERS_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_AL_RIF ?= this
+            }
+        }
+        tiec_STATE_AL_RIF_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_LIBYA ?= this
+            }
+        }
+        tiec_STATE_LIBYA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_SICILY ?= this
+            }
+        }
+        tiec_STATE_SICILY_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_SARDINIA ?= this
+            }
+        }
+        tiec_STATE_SARDINIA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_CORSICA ?= this
+            }
+        }
+        tiec_STATE_CORSICA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_BALEARIC_ISLANDS ?= this
+            }
+        }
+        tiec_STATE_BALEARIC_ISLANDS_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_MALTA ?= this
+            }
+        }
+        tiec_STATE_MALTA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_MURCIA ?= this
+            }
+        }
+        tiec_STATE_MURCIA_state_name_assign = yes
+    }
+}
 #----###
+#汉文化
 tiec_STATE_LUZON_state_name_assign = {
     if = { # Han
         limit = {
@@ -67,6 +159,415 @@ tiec_STATE_LUZON_state_name_assign = {
         reset_hub_names = yes
     }
 }
+
+#迦太基文化
+tiec_STATE_TUNISIA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_TUNISIA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_TUNISIA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_TUNISIA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_TUNISIA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_TUNISIA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_TUNISIA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_CONSTANTINE_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_CONSTANTINE_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_CONSTANTINE_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_CONSTANTINE_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_CONSTANTINE_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_CONSTANTINE_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_CONSTANTINE_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_ALGIERS_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_ALGIERS_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_ALGIERS_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_ALGIERS_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_ALGIERS_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_ALGIERS_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_ALGIERS_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_AL_RIF_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_AL_RIF_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_AL_RIF_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_AL_RIF_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_AL_RIF_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_AL_RIF_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_AL_RIF_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_LIBYA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_LIBYA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_LIBYA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_LIBYA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_LIBYA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_LIBYA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_LIBYA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_SICILY_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_SICILY_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_SICILY_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_SICILY_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_SICILY_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_SICILY_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_SICILY_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_SARDINIA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_SARDINIA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_SARDINIA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_SARDINIA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_SARDINIA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_SARDINIA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_SARDINIA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_CORSICA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_CORSICA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_CORSICA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_CORSICA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_CORSICA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_CORSICA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_CORSICA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_BALEARIC_ISLANDS_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_BALEARIC_ISLANDS_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_BALEARIC_ISLANDS_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_BALEARIC_ISLANDS_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_BALEARIC_ISLANDS_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_BALEARIC_ISLANDS_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_BALEARIC_ISLANDS_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_MALTA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_MALTA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_MALTA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_MALTA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_MALTA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_MALTA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_MALTA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+tiec_STATE_MURCIA_state_name_assign = {
+    if = {
+        limit = {
+            owner = {
+                country_has_primary_culture = cu:knnm
+            }
+        }
+
+        set_state_name = STATE_MURCIA_knnm
+
+        set_hub_name = {
+            type = city
+            name = HUB_NAME_STATE_MURCIA_city_knnm
+        }
+        set_hub_name = {
+            type = farm
+            name = HUB_NAME_STATE_MURCIA_farm_knnm
+        }
+        set_hub_name = {
+            type = wood
+            name = HUB_NAME_STATE_MURCIA_wood_knnm
+        }
+        set_hub_name = {
+            type = mine
+            name = HUB_NAME_STATE_MURCIA_mine_knnm
+        }
+        set_hub_name = {
+            type = port
+            name = HUB_NAME_STATE_MURCIA_port_knnm
+        }
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
 tiec_STATE_VISAYAS_state_name_assign = {
     if = { # Han
         limit = {

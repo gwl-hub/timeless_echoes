@@ -263,6 +263,9 @@ tiec_pol_reforge_lublin_button = {
             country = c:LIT
             value = 20
         }
+        add_journal_entry = {
+            type = je_tiec_reforge_union_of_lublin
+        }
     }
 
     ai_chance = {

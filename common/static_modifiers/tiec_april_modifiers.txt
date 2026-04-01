@@ -1,0 +1,17 @@
+﻿modifier_tiec_april_broadsheets = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_letter_negative.dds"
+	country_prestige_add = 10
+	country_authority_add = 500
+}
+
+modifier_tiec_april_censors = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_authority_positive.dds"
+	country_authority_add = 50
+	country_prestige_mult = 0.5
+}
+
+modifier_tiec_april_archivists = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_prospecting_positive.dds"
+	country_prestige_mult = 0.5
+	building_production_mult = 0.1
+}

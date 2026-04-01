@@ -1,0 +1,201 @@
+﻿fund_punic_expeditions_button = {
+    name = fund_punic_expeditions_button
+    desc = fund_punic_expeditions_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_herculean_passage
+        NOT = { has_variable = tiec_afr_expeditions_var }
+    }
+
+    possible = {
+        has_technology_researched = colonization
+        navy_size >= 50
+        gold_reserves >= 200000
+    }
+
+    effect = {
+        set_variable = tiec_afr_expeditions_var
+        add_modifier = {
+            name = modifier_punic_expeditions
+            years = 50
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+establish_punic_factories_button = {
+    name = establish_punic_factories_button
+    desc = establish_punic_factories_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_herculean_passage
+        NOT = { has_variable = tiec_afr_factories_var }
+    }
+
+    possible = {
+        treasury >= 250000
+        country_has_building_group_levels = {
+            type = bg_trade
+            value >= 5
+        }
+        OR = {
+            has_law_or_variant = law_type:law_colonial_resettlement
+            has_law_or_variant = law_type:law_colonial_exploitation
+        }
+    }
+
+    effect = {
+        set_variable = tiec_afr_factories_var
+        add_modifier = {
+            name = modifier_punic_factories
+            years = 50
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+reopen_cothon_button = {
+    name = reopen_cothon_button
+    desc = reopen_cothon_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_hundred_harbors_return
+        NOT = { has_variable = tiec_afr_cothon_var }
+    }
+
+    possible = {
+        treasury >= 350000
+        prestige >= 90
+        country_has_building_group_levels = {
+            type = bg_trade
+            value >= 8
+        }
+    }
+
+    effect = {
+        set_variable = tiec_afr_cothon_var
+        add_modifier = {
+            name = modifier_reopened_cothon
+            years = 20
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+charter_merchant_houses_button = {
+    name = charter_merchant_houses_button
+    desc = charter_merchant_houses_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_hundred_harbors_return
+        NOT = { has_variable = tiec_afr_merchant_houses_var }
+    }
+
+    possible = {
+        treasury >= 300000
+        prestige >= 90
+        country_has_building_group_levels = {
+            type = bg_trade
+            value >= 7
+        }
+    }
+
+    effect = {
+        set_variable = tiec_afr_merchant_houses_var
+        add_modifier = {
+            name = modifier_chartered_merchant_houses
+            years = 50
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+proclaim_punic_thalassocracy_button = {
+    name = proclaim_punic_thalassocracy_button
+    desc = proclaim_punic_thalassocracy_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_judgment_of_western_mediterranean
+        NOT = { has_variable = tiec_afr_thalassocracy_var }
+    }
+
+    possible = {
+        navy_size >= 30
+        prestige >= 140
+        treasury >= 400000
+    }
+
+    effect = {
+        set_variable = tiec_afr_thalassocracy_var
+        add_modifier = {
+            name = modifier_punic_thalassocracy
+            years = 10
+        }
+        add_prestige = 10
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}
+
+secure_island_bridgeheads_button = {
+    name = secure_island_bridgeheads_button
+    desc = secure_island_bridgeheads_button_desc
+
+    visible = {
+        c:AFR ?= ROOT
+        has_journal_entry = je_judgment_of_western_mediterranean
+        NOT = { has_variable = tiec_afr_bridgeheads_var }
+    }
+
+    possible = {
+        treasury >= 500000
+        navy_size >= 25
+    }
+
+    effect = {
+        set_variable = tiec_afr_bridgeheads_var
+        add_modifier = {
+            name = modifier_island_bridgeheads
+            years = 10
+        }
+        custom_tooltip = {
+            text = secure_island_bridgeheads_effect_tt
+            every_state = {
+                limit = {
+                    OR = {
+                        state_region = s:STATE_SICILY
+                        state_region = s:STATE_SARDINIA
+                        state_region = s:STATE_CORSICA
+                        state_region = s:STATE_BALEARIC_ISLANDS
+                    }
+                }
+                state_region = {
+                    add_claim = root
+                }
+            }
+        }
+    }
+
+    ai_chance = {
+        value = 0
+    }
+}

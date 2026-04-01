@@ -167,25 +167,9 @@ je_tiec_reforge_union_of_lublin = {
         c:POL ?= THIS
     }
 
-    is_shown_when_inactive = {
-        c:POL ?= THIS
-        has_variable = tiec_pol_lublin_path_var
-    }
-
     should_be_pinned_by_default = yes
     transferable = no
     weight = 900
-
-    possible = {
-        custom_tooltip = {
-            text = tiec_pol_lublin_route_chosen_tt
-            has_variable = tiec_pol_lublin_path_var
-        }
-        c:LIT ?= {
-            is_subject_of = ROOT
-            is_subject_type = subject_type_personal_union
-        }
-    }
 
     status_desc = {
         first_valid = {
@@ -227,7 +211,7 @@ je_tiec_reforge_union_of_lublin = {
     complete = {
         custom_tooltip = {
             text = tiec_pol_lublin_technology_tt
-            has_technology_researched = nationalism
+            has_technology_researched = pan-nationalism
         }
         custom_tooltip = {
             text = tiec_pol_lublin_legitimacy_tt
@@ -290,7 +274,6 @@ je_tiec_restore_commonwealth = {
             text = tiec_pol_lublin_reforged_tt
             has_variable = tiec_pol_lublin_reforged_var
         }
-        game_date > 1856.1.1
     }
 
     status_desc = {
@@ -353,6 +336,7 @@ je_tiec_restore_commonwealth = {
     }
 
     complete = {
+        #game_date > 1856.1.1
         custom_tooltip = {
             text = tiec_pol_prussia_resolved_tt
             has_variable = tiec_pol_prussia_resolved_var

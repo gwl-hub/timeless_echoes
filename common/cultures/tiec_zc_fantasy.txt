@@ -31,3 +31,51 @@ knnm= {
     }
     graphics = european
 }
+
+numidian= {
+    color= hsv { 0.926 0.548 0.451 }
+    religion = sunni
+    heritage = heritage_berber
+    language = language_berber
+    traditions = {
+
+    }
+    male_common_first_names = {
+        Abd_al-Karim
+        Ahmed
+        Khalid
+        Muhammad
+        Mustafa
+    }
+    female_common_first_names = {
+        Fatima
+        Khadija
+        Khalida
+        Malika
+        Tassadit
+        Zohra
+    }
+    noble_last_names = {
+        el_Krim
+        Al-Khattabi
+    }
+    common_last_names = {
+        Belkadi
+        Messaoudi
+        Mukrani
+        Imalayen
+        Iftaten
+        Tanut
+        Tisbaa
+        al-Jazuli
+        al-Rifi
+        al-Sahrawi
+        al-Shawiyyati
+        al-Shiluhi
+        al-Zanatawi
+    }
+    ethnicities = {
+        1 = arab
+    }
+    graphics = arabic
+}

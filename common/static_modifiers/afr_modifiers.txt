@@ -1,0 +1,56 @@
+﻿modifier_punic_expeditions = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_navigation_positive.dds"
+    country_convoys_capacity_add = 150
+    country_no_advantage_loss_from_lack_of_interest_bool = yes
+}
+
+modifier_punic_factories = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_convoy_positive.dds"
+    building_trade_center_throughput_add = 0.25
+    country_authority_add = 100
+}
+
+modifier_punic_colonial_network = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_globe_positive.dds"
+    unit_navy_offense_add = 20
+    state_trade_advantage_mult = 0.25
+    state_colony_growth_creation_factor = 1.5
+}
+
+modifier_reopened_cothon = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_convoy_positive.dds"
+    country_port_connection_cost_mult = -0.2
+    building_port_throughput_add = 0.1
+}
+
+modifier_chartered_merchant_houses = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_letter_positive.dds"
+    country_financial_districts_buy_farms_likelihood = 0.5
+    state_aristocrats_investment_pool_efficiency_mult = 0.75
+    state_capitalists_investment_pool_efficiency_mult = 0.75
+}
+
+modifier_hundred_harbors = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_convoy_positive.dds"
+    state_trade_advantage_mult = 0.25
+    state_trade_capacity_mult = 1
+}
+
+modifier_punic_thalassocracy = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_mobilization_positive.dds"
+    country_prestige_from_navy_power_projection_mult = 0.25
+    unit_offense_mult = 0.15
+}
+
+modifier_island_bridgeheads = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_navigation_positive.dds"
+    country_authority_add = 150
+    country_infamy_decay_mult = 0.2
+}
+
+modifier_inner_sea_mastery = {
+    icon = "gfx/interface/icons/timed_modifier_icons/modifier_globe_positive.dds"
+    state_allow_assimilation_in_homeland_bool = yes
+    state_incorporation_speed_mult = 0.5
+    state_construction_mult = 0.2
+}

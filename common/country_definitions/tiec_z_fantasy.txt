@@ -7,3 +7,13 @@ AFR = {
     cultures = { knnm }
     capital = STATE_TUNISIA
 }
+
+NUM = {
+    color = rgb { 117 101 83 }
+    country_type = unrecognized
+
+    tier = kingdom
+
+    cultures = { numidian }
+    capital = STATE_EAST_SAHARA
+}

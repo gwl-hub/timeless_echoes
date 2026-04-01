@@ -1,0 +1,14 @@
+﻿l_simp_chinese:
+ modifier_tiec_april_broadsheets: "万邦奇谈"
+ modifier_tiec_april_broadsheets_desc: "街头巷尾都在传阅各种离谱到像真的一样的异闻，小报销量猛增，朝廷威严却多少受了点影响。"
+ modifier_tiec_april_censors: "严正辟谣"
+ modifier_tiec_april_censors_desc: "官署连夜澄清离谱传闻，秩序是保住了，但大家也觉得这国家少了点幽默感。"
+ modifier_tiec_april_archivists: "时空轶闻档案"
+ modifier_tiec_april_archivists_desc: "史官把这些真假难辨的逸闻全部封存归档，谁也说不准其中会不会真有另一条时间线的回响。"
+
+ tiec_april_events.1.t: "时空回声出错"
+ tiec_april_events.1.d: "今晨，首都街头忽然出现许多来历不明的小报。有人信誓旦旦地宣称，遥远的另一条时间线里，帝国与共和国正在同一张版图上争吵，失落的王朝在博物馆里开内阁会议，就连早已灭亡的旧国都靠着几张印错的新闻重新活了过来。"
+ tiec_april_events.1.f: "更离谱的是，这些报道全都写得煞有介事，仿佛只差一页勘误就能被收入正史。市民们看得津津有味，史官们争得面红耳赤，而你的大臣们正等着你决定，该拿这场荒唐的“时空回声”怎么办。"
+ tiec_april_events.1.a: "编成特刊，卖给全城"
+ tiec_april_events.1.b: "立刻辟谣，不许再传"
+ tiec_april_events.1.c: "全部存档，留待后人考证"

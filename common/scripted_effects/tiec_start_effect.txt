@@ -140,12 +140,48 @@ tiec_play_carthage_effect = {
                 }
                 change_pop_culture = { target = cu:knnm value = 1 }
             }
+            add_journal_entry = {
+                type = je_herculean_passage
+            }
+            add_journal_entry = {
+                type = je_hundred_harbors_return
+            }
+            add_journal_entry = {
+                type = je_judgment_of_western_mediterranean
+            }
         }
         c:TUG = {
             annex_with_incorporation = c:ALD
             annex_with_incorporation = c:MZB
             annex_with_incorporation = c:TUA
             annex_with_incorporation = c:TEK
+            change_tag = NUM
+            set_country_type = colonial
+            activate_law = law_type:law_extraction_economy
+            every_scope_pop = {
+                limit = {
+                    culture = cu:berber
+                }
+                change_pop_culture = {
+                    target = cu:numidian
+                    value = 1
+                }
+            }
+            every_scope_character = {
+                limit = {
+                    culture = cu:berber
+                }
+                change_character_culture = cu:numidian
+            }
+        }
+        c:AFR = {
+            create_diplomatic_pact = {
+                country = c:NUM
+                type = colony
+            }
+            every_scope_state = {
+                set_state_type = incorporated
+            }
         }
     }
     else = {

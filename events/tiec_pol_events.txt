@@ -112,6 +112,8 @@ tiec_pol_events.40 = {
         ai_chance = {
             base = 100
         }
+        annex_with_incorporation = c:LIT
+        change_tag = PLC
         custom_tooltip = {
             text = tiec_pol_commonwealth_reborn_effect_tt
         }

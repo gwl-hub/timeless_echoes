@@ -8,6 +8,11 @@ on_game_started_after_lobby = {
         tiec_on_game_start
     }
 }
+on_monthly_pulse = {
+    on_actions = {
+        tiec_april_fools_monthly_pulse
+    }
+}
 #TIEC-ON-GAME_STATRT
 tiec_on_game_start = {
     effect = {
@@ -45,6 +50,22 @@ tiec_common_on_action_1 = {
                     name = byz_light
                     add = 2
                 }
+            }
+        }
+    }
+}
+tiec_april_fools_monthly_pulse = {
+    effect = {
+        every_country = {
+            limit = {
+                is_country_alive = yes
+                is_player = yes
+                month = 3
+                NOT = { has_variable = tiec_april_fools_seen_var }
+            }
+            trigger_event = {
+                id = tiec_april_events.1
+                popup = yes
             }
         }
     }

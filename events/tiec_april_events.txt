@@ -1,0 +1,58 @@
+﻿namespace = tiec_april_events
+
+tiec_april_events.1 = {
+    type = country_event
+    placement = ROOT
+
+    duration = 3
+
+    title = tiec_april_events.1.t
+    desc = tiec_april_events.1.d
+    flavor = tiec_april_events.1.f
+
+    event_image = {
+        video = "unspecific_world_fair"
+    }
+
+    on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+    icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+    trigger = {
+        is_player = yes
+        month = 4
+        NOT = { has_variable = tiec_april_fools_seen_var }
+    }
+
+    immediate = {
+        set_variable = tiec_april_fools_seen_var
+    }
+
+    option = {
+        name = tiec_april_events.1.a
+        default_option = yes
+        add_modifier = {
+            name = modifier_tiec_april_broadsheets
+            months = 3
+        }
+    }
+
+    option = {
+        name = tiec_april_events.1.b
+        add_modifier = {
+            name = modifier_tiec_april_censors
+            months = 3
+        }
+    }
+
+    option = {
+        name = tiec_april_events.1.c
+        add_loyalists = {
+            value = 0.05
+        }
+        add_modifier = {
+            name = modifier_tiec_april_archivists
+            months = 3
+        }
+    }
+}
