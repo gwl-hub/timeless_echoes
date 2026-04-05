@@ -33,7 +33,7 @@ hre_events.1 = {
         trigger = {
             custom_tooltip = {
                 text = not_hre_reform_tt
-                NOT ={ has_variable = reform_confederation_var }
+                NOT = { has_variable = reform_confederation_var }
             }
         }
         ai_chance = {
@@ -71,7 +71,7 @@ hre_events.1 = {
         trigger = {
             custom_tooltip = {
                 text = not_hre_reform_tt
-                NOT ={ has_variable = reform_confederation_var }
+                NOT = { has_variable = reform_confederation_var }
             }
         }
         ai_chance = {
@@ -281,20 +281,20 @@ hre_events.3 = {
     }
 
     immediate = {
-        c:BAV= { save_scope_as = BAV_scope }
-        c:SAX= { save_scope_as = SAX_scope }
-        c:VEN= { save_scope_as = VEN_scope }
-        c:BOH= { save_scope_as = BOH_scope }
-        c:LUS= { save_scope_as = LUS_scope }
-        c:SWB= { save_scope_as = SWB_scope }
-        c:AUS= { save_scope_as = AUS_scope }
-        c:POM= { save_scope_as = POM_scope }
-        c:MEC= { save_scope_as = MEC_scope }
-        c:TRG= { save_scope_as = TRG_scope }
-        c:KTN= { save_scope_as = KTN_scope }
-        c:MEN= { save_scope_as = MEN_scope }
-        c:SLA= { save_scope_as = SLA_scope }
-        c:SLV= { save_scope_as = SLV_scope }
+        c:BAV = { save_scope_as = BAV_scope }
+        c:SAX = { save_scope_as = SAX_scope }
+        c:VEN = { save_scope_as = VEN_scope }
+        c:BOH = { save_scope_as = BOH_scope }
+        c:LUS = { save_scope_as = LUS_scope }
+        c:SWB = { save_scope_as = SWB_scope }
+        c:AUS = { save_scope_as = AUS_scope }
+        c:POM = { save_scope_as = POM_scope }
+        c:MEC = { save_scope_as = MEC_scope }
+        c:TRG = { save_scope_as = TRG_scope }
+        c:KTN = { save_scope_as = KTN_scope }
+        c:MEN = { save_scope_as = MEN_scope }
+        c:SLA = { save_scope_as = SLA_scope }
+        c:SLV = { save_scope_as = SLV_scope }
     }
 
     option = {
@@ -483,7 +483,7 @@ hre_events.4 = {
             set_character_as_ruler = yes
             free_character_from_void = yes
         }
-        set_heir= scope:boh_heir_scope
+        set_heir = scope:boh_heir_scope
         scope:boh_heir_scope = { free_character_from_void = yes }
     }
     option = {
@@ -492,7 +492,7 @@ hre_events.4 = {
             set_character_as_ruler = yes
             free_character_from_void = yes
         }
-        set_heir= scope:bav_heir_scope
+        set_heir = scope:bav_heir_scope
         scope:bav_heir_scope = { free_character_from_void = yes }
     }
     option = {

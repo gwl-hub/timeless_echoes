@@ -55,9 +55,11 @@ por_events.1 = { # Hungarian Revolution Triumphant
             every_state = {
                 limit={
                     state_region = {
-                        is_homeland =cu:maghrebi
-                        is_homeland =cu:berber
-                        is_homeland =cu:bidan
+                        OR = {
+                            is_homeland = cu:maghrebi
+                            is_homeland = cu:berber
+                            is_homeland = cu:bidan
+                        }
                     }
                 }
                 add_claim = root

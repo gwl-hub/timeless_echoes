@@ -117,7 +117,7 @@ tiec_ger_events.2 = { # Hungarian Revolution Triumphant
     }
 }
 
-tiec_ger_events.3 = { # Hungarian Revolution Triumphant
+tiec_ger_events.3 = {
     type = country_event
     placement = ROOT
 
@@ -143,7 +143,7 @@ tiec_ger_events.3 = { # Hungarian Revolution Triumphant
     }
 
     option = {
-        name = tiec_ger_events.2.a
+        name = tiec_ger_events.3.a
         default_option = yes
         ai_chance = {
             base = 90
@@ -152,7 +152,7 @@ tiec_ger_events.3 = { # Hungarian Revolution Triumphant
     }
 
     option = {
-        name = tiec_ger_events.2.b
+        name = tiec_ger_events.3.b
         ai_chance = {
             base = 10
         }

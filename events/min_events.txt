@@ -98,7 +98,6 @@ min_events.2 = {
                 add_progress = { value = 10 name = divided_republicans_progress_bar }
             }
         }
-        set_variable = supporting_bonapartist_var
         set_variable = {
             name = te_republicans_effects_1
             value = yes
